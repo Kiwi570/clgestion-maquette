@@ -1,6 +1,0 @@
-[
-  { "cle": "independant", "titre": "Indépendant·e", "texte": "Création de votre activité, affiliations AVS, comptabilité et déclaration fiscale personnelle.", "lien": "Forfait Indépendant dès CHF 139.–", "page": "forfaits", "ancre": "fiduciaire", "icone": "M12 30h24M12 22h24M12 14h16" },
-  { "cle": "entreprise", "titre": "Start-up ou PME", "texte": "Création de Sàrl ou de SA, TVA, salaires, comptes annuels et déclaration de la société.", "lien": "Services aux entreprises", "page": "fiduciaire", "ancre": "entreprises", "icone": "M10 36V16l14-6 14 6v20M18 36V24h12v12" },
-  { "cle": "particulier", "titre": "Particulier en Suisse", "texte": "Déclaration d'impôts, impôt à la source, acomptes provisionnels, réclamations et succession.", "lien": "Services aux particuliers", "page": "fiduciaire", "ancre": "particuliers", "icone": "M10 22l14-12 14 12M14 20v16h20V20" },
-  { "cle": "frontalier", "titre": "Frontalier ou revenus en France", "texte": "Déclaration française, formulaire 2778 et location meublée (LMNP), préparés depuis Genève.", "lien": "Frontaliers & France", "page": "fiduciaire", "ancre": "france", "icone": "M24 8v32M10 18h28M10 30h28" }
-]
