@@ -1,0 +1,312 @@
+[
+ {
+  "source": "recu/logo-sombre.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "CL Gestion, fiduciaire et marketing"
+ },
+ {
+  "source": "recu/grok/accueil-ouverture.jpg",
+  "nom": "grok/accueil-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "mobile": false,
+  "beaute": 4,
+  "page": "Accueil",
+  "emplacement": "Ouverture : grande photo à droite du titre, la pile de pièces comptables vient se poser dessus",
+  "priorite": "Indispensable",
+  "alt": "Bureau en bois clair près d'une haute fenêtre, dossiers rangés et stylo plume",
+  "consigne_scene": "A tidy pale oak desk beside a tall window in an old stone office building, a few neat stacks of plain cream paper folders tied with linen ribbon, a closed black fountain pen and a small brass desk lamp, a single sprig of green in a glass, blurred stone facades and a hint of a lake beyond the window, the lower third of the desk calm and empty"
+ },
+ {
+  "source": "recu/grok/metier-fiduciaire.jpg",
+  "nom": "grok/metier-fiduciaire",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "beaute": 4,
+  "page": "Accueil",
+  "emplacement": "Les trois métiers : carte Fiduciaire",
+  "priorite": "Indispensable",
+  "alt": "Registre ouvert aux colonnes vierges, crayon et classeurs alignés",
+  "consigne_scene": "Overhead close view of an open bound ledger with fine ruled columns left completely blank, a sharpened graphite pencil lying across it, a row of plain cream box files and a brass paper clip, linen surface, soft directional light"
+ },
+ {
+  "source": "recu/grok/metier-conseil.jpg",
+  "nom": "grok/metier-conseil",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "beaute": 4,
+  "page": "Accueil et Fiduciaire & conseil",
+  "emplacement": "Les trois métiers : carte Conseil ; reprise dans la partie Conseil",
+  "priorite": "Indispensable",
+  "alt": "Petite table ronde et deux chaises dans une pièce lumineuse, carnet ouvert",
+  "consigne_scene": "A small round oak table with two empty upholstered chairs facing each other in a bright quiet meeting room, an open blank notebook and two glasses of water on the table, tall window with sheer linen curtain, nobody"
+ },
+ {
+  "source": "recu/grok/metier-marketing.jpg",
+  "nom": "grok/metier-marketing",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "beaute": 4,
+  "page": "Accueil et Marketing",
+  "emplacement": "Les trois métiers : carte Marketing ; reprise sur la page Marketing (l'atelier)",
+  "priorite": "Indispensable",
+  "alt": "Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes",
+  "consigne_scene": "A designer's oak table seen from above with fanned printed colour swatches in cream, ink black and brick red, a small stack of blank uncoated business cards, loose sheets with pencil sketches of simple geometric shapes, a ruler and a cutting mat"
+ },
+ {
+  "source": "recu/grok/fiduciaire-ouverture.jpg",
+  "source_mobile": "recu/grok/fiduciaire-ouverture-mobile.jpg",
+  "nom": "grok/fiduciaire-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "page": "Fiduciaire & conseil",
+  "emplacement": "Ouverture plein cadre, titre à gauche",
+  "priorite": "Indispensable",
+  "alt": "Longue table de travail avec registres fermés et boîtes d'archives alignées",
+  "consigne_scene": "A long pale oak work table in a calm high-ceilinged office, closed cloth-bound ledgers and plain cream archive boxes lined up precisely on the right side, a brass desk lamp, a tall window with soft morning light, the left part of the room calm and empty, nobody"
+ },
+ {
+  "source": "recu/grok/fiduciaire-entreprises.jpg",
+  "nom": "grok/fiduciaire-entreprises",
+  "role": "galerie",
+  "ratio": "3:2",
+  "beaute": 4,
+  "page": "Fiduciaire & conseil",
+  "emplacement": "Partie Entreprises (indépendants, start-ups, PME)",
+  "priorite": "Conseillée",
+  "alt": "Petit bureau d'entreprise lumineux, deux postes de travail rangés",
+  "consigne_scene": "A small bright company office with two tidy oak desks, plants, plain cream binders on an open shelf, morning light through a tall window, chairs pushed in, nobody"
+ },
+ {
+  "source": "recu/grok/fiduciaire-particuliers.jpg",
+  "nom": "grok/fiduciaire-particuliers",
+  "role": "galerie",
+  "ratio": "3:2",
+  "beaute": 4,
+  "page": "Fiduciaire & conseil",
+  "emplacement": "Partie Particuliers en Suisse",
+  "priorite": "Conseillée",
+  "alt": "Table de salle à manger le soir, enveloppe et feuilles vierges sous une lampe",
+  "consigne_scene": "A home dining table in the evening under a warm pendant lamp, a plain cream envelope and a few blank sheets neatly squared, a pair of reading glasses, a ceramic mug, cosy and calm, nobody"
+ },
+ {
+  "source": "recu/grok/fiduciaire-france.jpg",
+  "nom": "grok/fiduciaire-france",
+  "role": "galerie",
+  "ratio": "3:2",
+  "beaute": 4,
+  "page": "Fiduciaire & conseil",
+  "emplacement": "Partie Frontaliers et revenus en France (LMNP)",
+  "priorite": "Conseillée",
+  "alt": "Studio meublé lumineux : canapé, table et plantes",
+  "consigne_scene": "A bright small furnished apartment living room ready to rent, linen sofa, round wooden table with two chairs, plants, a view through the window on gentle green hills and distant mountains, morning light, nobody"
+ },
+ {
+  "source": "recu/grok/apropos-vision.jpg",
+  "nom": "grok/apropos-vision",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "page": "À propos",
+  "emplacement": "Notre vision : grande image",
+  "priorite": "Indispensable",
+  "alt": "Vue d'une fenêtre de bureau sur des toits de pierre et un lac au petit matin",
+  "consigne_scene": "View from an open office window over old stone rooftops and chimneys of a European lakeside city at sunrise, the lake calm and pale in the distance with low mountains, a small potted plant on the window sill, warm low light, no landmark, no fountain"
+ },
+ {
+  "source": "recu/grok/forfaits-detail.jpg",
+  "nom": "grok/forfaits-detail",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 4,
+  "page": "Forfaits",
+  "emplacement": "À côté du choix du forfait",
+  "priorite": "Conseillée",
+  "alt": "Calculatrice à l'écran vierge, pince à papier et stylo plume sur papier crème",
+  "consigne_scene": "A cream paper desk pad with a small stack of plain receipts held by a brass binder clip, a calculator with a blank display, a black fountain pen, soft side light, tidy and calm"
+ },
+ {
+  "source": "recu/grok/contact-ouverture.jpg",
+  "nom": "grok/contact-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "mobile": false,
+  "beaute": 4,
+  "page": "Contact",
+  "emplacement": "Ouverture : image à côté du formulaire de rendez-vous",
+  "priorite": "Indispensable",
+  "alt": "Porte d'entrée en bois d'un immeuble de pierre, plaque de laiton vierge",
+  "consigne_scene": "The tall wooden entrance door of an elegant old stone apartment building in a quiet city street, a small blank brass plate beside the door, a doorstep and a potted olive tree, soft winter morning light"
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "page": "Page 404",
+  "emplacement": "Image de la page introuvable",
+  "priorite": "Conseillée",
+  "alt": "Chemise de classement vide posée sur un bureau, un ticket glissé à côté",
+  "consigne_scene": "An empty open cream cardboard document folder lying on a pale oak desk, a single plain blank receipt slipped out beside it, a pencil, soft lamp light, the left part of the frame calm and empty, a gentle touch of humour"
+ },
+ {
+  "source": "recu/equipe/laurent-corrado.jpg",
+  "nom": "equipe-laurent",
+  "role": "portrait",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   38
+  ],
+  "beaute": 4,
+  "alt": "Laurent Corrado, directeur général de CL Gestion",
+  "largeurs": [
+   480,
+   720,
+   900
+  ]
+ },
+ {
+  "source": "recu/equipe/katarina-ulas.jpg",
+  "nom": "equipe-katarina",
+  "role": "portrait",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   38
+  ],
+  "beaute": 4,
+  "alt": "Katarina Ulas, comptable spécialiste en fiscalité française",
+  "largeurs": [
+   480,
+   720,
+   900
+  ]
+ },
+ {
+  "source": "recu/equipe/bastien-sumi.jpg",
+  "nom": "equipe-bastien",
+  "role": "portrait",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   38
+  ],
+  "beaute": 4,
+  "alt": "Bastien Sumi, responsable marketing et communication",
+  "largeurs": [
+   480,
+   720,
+   900
+  ]
+ },
+ {
+  "source": "recu/traditionnel-digital-9.png",
+  "nom": "creation-velo",
+  "role": "galerie",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   40
+  ],
+  "beaute": 4,
+  "alt": "Enseigne ronde Vélo de fonction au mur d'une boutique de vélos"
+ },
+ {
+  "source": "recu/traditionnel-digital-10.png",
+  "nom": "creation-feltrag",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Carton d'expédition au logo FELTRAG"
+ },
+ {
+  "source": "recu/traditionnel-digital-11.png",
+  "nom": "creation-feso",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Logo FESO AG en relief au mur d'une réception"
+ },
+ {
+  "source": "recu/traditionnel-digital-2.jpg",
+  "nom": "creation-buondi",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Papeterie Buondì : papier à lettres, enveloppe, cartes et menu"
+ },
+ {
+  "source": "recu/simulation-logo-buondi.jpg",
+  "nom": "creation-buondi-enseigne",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Enseigne Buondì suspendue sur un mur de pierre"
+ },
+ {
+  "source": "recu/traditionnel-digital-4.webp",
+  "nom": "creation-klingtee",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Logo Klingtee, massage thaï à Genève, sur une vitrine"
+ },
+ {
+  "source": "recu/traditionnel-digital-12.webp",
+  "nom": "creation-gestion-compta",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Cartes de visite Gestion & Compta posées sur du marbre"
+ },
+ {
+  "source": "recu/traditionnel-digital-8.webp",
+  "nom": "creation-marche",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Cartes de visite du Marché à la Ferme en éventail"
+ },
+ {
+  "source": "recu/traditionnel-digital-6.jpg",
+  "nom": "creation-pain",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Petit pain marqué au fer d'un T"
+ },
+ {
+  "source": "recu/traditionnel-digital-5.webp",
+  "nom": "creation-marche-logo",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Logo du Marché à la Ferme imprimé sur bois"
+ },
+ {
+  "source": "recu/traditionnel-digital-7.jpg",
+  "nom": "creation-ctm",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Carte de rendez-vous du Centre de Thérapie de la Main"
+ },
+ {
+  "source": "recu/traditionnel-digital-15.jpg",
+  "nom": "creation-dogod",
+  "role": "vignette",
+  "ratio": "1:1",
+  "beaute": 3,
+  "alt": "Logo DOGOD, accessoires pour chien"
+ }
+]

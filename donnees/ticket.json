@@ -1,0 +1,6 @@
+[
+  { "libelle": "Clients accompagnés", "valeur": 150, "prefixe": "+", "suffixe": "" },
+  { "libelle": "Langues parlées", "valeur": 6, "prefixe": "", "suffixe": "" },
+  { "libelle": "Délai de réponse", "valeur": 24, "prefixe": "", "suffixe": " h" },
+  { "libelle": "Création de CL Gestion", "valeur": 2023, "prefixe": "", "suffixe": "", "brut": true }
+]

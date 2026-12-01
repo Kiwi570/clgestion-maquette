@@ -1,0 +1,22 @@
+{
+ "siteActuel": "www.clgestion.ch",
+ "pagesTypes": [
+  "/",
+  "/fiduciaire",
+  "/forfaits",
+  "/contact"
+ ],
+ "effets": [
+  "pile",
+  "ticket",
+  "tampon",
+  "rangee",
+  "onglets",
+  "ruban-creations",
+  "chiffre-geant",
+  "plan"
+ ],
+ "grille": {
+  "dispenses": {}
+ }
+}

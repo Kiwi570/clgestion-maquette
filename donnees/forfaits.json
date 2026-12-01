@@ -1,0 +1,218 @@
+{
+ "fiduciaire": [
+  {
+   "cle": "independant",
+   "nom": "Indépendant",
+   "prix": "139",
+   "mois": true,
+   "phrase": "Solution complète pour votre activité d'indépendant·e.",
+   "inclus": [
+    "Création de l'activité indépendante : permis de travail (si besoin), affiliations AVS, APG, LAA et RC professionnelle, registre du commerce (si besoin)",
+    "Gestion administrative & RH (3 heures incluses)",
+    "Saisie des pièces comptables (jusqu'à 200 par année)",
+    "États financiers annuels",
+    "Déclaration fiscale personnelle"
+   ],
+   "cle_accueil": true
+  },
+  {
+   "cle": "lancement",
+   "nom": "Lancement",
+   "prix": "289",
+   "mois": true,
+   "phrase": "Création de votre Sàrl, suivi personnalisé et gestion complète.",
+   "inclus": [
+    "Création de la société (frais de notaire inclus)",
+    "Gestion administrative & RH",
+    "Saisie des pièces comptables (jusqu'à 200 par année) *",
+    "États financiers annuels",
+    "Procès-verbal de l'assemblée générale ordinaire",
+    "Gestion de la TVA",
+    "Gestion des salaires (jusqu'à 2 employés)",
+    "Déclaration fiscale de la société"
+   ]
+  },
+  {
+   "cle": "accompagnement",
+   "nom": "Accompagnement",
+   "prix": "409",
+   "mois": true,
+   "phrase": "Accompagnement sur mesure et gestion intégrale de votre Sàrl ou SA.",
+   "inclus": [
+    "Gestion administrative & RH",
+    "Saisie des pièces comptables (jusqu'à 600 par année) *",
+    "États financiers annuels",
+    "Procès-verbal de l'assemblée générale ordinaire",
+    "Gestion de la TVA",
+    "Gestion des salaires (jusqu'à 3 employés)",
+    "Déclaration fiscale de la société"
+   ]
+  },
+  {
+   "cle": "creation",
+   "nom": "Création",
+   "prix": "300",
+   "mois": false,
+   "phrase": "Accompagnement personnalisé pour la création de votre activité.",
+   "inclus": [
+    "Activité indépendante : dès CHF 300.–",
+    "Sàrl : dès CHF 800.– (frais de notaire inclus)",
+    "SA : dès CHF 1'000.– (frais de notaire inclus)"
+   ]
+  },
+  {
+   "cle": "domiciliation",
+   "nom": "Domiciliation",
+   "prix": "100",
+   "mois": true,
+   "phrase": "Une adresse de siège au centre-ville de Genève.",
+   "inclus": [
+    "Adresse au centre-ville de Genève",
+    "Transmission du courrier entrant"
+   ]
+  },
+  {
+   "cle": "sur-mesure",
+   "nom": "Sur mesure",
+   "prix": null,
+   "phrase": "Vous choisissez les services adaptés à votre activité : nos forfaits sont entièrement modulables.",
+   "inclus": [
+    "Services à la carte",
+    "Offre établie lors du premier entretien gratuit"
+   ]
+  }
+ ],
+ "marketing": [
+  {
+   "cle": "branding-web",
+   "nom": "Branding & Web",
+   "prix": "179",
+   "mois": true,
+   "phrase": "Votre identité visuelle et numérique, pour être vu.",
+   "inclus": [
+    "Création du logo",
+    "Réalisation de la carte de visite",
+    "Enregistrement du nom de domaine",
+    "Création d'e-mail(s)",
+    "Conception du site Internet"
+   ],
+   "cle_accueil": true
+  },
+  {
+   "cle": "logo",
+   "nom": "Logo",
+   "prix": "399",
+   "mois": false,
+   "phrase": "Un logo professionnel, mémorable et sur mesure.",
+   "inclus": [
+    "Entretiens, recherches, conception et réalisation",
+    "Retouches illimitées jusqu'à satisfaction",
+    "Plaquette commerciale",
+    "Fichiers originaux fournis (vectoriels, JPG, PNG, PDF)"
+   ]
+  },
+  {
+   "cle": "carte",
+   "nom": "Carte de visite",
+   "prix": "350",
+   "mois": false,
+   "phrase": "Élégante, avec des informations claires.",
+   "inclus": [
+    "Entretiens, création et mise en page",
+    "Retouches illimitées jusqu'à satisfaction",
+    "Plaquette commerciale",
+    "Fichiers originaux fournis"
+   ]
+  },
+  {
+   "cle": "site",
+   "nom": "Site Internet",
+   "prix": "1'590",
+   "mois": false,
+   "phrase": "Un site moderne, adapté au téléphone.",
+   "inclus": [
+    "Nom de domaine et adresse e-mail professionnelle",
+    "Création du site et adaptation sur mobile",
+    "Référencement de base (SEO)",
+    "Comptes Google ouverts et reliés au site",
+    "Insertion de vos textes, photos et logo"
+   ]
+  },
+  {
+   "cle": "reseaux",
+   "nom": "Réseaux sociaux",
+   "prix": null,
+   "surDemande": true,
+   "phrase": "Création des comptes, contenus, posts et stories.",
+   "inclus": [
+    "Ouverture et liaison des comptes",
+    "Création de contenus et de descriptifs",
+    "Publication de posts et de stories"
+   ]
+  },
+  {
+   "cle": "campagne",
+   "nom": "Campagne",
+   "prix": null,
+   "surDemande": true,
+   "phrase": "Google Ads, LinkedIn, Instagram et autres plateformes.",
+   "inclus": [
+    "Définition du public cible",
+    "Création et suivi de la campagne",
+    "Rapport détaillé après chaque campagne"
+   ]
+  },
+  {
+   "cle": "referencement",
+   "nom": "Référencement",
+   "prix": null,
+   "surDemande": true,
+   "phrase": "Pour mieux apparaître sur Google.",
+   "inclus": [
+    "Évaluation du référencement actuel",
+    "Reprise et amélioration du référencement naturel (SEO)"
+   ]
+  },
+  {
+   "cle": "brochure",
+   "nom": "Brochure / flyer",
+   "prix": null,
+   "surDemande": true,
+   "phrase": "Des imprimés qui attirent l'attention.",
+   "inclus": [
+    "Design et mise en page",
+    "Retouches illimitées",
+    "Fichiers originaux fournis"
+   ]
+  }
+ ],
+ "toutInclus": [
+  {
+   "cle": "start-up",
+   "nom": "Start-up",
+   "prix": "590",
+   "mois": true,
+   "phrase": "Création de votre société, de votre identité visuelle et numérique, et gestion intégrale de votre activité.",
+   "inclus": [
+    "Création de la société (frais de notaire inclus)",
+    "Logo, carte de visite, nom de domaine, e-mail(s) et site Internet",
+    "Gestion administrative & RH",
+    "Saisie des pièces comptables (jusqu'à 200 par année)",
+    "États financiers annuels et PV de l'assemblée générale",
+    "Gestion de la TVA et des salaires (jusqu'à 2 employés)",
+    "Déclaration fiscale de la société"
+   ],
+   "cle_accueil": true
+  },
+  {
+   "cle": "sur-mesure-tout",
+   "nom": "Sur mesure",
+   "prix": null,
+   "phrase": "Fiduciaire et marketing à la carte : composez votre forfait avec nous.",
+   "inclus": [
+    "Services fiduciaires et marketing combinés",
+    "Offre établie lors du premier entretien gratuit"
+   ]
+  }
+ ]
+}

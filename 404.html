@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page introuvable · CL Gestion</title>
+<meta name="description" content="Cette page n&#39;existe pas ou a changé d&#39;adresse.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://clgestion-maquette.vercel.app/404">
+<style>:root{--fond:#F5F1EA;--texte:#15130F;--voile-fond:#15130F;--ouverture-fond:#F5F1EA;--menu-fond:#F5F1EA}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F5F1EA">
+<link rel="icon" href="/assets/images/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CL Gestion">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Page introuvable · CL Gestion">
+<meta property="og:description" content="Cette page n&#39;existe pas ou a changé d&#39;adresse.">
+<meta property="og:url" content="https://clgestion-maquette.vercel.app/404">
+<meta property="og:image" content="https://clgestion-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CL Gestion, fiduciaire et marketing à Genève">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"CL Gestion","description":"Fiduciaire et marketing à Genève : comptabilité, impôts, TVA, salaires, création de société et marketing.","url":"https://clgestion-maquette.vercel.app","telephone":"+41 22 303 11 31","email":"info@clgestion.ch","foundingDate":"2023","address":{"@type":"PostalAddress","streetAddress":"Avenue de Frontenex 8","postalCode":"1207","addressLocality":"Genève","addressCountry":"CH"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:30"}],"knowsLanguage":["fr","en","es","it","sk","cs"],"sameAs":["https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve","https://www.instagram.com/cl_gestion/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque-clair.png" alt="" width="400" height="240"><span data-voile-libelle>Page introuvable</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/marque.png" alt="" width="400" height="240" data-ouverture-objet>
+  <p class="ouverture-nom">Gestion</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Fiduciaire &amp; marketing · Genève</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="CL Gestion, accueil">
+      <img src="/assets/images/marque.webp" alt="" width="400" height="240"><span class="entete-nom">Gestion</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li style="--i:2"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:3"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:4"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a> <a class="bouton bouton--contour" href="tel:+41223031131">Appeler +41 22 303 11 31</a></p>
+  <p class="menu-infos">Avenue de Frontenex 8, 1207 Genève · Lundi au vendredi, 9 h – 17 h 30</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="introuvable" id="debut">
+  <div class="introuvable-texte">
+    <p class="surtitre hero-sur" data-anime="gsap">Erreur 404</p>
+    <h1 class="hero-titre" data-anime="gsap"><span class="ligne-masque"><span class="hero-ligne">Cette pièce n'est <em>pas</em> au dossier.</span></span></h1>
+    <p class="hero-intro" data-anime="gsap">La page que vous cherchez n&#39;existe pas ou a été reclassée ailleurs.</p>
+    <div class="hero-actions" data-anime="gsap"><a href="/" class="bouton" data-libelle="Accueil" data-action-principale>Retour à l&#39;accueil</a> <a href="/contact" class="bouton bouton--contour" data-libelle="Contact">Nous écrire</a></div>
+    <p class="hero-info" data-anime="gsap" data-info-cle>+41 22 303 11 31 · info@clgestion.ch</p>
+  </div>
+  <figure class="media introuvable-media" data-grok data-fx="zoom" data-iris-centre style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/page-404-mobile-640.webp 640w, /assets/images/grok/page-404-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/page-404-1280.webp" srcset="/assets/images/grok/page-404-640.webp 640w, /assets/images/grok/page-404-1280.webp 1280w, /assets/images/grok/page-404-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Chemise de classement vide posée sur un bureau, un ticket glissé à côté" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-complet-clair.png" alt="CL Gestion, fiduciaire et marketing" width="600" height="535" loading="lazy">
+      <p>Fiduciaire à taille humaine, fondée en 2023 à Genève.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Avenue de Frontenex 8<br>1207 Genève<br>Lundi au vendredi, 9 h – 17 h 30</p>
+      <p><a href="tel:+41223031131">+41 22 303 11 31</a><br><a href="mailto:info@clgestion.ch">info@clgestion.ch</a><br><a href="https://wa.me/41783141514" target="_blank" rel="noopener">WhatsApp +41 78 314 15 14</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Nous suivre</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/cl_gestion/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 2026 CL Gestion</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41223031131">Appeler</a>
+  <a class="bouton bouton--contour" href="https://wa.me/41783141514" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

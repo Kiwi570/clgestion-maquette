@@ -1,0 +1,15 @@
+{
+ "besoins": [
+  "Comptabilité",
+  "Impôts",
+  "TVA et salaires",
+  "Création de société",
+  "Marketing",
+  "Autre"
+ ],
+ "preferences": [
+  "E-mail",
+  "Téléphone",
+  "WhatsApp"
+ ]
+}

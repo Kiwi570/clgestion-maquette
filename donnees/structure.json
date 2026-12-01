@@ -1,0 +1,43 @@
+{
+ "@context": "https://schema.org",
+ "@type": "AccountingService",
+ "name": "CL Gestion",
+ "description": "Fiduciaire et marketing à Genève : comptabilité, impôts, TVA, salaires, création de société et marketing.",
+ "url": "https://clgestion-maquette.vercel.app",
+ "telephone": "+41 22 303 11 31",
+ "email": "info@clgestion.ch",
+ "foundingDate": "2023",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Avenue de Frontenex 8",
+  "postalCode": "1207",
+  "addressLocality": "Genève",
+  "addressCountry": "CH"
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "opens": "09:00",
+   "closes": "17:30"
+  }
+ ],
+ "knowsLanguage": [
+  "fr",
+  "en",
+  "es",
+  "it",
+  "sk",
+  "cs"
+ ],
+ "sameAs": [
+  "https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve",
+  "https://www.instagram.com/cl_gestion/"
+ ]
+}

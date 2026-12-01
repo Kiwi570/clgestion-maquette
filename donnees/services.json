@@ -1,0 +1,123 @@
+{
+ "entreprises": [
+  {
+   "titre": "Administratif & RH",
+   "texte": "Permis de travail, Registre du commerce, gestion du courrier, affiliations sociales et de prévoyance, contrats de travail et de prêt, pactes d'actionnaires, absences maladie."
+  },
+  {
+   "titre": "Comptabilité",
+   "texte": "Tenue en temps réel, consolidation de plusieurs entités, comptes annuels, assistance aux audits et mise en conformité."
+  },
+  {
+   "titre": "Salaires",
+   "texte": "Fiches de paie, prestations sociales, impôt à la source, déclarations sociales et certificats de salaire."
+  },
+  {
+   "titre": "TVA",
+   "texte": "Traitement complet et déclarations de TVA selon la méthode la plus adaptée à votre entreprise."
+  },
+  {
+   "titre": "Impôts",
+   "texte": "Représentation auprès des autorités fiscales, ICC et IFD, taxe professionnelle communale, formulaires 102, 103 et 106."
+  },
+  {
+   "titre": "Création de sociétés",
+   "texte": "Choix de la structure juridique et accompagnement complet : raison individuelle, Sàrl, SA, association ou fondation."
+  },
+  {
+   "titre": "Domiciliation",
+   "texte": "Adresse de siège au centre-ville de Genève, gestion et transmission du courrier entrant."
+  },
+  {
+   "titre": "Gérance",
+   "texte": "Mise à disposition d'un gérant pour votre société et service de représentation légale."
+  },
+  {
+   "titre": "Juridique",
+   "texte": "Procès-verbaux d'assemblées générales et conseils juridiques personnalisés."
+  },
+  {
+   "titre": "Assurances",
+   "texte": "Aide au choix des couvertures adaptées, avec des partenaires sélectionnés."
+  },
+  {
+   "titre": "Audit et révision",
+   "texte": "Révision ordinaire et contrôle restreint, en collaboration avec un partenaire."
+  }
+ ],
+ "particuliers": [
+  {
+   "titre": "Déclaration fiscale",
+   "texte": "Préparation et optimisation pour profiter de vos déductions, réponses à l'administration, contrôle de l'avis de taxation."
+  },
+  {
+   "titre": "Impôt à la source",
+   "texte": "Demande de rectification (DRIS), taxation ordinaire ultérieure (TOU), élection de domicile pour frontaliers, simulation fiscale."
+  },
+  {
+   "titre": "Acomptes provisionnels",
+   "texte": "Modification et détermination des acomptes selon l'évolution de votre situation financière."
+  },
+  {
+   "titre": "Réclamation",
+   "texte": "En cas de différend avec l'Administration fiscale, rédaction et dépôt de réclamations formelles."
+  },
+  {
+   "titre": "Conseils fiscaux et juridiques",
+   "texte": "Des consultations personnalisées en matière fiscale et juridique."
+  },
+  {
+   "titre": "Planification successorale",
+   "texte": "Gestion du patrimoine et préparation de la transmission de vos biens."
+  },
+  {
+   "titre": "Assurances",
+   "texte": "Choix des couvertures adaptées, parmi une sélection de partenaires."
+  }
+ ],
+ "france": [
+  {
+   "titre": "Location meublée (LMNP)",
+   "texte": "Comptabilité au régime réel simplifié, états financiers annuels et liasse fiscale avec les formulaires 2031 et 2033."
+  },
+  {
+   "titre": "Déclarations de revenus et 2778",
+   "texte": "Préparation de votre déclaration française, dépôt du formulaire 2778 pour les revenus de placement de source étrangère, réponses à l'administration et contrôle de l'avis d'imposition."
+  }
+ ],
+ "conseil": [
+  {
+   "titre": "Juridiques",
+   "points": [
+    "Choix de la structure : raison individuelle, Sàrl, SA, fondation, succursale…",
+    "Création complète de votre activité",
+    "Changement de nom, révision des statuts, nouvelle domiciliation"
+   ]
+  },
+  {
+   "titre": "Financiers",
+   "points": [
+    "Conseils en gestion financière",
+    "Rapports mensuels, trimestriels ou semestriels",
+    "Planification fiscale, pour l'entreprise et pour vous",
+    "Business plans sur mesure"
+   ]
+  },
+  {
+   "titre": "Administratifs & RH",
+   "points": [
+    "Contrats de travail, de prêt, de bail, pactes d'actionnaires",
+    "Permis de travail et de séjour",
+    "Affiliations AVS, LPP, LAA, RC professionnelle"
+   ]
+  },
+  {
+   "titre": "Divers",
+   "points": [
+    "Ouverture de comptes bancaires et postaux",
+    "Transactions financières",
+    "Outils de gestion du temps, de facturation et de notes de frais"
+   ]
+  }
+ ]
+}

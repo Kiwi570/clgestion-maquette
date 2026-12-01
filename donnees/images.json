@@ -1,0 +1,1999 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "CL Gestion, fiduciaire et marketing",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "60df78f2ade06202",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 9126,
+      "logo-480.webp": 18258
+    },
+    "media": "c.media({ nom: 'logo', alt: \"CL Gestion, fiduciaire et marketing\", sizes: '240px' })"
+  },
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Bureau en bois clair près d'une haute fenêtre, dossiers rangés et stylo plume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5ba3a120e3302d5e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "37% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 46,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-1024.webp",
+      "grok/accueil-ouverture-1168.webp",
+      "grok/accueil-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-1024.webp": 103058,
+      "grok/accueil-ouverture-1168.webp": 124070,
+      "grok/accueil-ouverture-1600.webp": 176944
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Bureau en bois clair près d'une haute fenêtre, dossiers rangés et stylo plume\", cadrage: '37% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/metier-fiduciaire": {
+    "nom": "grok/metier-fiduciaire",
+    "source": "recu/grok/metier-fiduciaire.jpg",
+    "role": "carte-service",
+    "alt": "Registre ouvert aux colonnes vierges, crayon et classeurs alignés",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "59514a2aa147ac53",
+    "ratio": "4:5",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "39% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 46,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metier-fiduciaire-1168.webp"
+    ],
+    "poids": {
+      "grok/metier-fiduciaire-1168.webp": 169384
+    },
+    "media": "c.media({ nom: 'grok/metier-fiduciaire', alt: \"Registre ouvert aux colonnes vierges, crayon et classeurs alignés\", cadrage: '39% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/metier-conseil": {
+    "nom": "grok/metier-conseil",
+    "source": "recu/grok/metier-conseil.jpg",
+    "role": "carte-service",
+    "alt": "Petite table ronde et deux chaises dans une pièce lumineuse, carnet ouvert",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d94f06098370da00",
+    "ratio": "4:5",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "38% 41%",
+    "sujet": {
+      "x": 9.1,
+      "y": 0,
+      "l": 86.4,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metier-conseil-1168.webp"
+    ],
+    "poids": {
+      "grok/metier-conseil-1168.webp": 167944
+    },
+    "media": "c.media({ nom: 'grok/metier-conseil', alt: \"Petite table ronde et deux chaises dans une pièce lumineuse, carnet ouvert\", cadrage: '38% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/metier-marketing": {
+    "nom": "grok/metier-marketing",
+    "source": "recu/grok/metier-marketing.jpg",
+    "role": "carte-service",
+    "alt": "Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "68f3e54068f38f36",
+    "ratio": "4:5",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 284,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metier-marketing-1168.webp"
+    ],
+    "poids": {
+      "grok/metier-marketing-1168.webp": 196108
+    },
+    "media": "c.media({ nom: 'grok/metier-marketing', alt: \"Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/fiduciaire-ouverture": {
+    "nom": "grok/fiduciaire-ouverture",
+    "source": "recu/grok/fiduciaire-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Longue table de travail avec registres fermés et boîtes d'archives alignées",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "28a625a92b6f17ab",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "36% 52%"
+    },
+    "cadrage": "47% 42%",
+    "sujet": {
+      "x": 21.9,
+      "y": 0,
+      "l": 68.8,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/fiduciaire-ouverture-640.webp",
+      "grok/fiduciaire-ouverture-1280.webp",
+      "grok/fiduciaire-ouverture-1920.webp",
+      "grok/fiduciaire-ouverture-mobile-640.webp",
+      "grok/fiduciaire-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/fiduciaire-ouverture-640.webp": 15946,
+      "grok/fiduciaire-ouverture-1280.webp": 43254,
+      "grok/fiduciaire-ouverture-1920.webp": 75994,
+      "grok/fiduciaire-ouverture-mobile-640.webp": 34088,
+      "grok/fiduciaire-ouverture-mobile-1080.webp": 75774
+    },
+    "media": "c.media({ nom: 'grok/fiduciaire-ouverture', alt: \"Longue table de travail avec registres fermés et boîtes d'archives alignées\", cadrage: '47% 42%', cadrageMobile: '36% 52%', sizes: '100vw', priorite: true })"
+  },
+  "grok/fiduciaire-entreprises": {
+    "nom": "grok/fiduciaire-entreprises",
+    "source": "recu/grok/fiduciaire-entreprises.jpg",
+    "role": "galerie",
+    "alt": "Petit bureau d'entreprise lumineux, deux postes de travail rangés",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "14f01a95a827abf6",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "31% 44%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 93.8,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/fiduciaire-entreprises-1024.webp",
+      "grok/fiduciaire-entreprises-1168.webp",
+      "grok/fiduciaire-entreprises-1600.webp"
+    ],
+    "poids": {
+      "grok/fiduciaire-entreprises-1024.webp": 76450,
+      "grok/fiduciaire-entreprises-1168.webp": 91126,
+      "grok/fiduciaire-entreprises-1600.webp": 139694
+    },
+    "media": "c.media({ nom: 'grok/fiduciaire-entreprises', alt: \"Petit bureau d'entreprise lumineux, deux postes de travail rangés\", cadrage: '31% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/fiduciaire-particuliers": {
+    "nom": "grok/fiduciaire-particuliers",
+    "source": "recu/grok/fiduciaire-particuliers.jpg",
+    "role": "galerie",
+    "alt": "Table de salle à manger le soir, enveloppe et feuilles vierges sous une lampe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e928bff4459cb152",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "41% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/fiduciaire-particuliers-1024.webp",
+      "grok/fiduciaire-particuliers-1168.webp",
+      "grok/fiduciaire-particuliers-1600.webp"
+    ],
+    "poids": {
+      "grok/fiduciaire-particuliers-1024.webp": 48972,
+      "grok/fiduciaire-particuliers-1168.webp": 59396,
+      "grok/fiduciaire-particuliers-1600.webp": 89724
+    },
+    "media": "c.media({ nom: 'grok/fiduciaire-particuliers', alt: \"Table de salle à manger le soir, enveloppe et feuilles vierges sous une lampe\", cadrage: '41% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/fiduciaire-france": {
+    "nom": "grok/fiduciaire-france",
+    "source": "recu/grok/fiduciaire-france.jpg",
+    "role": "galerie",
+    "alt": "Studio meublé lumineux : canapé, table et plantes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1d673dc96a6aa740",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "33% 46%",
+    "sujet": {
+      "x": 3.1,
+      "y": 9.1,
+      "l": 84.4,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/fiduciaire-france-1024.webp",
+      "grok/fiduciaire-france-1168.webp",
+      "grok/fiduciaire-france-1600.webp"
+    ],
+    "poids": {
+      "grok/fiduciaire-france-1024.webp": 98070,
+      "grok/fiduciaire-france-1168.webp": 121626,
+      "grok/fiduciaire-france-1600.webp": 191434
+    },
+    "media": "c.media({ nom: 'grok/fiduciaire-france', alt: \"Studio meublé lumineux : canapé, table et plantes\", cadrage: '33% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/apropos-vision": {
+    "nom": "grok/apropos-vision",
+    "source": "recu/grok/apropos-vision.jpg",
+    "role": "section-fond",
+    "alt": "Vue d'une fenêtre de bureau sur des toits de pierre et un lac au petit matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "396941ce21d5e3b4",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "73% 48%",
+    "sujet": {
+      "x": 34.4,
+      "y": 0,
+      "l": 65.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.81,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/apropos-vision-640.webp",
+      "grok/apropos-vision-1280.webp",
+      "grok/apropos-vision-1920.webp",
+      "grok/apropos-vision-2560.webp",
+      "grok/apropos-vision-mobile-640.webp",
+      "grok/apropos-vision-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/apropos-vision-640.webp": 17088,
+      "grok/apropos-vision-1280.webp": 48616,
+      "grok/apropos-vision-1920.webp": 80934,
+      "grok/apropos-vision-2560.webp": 117722,
+      "grok/apropos-vision-mobile-640.webp": 45946,
+      "grok/apropos-vision-mobile-1080.webp": 85220
+    },
+    "media": "c.media({ nom: 'grok/apropos-vision', alt: \"Vue d'une fenêtre de bureau sur des toits de pierre et un lac au petit matin\", cadrage: '73% 48%', cadrageMobile: '50% 48%', sizes: '100vw' })"
+  },
+  "grok/forfaits-detail": {
+    "nom": "grok/forfaits-detail",
+    "source": "recu/grok/forfaits-detail.jpg",
+    "role": "galerie",
+    "alt": "Calculatrice à l'écran vierge, pince à papier et stylo plume sur papier crème",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e4d37b35a10d17b2",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 92.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 205,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/forfaits-detail-1024.webp",
+      "grok/forfaits-detail-1168.webp",
+      "grok/forfaits-detail-1600.webp"
+    ],
+    "poids": {
+      "grok/forfaits-detail-1024.webp": 61326,
+      "grok/forfaits-detail-1168.webp": 71500,
+      "grok/forfaits-detail-1600.webp": 106308
+    },
+    "media": "c.media({ nom: 'grok/forfaits-detail', alt: \"Calculatrice à l'écran vierge, pince à papier et stylo plume sur papier crème\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/contact-ouverture": {
+    "nom": "grok/contact-ouverture",
+    "source": "recu/grok/contact-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Porte d'entrée en bois d'un immeuble de pierre, plaque de laiton vierge",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9e25287baf6d725a",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "42% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 90.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 185,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-ouverture-1024.webp",
+      "grok/contact-ouverture-1168.webp",
+      "grok/contact-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/contact-ouverture-1024.webp": 214906,
+      "grok/contact-ouverture-1168.webp": 260754,
+      "grok/contact-ouverture-1600.webp": 292850
+    },
+    "media": "c.media({ nom: 'grok/contact-ouverture', alt: \"Porte d'entrée en bois d'un immeuble de pierre, plaque de laiton vierge\", cadrage: '42% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Chemise de classement vide posée sur un bureau, un ticket glissé à côté",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a51ed3eade38d544",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "65% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 12818,
+      "grok/page-404-1280.webp": 43828,
+      "grok/page-404-1920.webp": 77512,
+      "grok/page-404-mobile-640.webp": 24098,
+      "grok/page-404-mobile-1080.webp": 48882
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Chemise de classement vide posée sur un bureau, un ticket glissé à côté\", cadrage: '65% 42%', cadrageMobile: '50% 42%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "equipe-laurent": {
+    "nom": "equipe-laurent",
+    "source": "recu/equipe/laurent-corrado.jpg",
+    "role": "portrait",
+    "alt": "Laurent Corrado, directeur général de CL Gestion",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "374844548a5cc007",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 23.4,
+      "y": 25,
+      "l": 53.4,
+      "h": 75
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 59,
+      "top": 0,
+      "width": 826,
+      "height": 1033,
+      "source": [
+        944,
+        1033
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "944 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,09 fois (source de 826 px après recadrage)"
+    ],
+    "fichiers": [
+      "equipe-laurent-480.webp",
+      "equipe-laurent-720.webp",
+      "equipe-laurent-900.webp"
+    ],
+    "poids": {
+      "equipe-laurent-480.webp": 16126,
+      "equipe-laurent-720.webp": 32112,
+      "equipe-laurent-900.webp": 42844
+    },
+    "media": "c.media({ nom: 'equipe-laurent', alt: \"Laurent Corrado, directeur général de CL Gestion\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-katarina": {
+    "nom": "equipe-katarina",
+    "source": "recu/equipe/katarina-ulas.jpg",
+    "role": "portrait",
+    "alt": "Katarina Ulas, comptable spécialiste en fiscalité française",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "05f4a0cae8c60e7c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 17.8,
+      "y": 18.8,
+      "l": 64.4,
+      "h": 81.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 10,
+      "top": 0,
+      "width": 876,
+      "height": 1095,
+      "source": [
+        896,
+        1095
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "896 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-katarina-480.webp",
+      "equipe-katarina-720.webp",
+      "equipe-katarina-900.webp"
+    ],
+    "poids": {
+      "equipe-katarina-480.webp": 20696,
+      "equipe-katarina-720.webp": 39912,
+      "equipe-katarina-900.webp": 52384
+    },
+    "media": "c.media({ nom: 'equipe-katarina', alt: \"Katarina Ulas, comptable spécialiste en fiscalité française\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-bastien": {
+    "nom": "equipe-bastien",
+    "source": "recu/equipe/bastien-sumi.jpg",
+    "role": "portrait",
+    "alt": "Bastien Sumi, responsable marketing et communication",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "56c78da79d5e1412",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 34%",
+    "sujet": {
+      "x": 20.8,
+      "y": 13.4,
+      "l": 50,
+      "h": 86.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 90,
+      "width": 1086,
+      "height": 1358,
+      "source": [
+        1086,
+        1448
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1086 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-bastien-480.webp",
+      "equipe-bastien-720.webp",
+      "equipe-bastien-900.webp"
+    ],
+    "poids": {
+      "equipe-bastien-480.webp": 24760,
+      "equipe-bastien-720.webp": 52580,
+      "equipe-bastien-900.webp": 76844
+    },
+    "media": "c.media({ nom: 'equipe-bastien', alt: \"Bastien Sumi, responsable marketing et communication\", cadrage: '50% 34%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "creation-velo": {
+    "nom": "creation-velo",
+    "source": "recu/traditionnel-digital-9.png",
+    "role": "galerie",
+    "alt": "Enseigne ronde Vélo de fonction au mur d'une boutique de vélos",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e2fcc3b85748d6ca",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 86,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "creation-velo-1024.webp",
+      "creation-velo-1168.webp",
+      "creation-velo-1600.webp"
+    ],
+    "poids": {
+      "creation-velo-1024.webp": 90526,
+      "creation-velo-1168.webp": 109476,
+      "creation-velo-1600.webp": 156554
+    },
+    "media": "c.media({ nom: 'creation-velo', alt: \"Enseigne ronde Vélo de fonction au mur d'une boutique de vélos\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-feltrag": {
+    "nom": "creation-feltrag",
+    "source": "recu/traditionnel-digital-10.png",
+    "role": "galerie",
+    "alt": "Carton d'expédition au logo FELTRAG",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "355668e9a16fd162",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 24,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "creation-feltrag-1024.webp",
+      "creation-feltrag-1168.webp",
+      "creation-feltrag-1600.webp"
+    ],
+    "poids": {
+      "creation-feltrag-1024.webp": 82908,
+      "creation-feltrag-1168.webp": 103786,
+      "creation-feltrag-1600.webp": 158132
+    },
+    "media": "c.media({ nom: 'creation-feltrag', alt: \"Carton d'expédition au logo FELTRAG\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-feso": {
+    "nom": "creation-feso",
+    "source": "recu/traditionnel-digital-11.png",
+    "role": "galerie",
+    "alt": "Logo FESO AG en relief au mur d'une réception",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1bde7e00893d1d99",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 39,
+      "top": 0,
+      "width": 1365,
+      "height": 1024,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1365 px après recadrage)"
+    ],
+    "fichiers": [
+      "creation-feso-1024.webp",
+      "creation-feso-1168.webp",
+      "creation-feso-1600.webp"
+    ],
+    "poids": {
+      "creation-feso-1024.webp": 36318,
+      "creation-feso-1168.webp": 45398,
+      "creation-feso-1600.webp": 71526
+    },
+    "media": "c.media({ nom: 'creation-feso', alt: \"Logo FESO AG en relief au mur d'une réception\", cadrage: '50% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-buondi": {
+    "nom": "creation-buondi",
+    "source": "recu/traditionnel-digital-2.jpg",
+    "role": "galerie",
+    "alt": "Papeterie Buondì : papier à lettres, enveloppe, cartes et menu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bd7161eca94418ae",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 9.1,
+      "l": 100,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "creation-buondi-1024.webp",
+      "creation-buondi-1168.webp",
+      "creation-buondi-1600.webp"
+    ],
+    "poids": {
+      "creation-buondi-1024.webp": 99900,
+      "creation-buondi-1168.webp": 125116,
+      "creation-buondi-1600.webp": 205784
+    },
+    "media": "c.media({ nom: 'creation-buondi', alt: \"Papeterie Buondì : papier à lettres, enveloppe, cartes et menu\", cadrage: '50% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-buondi-enseigne": {
+    "nom": "creation-buondi-enseigne",
+    "source": "recu/simulation-logo-buondi.jpg",
+    "role": "galerie",
+    "alt": "Enseigne Buondì suspendue sur un mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8f1c1ebc27514de0",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0.3,
+      "y": 4.3,
+      "l": 99.3,
+      "h": 91.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 56,
+      "top": 0,
+      "width": 1889,
+      "height": 1417,
+      "source": [
+        2000,
+        1417
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "creation-buondi-enseigne-1024.webp",
+      "creation-buondi-enseigne-1168.webp",
+      "creation-buondi-enseigne-1600.webp"
+    ],
+    "poids": {
+      "creation-buondi-enseigne-1024.webp": 79112,
+      "creation-buondi-enseigne-1168.webp": 100992,
+      "creation-buondi-enseigne-1600.webp": 186914
+    },
+    "media": "c.media({ nom: 'creation-buondi-enseigne', alt: \"Enseigne Buondì suspendue sur un mur de pierre\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-klingtee": {
+    "nom": "creation-klingtee",
+    "source": "recu/traditionnel-digital-4.webp",
+    "role": "galerie",
+    "alt": "Logo Klingtee, massage thaï à Genève, sur une vitrine",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b8ffaa4df1b7ddb9",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 28,
+      "top": 0,
+      "width": 1905,
+      "height": 1429,
+      "source": [
+        2000,
+        1429
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "creation-klingtee-1024.webp",
+      "creation-klingtee-1168.webp",
+      "creation-klingtee-1600.webp"
+    ],
+    "poids": {
+      "creation-klingtee-1024.webp": 21710,
+      "creation-klingtee-1168.webp": 25664,
+      "creation-klingtee-1600.webp": 37658
+    },
+    "media": "c.media({ nom: 'creation-klingtee', alt: \"Logo Klingtee, massage thaï à Genève, sur une vitrine\", cadrage: '50% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-gestion-compta": {
+    "nom": "creation-gestion-compta",
+    "source": "recu/traditionnel-digital-12.webp",
+    "role": "galerie",
+    "alt": "Cartes de visite Gestion & Compta posées sur du marbre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "81e8b9bf58b6f771",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "42% 50%",
+    "sujet": {
+      "x": 12.5,
+      "y": 23.1,
+      "l": 75,
+      "h": 68.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 50,
+      "width": 1296,
+      "height": 972,
+      "source": [
+        1296,
+        1140
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,23 fois (source de 1296 px après recadrage)"
+    ],
+    "fichiers": [
+      "creation-gestion-compta-1024.webp",
+      "creation-gestion-compta-1168.webp",
+      "creation-gestion-compta-1600.webp"
+    ],
+    "poids": {
+      "creation-gestion-compta-1024.webp": 29834,
+      "creation-gestion-compta-1168.webp": 35502,
+      "creation-gestion-compta-1600.webp": 51058
+    },
+    "media": "c.media({ nom: 'creation-gestion-compta', alt: \"Cartes de visite Gestion & Compta posées sur du marbre\", cadrage: '42% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-marche": {
+    "nom": "creation-marche",
+    "source": "recu/traditionnel-digital-8.webp",
+    "role": "galerie",
+    "alt": "Cartes de visite du Marché à la Ferme en éventail",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f57b0442e92c0f9c",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 43%",
+    "sujet": {
+      "x": 12.5,
+      "y": 20.3,
+      "l": 75,
+      "h": 52.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.78,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        1500,
+        1142
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "creation-marche-1024.webp",
+      "creation-marche-1168.webp",
+      "creation-marche-1600.webp"
+    ],
+    "poids": {
+      "creation-marche-1024.webp": 34596,
+      "creation-marche-1168.webp": 41762,
+      "creation-marche-1600.webp": 62644
+    },
+    "media": "c.media({ nom: 'creation-marche', alt: \"Cartes de visite du Marché à la Ferme en éventail\", cadrage: '48% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-pain": {
+    "nom": "creation-pain",
+    "source": "recu/traditionnel-digital-6.jpg",
+    "role": "galerie",
+    "alt": "Petit pain marqué au fer d'un T",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4b2e1ca702e1caea",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 61%",
+    "sujet": {
+      "x": 19.7,
+      "y": 26.1,
+      "l": 52.5,
+      "h": 56.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1904,
+      "height": 1428,
+      "source": [
+        2000,
+        1428
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "creation-pain-1024.webp",
+      "creation-pain-1168.webp",
+      "creation-pain-1600.webp"
+    ],
+    "poids": {
+      "creation-pain-1024.webp": 82066,
+      "creation-pain-1168.webp": 105318,
+      "creation-pain-1600.webp": 185822
+    },
+    "media": "c.media({ nom: 'creation-pain', alt: \"Petit pain marqué au fer d'un T\", cadrage: '46% 61%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-marche-logo": {
+    "nom": "creation-marche-logo",
+    "source": "recu/traditionnel-digital-5.webp",
+    "role": "galerie",
+    "alt": "Logo du Marché à la Ferme imprimé sur bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ad76f8dafb136dbd",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 9.4,
+      "y": 13.6,
+      "l": 87.6,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 209,
+      "top": 0,
+      "width": 1783,
+      "height": 1337,
+      "source": [
+        2000,
+        1337
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "creation-marche-logo-1024.webp",
+      "creation-marche-logo-1168.webp",
+      "creation-marche-logo-1600.webp"
+    ],
+    "poids": {
+      "creation-marche-logo-1024.webp": 72276,
+      "creation-marche-logo-1168.webp": 87490,
+      "creation-marche-logo-1600.webp": 134210
+    },
+    "media": "c.media({ nom: 'creation-marche-logo', alt: \"Logo du Marché à la Ferme imprimé sur bois\", cadrage: '50% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-ctm": {
+    "nom": "creation-ctm",
+    "source": "recu/traditionnel-digital-7.jpg",
+    "role": "galerie",
+    "alt": "Carte de rendez-vous du Centre de Thérapie de la Main",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c22c4a444f96c640",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 68%",
+    "sujet": {
+      "x": 13,
+      "y": 21.7,
+      "l": 78.2,
+      "h": 73.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1896,
+      "height": 1422,
+      "source": [
+        1978,
+        1422
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "creation-ctm-1024.webp",
+      "creation-ctm-1168.webp",
+      "creation-ctm-1600.webp"
+    ],
+    "poids": {
+      "creation-ctm-1024.webp": 35136,
+      "creation-ctm-1168.webp": 41262,
+      "creation-ctm-1600.webp": 60250
+    },
+    "media": "c.media({ nom: 'creation-ctm', alt: \"Carte de rendez-vous du Centre de Thérapie de la Main\", cadrage: '48% 68%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "creation-dogod": {
+    "nom": "creation-dogod",
+    "source": "recu/traditionnel-digital-15.jpg",
+    "role": "vignette",
+    "alt": "Logo DOGOD, accessoires pour chien",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1a7cec8a2965e927",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 19,
+      "y": 18.8,
+      "l": 66.3,
+      "h": 59.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1069,
+      "height": 1069,
+      "source": [
+        1080,
+        1069
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "creation-dogod-640.webp",
+      "creation-dogod-800.webp"
+    ],
+    "poids": {
+      "creation-dogod-640.webp": 60720,
+      "creation-dogod-800.webp": 80732
+    },
+    "media": "c.media({ nom: 'creation-dogod', alt: \"Logo DOGOD, accessoires pour chien\", cadrage: '50% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  }
+}

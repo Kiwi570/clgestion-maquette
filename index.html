@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CL Gestion · Fiduciaire et marketing à Genève</title>
+<meta name="description" content="Fiduciaire à Genève : comptabilité, impôts, TVA, salaires, création de société et marketing, avec un seul interlocuteur. Premier entretien gratuit.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://clgestion-maquette.vercel.app/">
+<style>:root{--fond:#F5F1EA;--texte:#15130F;--voile-fond:#15130F;--ouverture-fond:#F5F1EA;--menu-fond:#F5F1EA}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F5F1EA">
+<link rel="icon" href="/assets/images/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CL Gestion">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="CL Gestion · Fiduciaire et marketing à Genève">
+<meta property="og:description" content="Fiduciaire à Genève : comptabilité, impôts, TVA, salaires, création de société et marketing, avec un seul interlocuteur. Premier entretien gratuit.">
+<meta property="og:url" content="https://clgestion-maquette.vercel.app/">
+<meta property="og:image" content="https://clgestion-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CL Gestion, fiduciaire et marketing à Genève">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"CL Gestion","description":"Fiduciaire et marketing à Genève : comptabilité, impôts, TVA, salaires, création de société et marketing.","url":"https://clgestion-maquette.vercel.app","telephone":"+41 22 303 11 31","email":"info@clgestion.ch","foundingDate":"2023","address":{"@type":"PostalAddress","streetAddress":"Avenue de Frontenex 8","postalCode":"1207","addressLocality":"Genève","addressCountry":"CH"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:30"}],"knowsLanguage":["fr","en","es","it","sk","cs"],"sameAs":["https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve","https://www.instagram.com/cl_gestion/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque-clair.png" alt="" width="400" height="240"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/marque.png" alt="" width="400" height="240" data-ouverture-objet>
+  <p class="ouverture-nom">Gestion</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Fiduciaire &amp; marketing · Genève</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="CL Gestion, accueil" aria-current="page">
+      <img src="/assets/images/marque.webp" alt="" width="400" height="240"><span class="entete-nom">Gestion</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li style="--i:2"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:3"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:4"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a> <a class="bouton bouton--contour" href="tel:+41223031131">Appeler +41 22 303 11 31</a></p>
+  <p class="menu-infos">Avenue de Frontenex 8, 1207 Genève · Lundi au vendredi, 9 h – 17 h 30</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero" id="debut">
+  <div class="hero-texte">
+    <p class="surtitre hero-sur" data-anime="gsap">Fiduciaire à Genève</p>
+    <h1 class="hero-titre" data-anime="gsap"><span class="ligne-masque"><span class="hero-ligne">Vos chiffres,</span></span><span class="ligne-masque"><span class="hero-ligne"><em>un seul</em></span></span><span class="ligne-masque"><span class="hero-ligne">interlocuteur.</span></span></h1>
+    <p class="hero-intro masque-ecran-tres-bas" data-anime="gsap">Comptabilité, impôts, TVA, salaires, création de société et marketing : CL Gestion s&#39;occupe de tout pour les indépendants, les PME, les particuliers et les frontaliers.</p>
+    <div class="hero-actions" data-anime="gsap">
+      <a href="/contact#rendez-vous" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Prendre rendez-vous gratuit</a>
+      <a href="/forfaits" class="bouton bouton--contour masque-ecran-tres-bas" data-libelle="Forfaits">Voir les forfaits</a>
+    </div>
+    <p class="statut hero-info" data-anime="gsap" data-info-cle data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Lundi au vendredi, 9 h – 17 h 30</span><span class="statut-suite"> · réponse sous 24 h</span></p>
+  </div>
+  <div class="hero-visuel">
+    <figure class="media hero-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:40% 50%">
+  <picture>
+    <img src="/assets/images/grok/accueil-ouverture-1600.webp" srcset="/assets/images/grok/accueil-ouverture-1024.webp 1024w, /assets/images/grok/accueil-ouverture-1168.webp 1168w, /assets/images/grok/accueil-ouverture-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Bureau en bois clair près d&#39;une haute fenêtre, dossiers rangés et stylo plume" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="pile" data-anime="gsap" data-iris-centre data-superpose role="img" aria-label="Pièces comptables rangées en pile : facture, ticket, fiche de salaire, relevé et bilan">
+      <div class="piece" style="--x:-4%;--y:6%;--r:-6deg;--i:0"><div class="piece-deco"><div class="feuille" aria-hidden="true"><span class="piece-titre">Facture</span><i style="width:70%"></i><i style="width:45%"></i><i style="width:80%"></i><i style="width:30%"></i></div></div></div><div class="piece piece--etroite" style="--x:20%;--y:-4%;--r:5deg;--i:1"><div class="piece-deco"><div class="feuille" aria-hidden="true"><span class="piece-titre">Ticket</span><i style="width:50%"></i><i style="width:70%"></i><i style="width:40%"></i><i style="width:60%"></i><i style="width:35%"></i></div></div></div><div class="piece" style="--x:-10%;--y:14%;--r:-2deg;--i:2"><div class="piece-deco"><div class="feuille" aria-hidden="true"><span class="piece-titre">Fiche de salaire</span><i style="width:80%"></i><i style="width:60%"></i><i style="width:75%"></i></div></div></div><div class="piece" style="--x:8%;--y:22%;--r:3deg;--i:3"><div class="piece-deco"><div class="feuille" aria-hidden="true"><span class="piece-titre">Relevé</span><i style="width:65%"></i><i style="width:85%"></i><i style="width:50%"></i><i style="width:70%"></i></div></div></div><div class="piece piece--dessus" style="--x:2%;--y:30%;--r:-1deg;--i:4"><div class="piece-deco" data-effet="pile"><div class="feuille" aria-hidden="true"><span class="piece-titre">Bilan annuel</span><i style="width:90%"></i><i style="width:60%"></i><i style="width:75%"></i><i style="width:40%"></i><span class="piece-coche">✓</span></div></div></div>
+    </div>
+  </div>
+</section>
+<section class="profils fond-lin" id="profils">
+  <svg class="filets" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M0 40H1200M0 90H1200M0 140H1200M0 190H1200" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">Pour qui</p>
+      <h2 data-anime="lignes">Vous êtes…</h2>
+      <p class="tete-texte" data-anime>Choisissez votre situation : chaque profil a ses démarches, nous les connaissons.</p>
+    </div>
+    <ul class="profils-grille" data-anime="cascade">
+      <li class="profil"><a href="/forfaits#fiduciaire" data-libelle="Forfaits">
+        <span class="profil-num">01</span>
+        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 30h24M12 22h24M12 14h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="profil-titre">Indépendant·e</span>
+        <span class="profil-texte">Création de votre activité, affiliations AVS, comptabilité et déclaration fiscale personnelle.</span>
+        <span class="profil-lien">Forfait Indépendant dès CHF 139.– <span aria-hidden="true">→</span></span>
+      </a></li><li class="profil"><a href="/fiduciaire#entreprises" data-libelle="Fiduciaire &amp; conseil">
+        <span class="profil-num">02</span>
+        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 36V16l14-6 14 6v20M18 36V24h12v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="profil-titre">Start-up ou PME</span>
+        <span class="profil-texte">Création de Sàrl ou de SA, TVA, salaires, comptes annuels et déclaration de la société.</span>
+        <span class="profil-lien">Services aux entreprises <span aria-hidden="true">→</span></span>
+      </a></li><li class="profil"><a href="/fiduciaire#particuliers" data-libelle="Fiduciaire &amp; conseil">
+        <span class="profil-num">03</span>
+        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 22l14-12 14 12M14 20v16h20V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="profil-titre">Particulier en Suisse</span>
+        <span class="profil-texte">Déclaration d&#39;impôts, impôt à la source, acomptes provisionnels, réclamations et succession.</span>
+        <span class="profil-lien">Services aux particuliers <span aria-hidden="true">→</span></span>
+      </a></li><li class="profil"><a href="/fiduciaire#france" data-libelle="Fiduciaire &amp; conseil">
+        <span class="profil-num">04</span>
+        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8v32M10 18h28M10 30h28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="profil-titre">Frontalier ou revenus en France</span>
+        <span class="profil-texte">Déclaration française, formulaire 2778 et location meublée (LMNP), préparés depuis Genève.</span>
+        <span class="profil-lien">Frontaliers &amp; France <span aria-hidden="true">→</span></span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+<section class="metiers conteneur" id="services">
+  <div class="tete-section tete-section--ligne">
+    <div><p class="surtitre">Nos services</p>
+    <h2 data-anime="lignes">Trois métiers, <em>un seul</em> bureau.</h2></div>
+    <p class="tete-texte" data-anime>Vous n&#39;avez plus à coordonner un comptable, un conseiller et une agence : tout passe par la même personne.</p>
+  </div>
+  <div class="metiers-grille">
+    <article class="metier" data-anime style="--delai:0s">
+      <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/metier-fiduciaire-1168.webp" srcset="/assets/images/grok/metier-fiduciaire-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 31vw" alt="Registre ouvert aux colonnes vierges, crayon et classeurs alignés" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="metier-corps">
+        <h3>Fiduciaire</h3>
+        <p>Nous vous accompagnons dans votre gestion financière et administrative.</p>
+        <ul><li>Comptabilité et comptes annuels</li><li>Salaires et TVA</li><li>Impôts et création de société</li></ul>
+        <a class="lien-fleche" href="/fiduciaire#entreprises" data-libelle="Fiduciaire &amp; conseil">Fiduciaire <span aria-hidden="true">→</span></a>
+      </div>
+    </article><article class="metier" data-anime style="--delai:0.12s">
+      <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/metier-conseil-1168.webp" srcset="/assets/images/grok/metier-conseil-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 31vw" alt="Petite table ronde et deux chaises dans une pièce lumineuse, carnet ouvert" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="metier-corps">
+        <h3>Conseil</h3>
+        <p>Optimisez votre développement et réalisez vos objectifs avec notre expertise.</p>
+        <ul><li>Structure juridique et statuts</li><li>Planification fiscale, business plan</li><li>Contrats, permis, affiliations</li></ul>
+        <a class="lien-fleche" href="/fiduciaire#conseil" data-libelle="Fiduciaire &amp; conseil">Conseil <span aria-hidden="true">→</span></a>
+      </div>
+    </article><article class="metier" data-anime style="--delai:0.24s">
+      <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/metier-marketing-1168.webp" srcset="/assets/images/grok/metier-marketing-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 31vw" alt="Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="metier-corps">
+        <h3>Marketing</h3>
+        <p>Distinguez-vous de vos concurrents et attirez un plus grand nombre de clients.</p>
+        <ul><li>Logo, cartes, brochures</li><li>Site Internet et référencement</li><li>Campagnes et réseaux sociaux</li></ul>
+        <a class="lien-fleche" href="/marketing" data-libelle="Marketing">Marketing <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="ticket-section fond-encre" id="en-bref">
+  <div class="conteneur ticket-grille">
+    <div class="ticket-texte">
+      <p class="surtitre">En quelques lignes</p>
+      <h2 data-anime="lignes">Le compte <em>est bon.</em></h2>
+      <p data-anime>Une fiduciaire à taille humaine, fondée en 2023, qui parle français, anglais, espagnol, italien, slovaque et tchèque.</p>
+      <ul class="langues-pastilles" data-anime="cascade"><li lang="fr">Français</li><li lang="en">English</li><li lang="es">Español</li><li lang="it">Italiano</li><li lang="sk">Slovenčina</li><li lang="cs">Čeština</li></ul>
+    </div>
+    <div class="ticket-cadre">
+      <div class="ticket" data-effet="ticket">
+        <p class="ticket-entete">CL Gestion · Genève</p>
+        <hr class="ticket-tirets">
+        <dl class="ticket-lignes">
+          <div class="ticket-ligne"><dt>Clients accompagnés</dt><dd>+<span data-compteur="150">150</span></dd></div><div class="ticket-ligne"><dt>Langues parlées</dt><dd><span data-compteur="6">6</span></dd></div><div class="ticket-ligne"><dt>Délai de réponse</dt><dd><span data-compteur="24">24</span> h</dd></div><div class="ticket-ligne"><dt>Création de CL Gestion</dt><dd><span >2023</span></dd></div>
+          <div class="ticket-ligne ticket-total"><dt>Total</dt><dd>1 interlocuteur</dd></div>
+        </dl>
+        <hr class="ticket-tirets">
+        <p class="ticket-merci">Merci de votre confiance</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="forfaits-cles conteneur" id="forfaits">
+  <div class="tete-section tete-section--ligne">
+    <div><p class="surtitre">Nos forfaits clés</p>
+    <h2 data-anime="lignes">Des prix <em>clairs,</em> dès le départ.</h2></div>
+    <p class="tete-texte" data-anime>Prix de départ, ajustés à votre volume. Le premier entretien est gratuit.</p>
+  </div>
+  <ul class="forfaits-grille" data-anime="cascade">
+    <li class="forfait">
+      <h3>Indépendant</h3>
+      <p class="forfait-phrase">Solution complète pour votre activité d&#39;indépendant·e.</p>
+      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur" data-compteur="139">139</strong><span class="prix-suite">.– / mois</span></p>
+      <ul class="forfait-inclus"><li>Création de l&#39;activité indépendante : permis de travail (si besoin), affiliations AVS, APG, LAA et RC professionnelle, registre du commerce (si besoin)</li><li>Gestion administrative &amp; RH (3 heures incluses)</li><li>Saisie des pièces comptables (jusqu&#39;à 200 par année)</li><li>États financiers annuels</li></ul>
+      <a class="bouton bouton--contour" href="/contact?forfait=independant#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
+    </li><li class="forfait">
+      <h3>Branding &amp; Web</h3>
+      <p class="forfait-phrase">Votre identité visuelle et numérique, pour être vu.</p>
+      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur" data-compteur="179">179</strong><span class="prix-suite">.– / mois</span></p>
+      <ul class="forfait-inclus"><li>Création du logo</li><li>Réalisation de la carte de visite</li><li>Enregistrement du nom de domaine</li><li>Création d&#39;e-mail(s)</li></ul>
+      <a class="bouton bouton--contour" href="/contact?forfait=branding-web#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
+    </li><li class="forfait forfait--fonce">
+      <h3>Start-up</h3>
+      <p class="forfait-phrase">Création de votre société, de votre identité visuelle et numérique, et gestion intégrale de votre activité.</p>
+      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur" data-compteur="590">590</strong><span class="prix-suite">.– / mois</span></p>
+      <ul class="forfait-inclus"><li>Création de la société (frais de notaire inclus)</li><li>Logo, carte de visite, nom de domaine, e-mail(s) et site Internet</li><li>Gestion administrative &amp; RH</li><li>Saisie des pièces comptables (jusqu&#39;à 200 par année)</li></ul>
+      <a class="bouton" href="/contact?forfait=start-up#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
+    </li>
+  </ul>
+  <p class="centre" data-anime><a href="/forfaits" class="lien-fleche" data-libelle="Forfaits">Comparer tous les forfaits <span aria-hidden="true">→</span></a></p>
+</section>
+<section class="methode fond-lin" id="methode">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">Comment ça se passe</p>
+      <h2 data-anime="lignes">Quatre étapes, puis on <em>s'occupe</em> du reste.</h2>
+    </div>
+    <div class="methode-piste">
+      <svg class="methode-trait" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M0 10H1000" fill="none" stroke="#901814" stroke-width="2" stroke-dasharray="1 0"/></svg>
+      <ol class="methode-etapes" data-anime="cascade">
+        <li class="etape">
+          <span class="etape-num">1</span>
+          <h3>Premier entretien gratuit</h3>
+          <p>Nous faisons le point sur votre situation, vos besoins et vos échéances.</p>
+        </li><li class="etape">
+          <span class="etape-num">2</span>
+          <h3>Une offre sur mesure</h3>
+          <p>Un forfait au prix annoncé, ou une offre modulable selon votre activité.</p>
+        </li><li class="etape etape--tampon">
+          <span class="etape-num">3</span>
+          <h3>Nous prenons le relais</h3>
+          <p>Comptabilité, salaires, TVA, impôts : votre interlocuteur s&#39;en charge.</p>
+          <span class="tampon" data-effet="tampon" aria-hidden="true">Pris en charge</span>
+        </li><li class="etape">
+          <span class="etape-num">4</span>
+          <h3>Un suivi régulier</h3>
+          <p>Un suivi personnalisé de votre activité, et une réponse sous 24 h.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section class="creations" id="creations">
+  <div class="conteneur tete-section tete-section--ligne">
+    <div><p class="surtitre">Marketing</p>
+    <h2 data-anime="lignes">Des marques <em>créées</em> ici.</h2></div>
+    <div><p class="tete-texte" data-anime>Logos, cartes de visite, enseignes, sites : quelques réalisations de CL Gestion pour ses clients.</p>
+    <p data-anime><a href="/marketing" class="lien-fleche" data-libelle="Marketing">Voir le marketing <span aria-hidden="true">→</span></a></p></div>
+  </div>
+  <div class="rangee-fenetre" data-galerie role="region" aria-label="Créations marketing, faites défiler" tabindex="0">
+    <ul class="rangee" data-effet="rangee">
+      <li class="creation">
+        <figure class="media creation-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/creation-velo-1600.webp" srcset="/assets/images/creation-velo-1024.webp 1024w, /assets/images/creation-velo-1168.webp 1168w, /assets/images/creation-velo-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Enseigne ronde Vélo de fonction au mur d&#39;une boutique de vélos" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="creation-legende"><strong>Vélo de fonction</strong> · Logo et enseigne</p>
+      </li><li class="creation">
+        <figure class="media creation-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/creation-feltrag-1600.webp" srcset="/assets/images/creation-feltrag-1024.webp 1024w, /assets/images/creation-feltrag-1168.webp 1168w, /assets/images/creation-feltrag-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Carton d&#39;expédition au logo FELTRAG" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="creation-legende"><strong>FELTRAG</strong> · Logo et emballage</p>
+      </li><li class="creation">
+        <figure class="media creation-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/creation-buondi-1600.webp" srcset="/assets/images/creation-buondi-1024.webp 1024w, /assets/images/creation-buondi-1168.webp 1168w, /assets/images/creation-buondi-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Papeterie Buondì : papier à lettres, enveloppe, cartes et menu" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="creation-legende"><strong>Buondì</strong> · Papeterie et menu</p>
+      </li><li class="creation">
+        <figure class="media creation-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/creation-feso-1600.webp" srcset="/assets/images/creation-feso-1024.webp 1024w, /assets/images/creation-feso-1168.webp 1168w, /assets/images/creation-feso-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Logo FESO AG en relief au mur d&#39;une réception" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="creation-legende"><strong>FESO AG</strong> · Logo</p>
+      </li><li class="creation">
+        <figure class="media creation-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/creation-buondi-enseigne-1600.webp" srcset="/assets/images/creation-buondi-enseigne-1024.webp 1024w, /assets/images/creation-buondi-enseigne-1168.webp 1168w, /assets/images/creation-buondi-enseigne-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Enseigne Buondì suspendue sur un mur de pierre" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="creation-legende"><strong>Buondì</strong> · Enseigne</p>
+      </li><li class="creation">
+        <figure class="media creation-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/creation-klingtee-1600.webp" srcset="/assets/images/creation-klingtee-1024.webp 1024w, /assets/images/creation-klingtee-1168.webp 1168w, /assets/images/creation-klingtee-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Logo Klingtee, massage thaï à Genève, sur une vitrine" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="creation-legende"><strong>Klingtee</strong> · Logo et vitrine</p>
+      </li><li class="creation">
+        <figure class="media creation-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/creation-ctm-1600.webp" srcset="/assets/images/creation-ctm-1024.webp 1024w, /assets/images/creation-ctm-1168.webp 1168w, /assets/images/creation-ctm-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Carte de rendez-vous du Centre de Thérapie de la Main" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="creation-legende"><strong>Centre de Thérapie de la Main</strong> · Carte de rendez-vous</p>
+      </li><li class="creation">
+        <figure class="media creation-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/creation-marche-1600.webp" srcset="/assets/images/creation-marche-1024.webp 1024w, /assets/images/creation-marche-1168.webp 1168w, /assets/images/creation-marche-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Cartes de visite du Marché à la Ferme en éventail" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="creation-legende"><strong>Marché à la Ferme</strong> · Cartes de visite</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="equipe-accueil fond-encre" id="equipe">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <div><p class="surtitre">L&#39;équipe</p>
+      <h2 data-anime="lignes">Trois spécialistes, <em>six</em> langues.</h2></div>
+      <div><p class="tete-texte" data-anime>Vous savez à qui vous parlez : la personne qui tient vos comptes est celle qui vous répond.</p>
+      <p data-anime><a href="/a-propos#equipe" class="lien-fleche" data-libelle="À propos">Qui sommes-nous <span aria-hidden="true">→</span></a></p></div>
+    </div>
+    <ul class="equipe-grille" tabindex="0" aria-label="L&#39;équipe de CL Gestion">
+      <li class="membre">
+        <figure class="media membre-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-laurent-900.webp" srcset="/assets/images/equipe-laurent-480.webp 480w, /assets/images/equipe-laurent-720.webp 720w, /assets/images/equipe-laurent-900.webp 900w" sizes="(max-width: 760px) 80vw, 28vw" alt="Laurent Corrado, directeur général de CL Gestion" width="900" height="1126" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Laurent Corrado</h3>
+        <p class="membre-role">Directeur général</p>
+        <p class="membre-spec">Comptable, spécialiste en comptabilité et fiscalité suisses</p>
+      </li><li class="membre">
+        <figure class="media membre-media" data-anime="rideau" style="--delai:0.15s" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-katarina-900.webp" srcset="/assets/images/equipe-katarina-480.webp 480w, /assets/images/equipe-katarina-720.webp 720w, /assets/images/equipe-katarina-900.webp 900w" sizes="(max-width: 760px) 80vw, 28vw" alt="Katarina Ulas, comptable spécialiste en fiscalité française" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Katarina Ulas</h3>
+        <p class="membre-role">Comptable</p>
+        <p class="membre-spec">Spécialiste en comptabilité suisse et fiscalité française</p>
+      </li><li class="membre">
+        <figure class="media membre-media" data-anime="rideau" style="--delai:0.3s" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-bastien-900.webp" srcset="/assets/images/equipe-bastien-480.webp 480w, /assets/images/equipe-bastien-720.webp 720w, /assets/images/equipe-bastien-900.webp 900w" sizes="(max-width: 760px) 80vw, 28vw" alt="Bastien Sumi, responsable marketing et communication" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Bastien Sumi</h3>
+        <p class="membre-role">Responsable marketing et communication</p>
+        <p class="membre-spec">Identité visuelle, site Internet, campagnes et réseaux sociaux</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="avis" id="avis">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">Ils nous font confiance</p>
+      <h2 data-anime="lignes">Ce qu'en disent nos <em>clients.</em></h2>
+    </div>
+    <ul class="avis-grille" data-anime="cascade" tabindex="0" aria-label="Avis de clients">
+      <li class="avis-carte">
+        <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
+        <blockquote><p>«&nbsp;Laurent est disponible, compétent et toujours prêt à répondre à toutes les questions.&nbsp;»</p></blockquote>
+        <p class="avis-auteur"><strong>Marta Rozzoni</strong><br>Déclaration d&#39;impôts</p>
+      </li><li class="avis-carte">
+        <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
+        <blockquote><p>«&nbsp;Accompagnement personnalisé, disponibilité et compétence !&nbsp;»</p></blockquote>
+        <p class="avis-auteur"><strong>Vélo de fonction</strong><br>Gestion de la Sàrl</p>
+      </li><li class="avis-carte">
+        <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
+        <blockquote><p>«&nbsp;C&#39;est un vrai plaisir de travailler avec lui.&nbsp;»</p></blockquote>
+        <p class="avis-auteur"><strong>Centre de Thérapie de la Main</strong><br>Création de la société, site, logo, cartes de visite et comptabilité</p>
+      </li>
+    </ul>
+  </div>
+  <div class="logos-ruban">
+    <p class="visuellement-cache">Quelques clients de CL Gestion</p>
+    <div class="logos-fenetre" id="logos" data-boucle-css>
+      <ul class="logos-piste" data-effet="logos"><li><img src="/assets/images/logos/physio-noirettes.png" alt="Physiothérapie des Noirettes" loading="lazy" height="56"></li><li><img src="/assets/images/logos/velo-de-fonction.png" alt="Vélo de fonction" loading="lazy" height="56"></li><li><img src="/assets/images/logos/ctm.png" alt="Centre de Thérapie de la Main" loading="lazy" height="56"></li><li><img src="/assets/images/logos/aptitude.png" alt="Aptitude Physiothérapie" loading="lazy" height="56"></li><li><img src="/assets/images/logos/physio-plainp.png" alt="Physio Plainp&#39;" loading="lazy" height="56"></li><li><img src="/assets/images/logos/gestion-compta.png" alt="Gestion &amp; Compta" loading="lazy" height="56"></li><li><img src="/assets/images/logos/feso.png" alt="FESO Trade and Consulting" loading="lazy" height="56"></li><li><img src="/assets/images/logos/gypserie-pollet.png" alt="Gypserie Pollet &amp; Da Ascencao" loading="lazy" height="56"></li><li><img src="/assets/images/logos/creagarden.png" alt="Creagarden" loading="lazy" height="56"></li><li><img src="/assets/images/logos/feltrag.png" alt="FELTRAG" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/physio-noirettes.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/velo-de-fonction.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/ctm.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/aptitude.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/physio-plainp.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/gestion-compta.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/feso.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/gypserie-pollet.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/creagarden.png" alt="" loading="lazy" height="56"></li><li aria-hidden="true"><img src="/assets/images/logos/feltrag.png" alt="" loading="lazy" height="56"></li></ul>
+    </div>
+    <button type="button" class="ruban-pause" data-pause-pour="logos" data-libelle-pause="Pause" data-libelle-lecture="Lecture"><span data-libelle-bouton>Pause</span></button>
+  </div>
+</section>
+<section class="appel fond-lin" id="rendez-vous-gratuit">
+  <div class="conteneur appel-grille">
+    <div>
+      <p class="surtitre">Premier entretien gratuit</p>
+      <h2 class="appel-titre" data-anime="lignes">Parlons de votre <em>activité.</em></h2>
+      <svg class="appel-trait" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M4 16 C 90 4, 210 22, 396 8" fill="none" stroke="#901814" stroke-width="3" stroke-linecap="round"/></svg>
+      <p data-anime>Racontez-nous où vous en êtes : nous revenons vers vous sous 24 h, par e-mail, téléphone ou WhatsApp.</p>
+    </div>
+    <div class="appel-actions" data-anime="cascade">
+      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact" data-survol="magnetique">Prendre rendez-vous</a>
+      <a class="bouton bouton--contour" href="https://wa.me/41783141514" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      <a class="bouton bouton--contour" href="tel:+41223031131">Appeler le +41 22 303 11 31</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-complet-clair.png" alt="CL Gestion, fiduciaire et marketing" width="600" height="535" loading="lazy">
+      <p>Fiduciaire à taille humaine, fondée en 2023 à Genève.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Avenue de Frontenex 8<br>1207 Genève<br>Lundi au vendredi, 9 h – 17 h 30</p>
+      <p><a href="tel:+41223031131">+41 22 303 11 31</a><br><a href="mailto:info@clgestion.ch">info@clgestion.ch</a><br><a href="https://wa.me/41783141514" target="_blank" rel="noopener">WhatsApp +41 78 314 15 14</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Nous suivre</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/cl_gestion/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 2026 CL Gestion</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41223031131">Appeler</a>
+  <a class="bouton bouton--contour" href="https://wa.me/41783141514" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

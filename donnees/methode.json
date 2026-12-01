@@ -1,0 +1,6 @@
+[
+  { "titre": "Premier entretien gratuit", "texte": "Nous faisons le point sur votre situation, vos besoins et vos échéances." },
+  { "titre": "Une offre sur mesure", "texte": "Un forfait au prix annoncé, ou une offre modulable selon votre activité." },
+  { "titre": "Nous prenons le relais", "texte": "Comptabilité, salaires, TVA, impôts : votre interlocuteur s'en charge.", "tampon": true },
+  { "titre": "Un suivi régulier", "texte": "Un suivi personnalisé de votre activité, et une réponse sous 24 h." }
+]

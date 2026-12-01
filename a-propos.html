@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>À propos · CL Gestion, fiduciaire à taille humaine</title>
+<meta name="description" content="CL Gestion, fondée en 2023 à Genève : notre vision, nos valeurs, notre équipe et les six langues que nous parlons.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://clgestion-maquette.vercel.app/a-propos">
+<style>:root{--fond:#F5F1EA;--texte:#15130F;--voile-fond:#15130F;--ouverture-fond:#F5F1EA;--menu-fond:#F5F1EA}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F5F1EA">
+<link rel="icon" href="/assets/images/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CL Gestion">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="À propos · CL Gestion, fiduciaire à taille humaine">
+<meta property="og:description" content="CL Gestion, fondée en 2023 à Genève : notre vision, nos valeurs, notre équipe et les six langues que nous parlons.">
+<meta property="og:url" content="https://clgestion-maquette.vercel.app/a-propos">
+<meta property="og:image" content="https://clgestion-maquette.vercel.app/assets/partage/a-propos-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L&#39;équipe de CL Gestion à Genève">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"CL Gestion","description":"Fiduciaire et marketing à Genève : comptabilité, impôts, TVA, salaires, création de société et marketing.","url":"https://clgestion-maquette.vercel.app","telephone":"+41 22 303 11 31","email":"info@clgestion.ch","foundingDate":"2023","address":{"@type":"PostalAddress","streetAddress":"Avenue de Frontenex 8","postalCode":"1207","addressLocality":"Genève","addressCountry":"CH"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:30"}],"knowsLanguage":["fr","en","es","it","sk","cs"],"sameAs":["https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve","https://www.instagram.com/cl_gestion/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque-clair.png" alt="" width="400" height="240"><span data-voile-libelle>À propos</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/marque.png" alt="" width="400" height="240" data-ouverture-objet>
+  <p class="ouverture-nom">Gestion</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Fiduciaire &amp; marketing · Genève</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="CL Gestion, accueil">
+      <img src="/assets/images/marque.webp" alt="" width="400" height="240"><span class="entete-nom">Gestion</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos" aria-current="page">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li style="--i:2"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:3"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:4"><a href="/a-propos" class="menu-lien" data-libelle="À propos" aria-current="page">À propos</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a> <a class="bouton bouton--contour" href="tel:+41223031131">Appeler +41 22 303 11 31</a></p>
+  <p class="menu-infos">Avenue de Frontenex 8, 1207 Genève · Lundi au vendredi, 9 h – 17 h 30</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-slogan" id="debut">
+  <div class="conteneur">
+    <p class="surtitre hero-sur" data-anime="gsap">À propos</p>
+    <h1 class="hero-titre ouv-slogan-h1" data-anime="gsap"><span class="ligne-masque"><span class="hero-ligne">Votre activité,</span></span><span class="ligne-masque"><span class="hero-ligne"><em>notre priorité.</em></span></span></h1>
+    <div class="ouv-slogan-bas">
+      <div>
+        <p class="hero-intro masque-ecran-bas" data-anime="gsap">CL Gestion est une fiduciaire à taille humaine, fondée en 2023 à Genève, spécialisée en fiduciaire, conseil et marketing.</p>
+        <div class="hero-actions" data-anime="gsap"><a class="bouton" href="#equipe" data-sans-transition data-action-principale>Rencontrer l&#39;équipe</a> <a class="bouton bouton--contour masque-ecran-tres-bas" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a></div>
+        <p class="hero-info statut" data-anime="gsap" data-info-cle>Fondée en 2023 · Avenue de Frontenex 8</p>
+      </div>
+      <ul class="trio" data-o-apres data-anime="gsap">
+        <li class="trio-portrait"><figure class="media trio-media" style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-laurent-900.webp" srcset="/assets/images/equipe-laurent-480.webp 480w, /assets/images/equipe-laurent-720.webp 720w, /assets/images/equipe-laurent-900.webp 900w" sizes="(max-width: 760px) 30vw, 16vw" alt="Laurent Corrado, directeur général de CL Gestion" width="900" height="1126" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li class="trio-portrait" data-iris-centre><figure class="media trio-media" style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-katarina-900.webp" srcset="/assets/images/equipe-katarina-480.webp 480w, /assets/images/equipe-katarina-720.webp 720w, /assets/images/equipe-katarina-900.webp 900w" sizes="(max-width: 760px) 30vw, 16vw" alt="Katarina Ulas, comptable spécialiste en fiscalité française" width="900" height="1125" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li class="trio-portrait"><figure class="media trio-media" style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-bastien-900.webp" srcset="/assets/images/equipe-bastien-480.webp 480w, /assets/images/equipe-bastien-720.webp 720w, /assets/images/equipe-bastien-900.webp 900w" sizes="(max-width: 760px) 30vw, 16vw" alt="Bastien Sumi, responsable marketing et communication" width="900" height="1125" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="vision" id="vision">
+  <figure class="media vision-media" data-grok data-fx="parallaxe" data-fx-force="10" style="--cadrage:70% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/apropos-vision-mobile-640.webp 640w, /assets/images/grok/apropos-vision-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/apropos-vision-1280.webp" srcset="/assets/images/grok/apropos-vision-640.webp 640w, /assets/images/grok/apropos-vision-1280.webp 1280w, /assets/images/grok/apropos-vision-1920.webp 1920w, /assets/images/grok/apropos-vision-2560.webp 2560w" sizes="100vw" alt="Vue d&#39;une fenêtre de bureau sur des toits de pierre et un lac au petit matin" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur vision-carte-cadre">
+    <div class="vision-carte" data-anime>
+      <p class="surtitre">Notre vision</p>
+      <h2 data-anime="lignes">Un <em>unique</em> partenaire pour tout gérer.</h2>
+      <p>Nous proposons des solutions complètes et sur mesure aux start-ups, aux indépendants, aux PME et aux particuliers : gestion administrative, ressources humaines, comptabilité, fiscalité et marketing, mais aussi vos démarches administratives et fiscales personnelles.</p>
+      <p>Notre objectif : un service complet, à forte valeur ajoutée, centralisé auprès d&#39;un seul interlocuteur, pour que vous puissiez vous concentrer sur votre cœur de métier.</p>
+    </div>
+  </div>
+</section>
+<section class="valeurs fond-encre" id="valeurs">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">Nos valeurs</p>
+      <h2 data-anime="lignes">Quatre mots, <em>tenus.</em></h2>
+    </div>
+    <ol class="valeurs-liste" data-anime="cascade"><li><span class="registre-num">01</span>Excellence</li><li><span class="registre-num">02</span>Intégrité</li><li><span class="registre-num">03</span>Rigueur</li><li><span class="registre-num">04</span>Respect des délais</li></ol>
+    <div class="tete-section engagements-tete">
+      <p class="surtitre">Nos engagements</p>
+      <h2 data-anime="lignes">Ce que vous pouvez <em>attendre</em> de nous.</h2>
+    </div>
+    <ul class="engagements" data-anime="cascade"><li><h3>Interlocuteur unique</h3><p>Un seul contact centralise l&#39;ensemble des services liés à votre activité.</p></li><li><h3>Accompagnement personnalisé</h3><p>Une approche sur mesure, adaptée à chaque client.</p></li><li><h3>Qualité &amp; expertise</h3><p>Des solutions sûres, fiables et adaptées.</p></li><li><h3>Réactivité</h3><p>Réponse sous 24 h, par e-mail, téléphone ou WhatsApp.</p></li><li><h3>Délais</h3><p>Des services efficaces et ponctuels.</p></li><li><h3>Confidentialité &amp; sécurité</h3><p>Des processus rigoureux et des outils fiables.</p></li><li><h3>Éthique</h3><p>Des solutions qui privilégient les entreprises suisses.</p></li></ul>
+  </div>
+</section>
+<section class="langues" id="langues">
+  <div class="conteneur tete-section tete-section--ligne">
+    <div><p class="surtitre">Langues</p>
+    <h2 data-anime="lignes">Nous parlons <em>votre</em> langue.</h2></div>
+    <p class="tete-texte" data-anime>Votre dossier peut être suivi en six langues.</p>
+  </div>
+  <div class="langues-geantes" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel>
+    <p data-fx-rangee><span>Français</span><span>English</span><span>Español</span><span>Français</span><span>English</span><span>Español</span></p>
+    <p data-fx-rangee data-sens="-1"><span>Italiano</span><span>Slovenčina</span><span>Čeština</span><span>Italiano</span><span>Slovenčina</span><span>Čeština</span></p>
+  </div>
+  <p class="visuellement-cache">français, anglais, espagnol, italien, slovaque, tchèque</p>
+</section>
+<section class="equipe-page fond-lin" id="equipe">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">L&#39;équipe</p>
+      <h2 data-anime="lignes">Les personnes <em>derrière</em> vos dossiers.</h2>
+    </div>
+    <ul class="equipe-grille" tabindex="0" aria-label="L&#39;équipe de CL Gestion">
+      <li class="membre">
+        <figure class="media membre-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-laurent-900.webp" srcset="/assets/images/equipe-laurent-480.webp 480w, /assets/images/equipe-laurent-720.webp 720w, /assets/images/equipe-laurent-900.webp 900w" sizes="(max-width: 760px) 80vw, 28vw" alt="Laurent Corrado, directeur général de CL Gestion" width="900" height="1126" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Laurent Corrado</h3>
+        <p class="membre-role">Directeur général</p>
+        <p class="membre-spec">Comptable, spécialiste en comptabilité et fiscalité suisses</p>
+      </li><li class="membre">
+        <figure class="media membre-media" data-anime="rideau" style="--delai:0.15s" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-katarina-900.webp" srcset="/assets/images/equipe-katarina-480.webp 480w, /assets/images/equipe-katarina-720.webp 720w, /assets/images/equipe-katarina-900.webp 900w" sizes="(max-width: 760px) 80vw, 28vw" alt="Katarina Ulas, comptable spécialiste en fiscalité française" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Katarina Ulas</h3>
+        <p class="membre-role">Comptable</p>
+        <p class="membre-spec">Spécialiste en comptabilité suisse et fiscalité française</p>
+      </li><li class="membre">
+        <figure class="media membre-media" data-anime="rideau" style="--delai:0.3s" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-bastien-900.webp" srcset="/assets/images/equipe-bastien-480.webp 480w, /assets/images/equipe-bastien-720.webp 720w, /assets/images/equipe-bastien-900.webp 900w" sizes="(max-width: 760px) 80vw, 28vw" alt="Bastien Sumi, responsable marketing et communication" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Bastien Sumi</h3>
+        <p class="membre-role">Responsable marketing et communication</p>
+        <p class="membre-spec">Identité visuelle, site Internet, campagnes et réseaux sociaux</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="partenaires conteneur" id="partenaires">
+  <div class="tete-section tete-section--ligne">
+    <div><p class="surtitre">Nos partenaires</p>
+    <h2 data-anime="lignes">Bien <em>entourés.</em></h2></div>
+    <p class="tete-texte" data-anime>Des partenaires choisis pour compléter nos services.</p>
+  </div>
+  <ul class="partenaires-grille" data-anime="cascade"><li><img src="/assets/images/logos/fer.png" alt="Fédération des Entreprises Romandes Genève" loading="lazy" height="60"></li><li><img src="/assets/images/logos/infomaniak.png" alt="Infomaniak" loading="lazy" height="60"></li><li><img src="/assets/images/logos/newco.png" alt="NewCo" loading="lazy" height="60"></li><li><img src="/assets/images/logos/betterstudy.png" alt="Betterstudy" loading="lazy" height="60"></li><li><span class="partenaire-nom">GIT</span></li><li><span class="partenaire-nom">GeniusCount</span></li></ul>
+</section>
+<section class="appel fond-lin" id="rendez-vous-gratuit">
+  <div class="conteneur appel-grille">
+    <div>
+      <p class="surtitre">Premier entretien gratuit</p>
+      <h2 class="appel-titre" data-anime="lignes">Parlons de votre <em>activité.</em></h2>
+      <svg class="appel-trait" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M4 16 C 90 4, 210 22, 396 8" fill="none" stroke="#901814" stroke-width="3" stroke-linecap="round"/></svg>
+      <p data-anime>Racontez-nous où vous en êtes : nous revenons vers vous sous 24 h, par e-mail, téléphone ou WhatsApp.</p>
+    </div>
+    <div class="appel-actions" data-anime="cascade">
+      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact" data-survol="magnetique">Prendre rendez-vous</a>
+      <a class="bouton bouton--contour" href="https://wa.me/41783141514" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      <a class="bouton bouton--contour" href="tel:+41223031131">Appeler le +41 22 303 11 31</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-complet-clair.png" alt="CL Gestion, fiduciaire et marketing" width="600" height="535" loading="lazy">
+      <p>Fiduciaire à taille humaine, fondée en 2023 à Genève.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Avenue de Frontenex 8<br>1207 Genève<br>Lundi au vendredi, 9 h – 17 h 30</p>
+      <p><a href="tel:+41223031131">+41 22 303 11 31</a><br><a href="mailto:info@clgestion.ch">info@clgestion.ch</a><br><a href="https://wa.me/41783141514" target="_blank" rel="noopener">WhatsApp +41 78 314 15 14</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos" aria-current="page">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Nous suivre</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/cl_gestion/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 2026 CL Gestion</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41223031131">Appeler</a>
+  <a class="bouton bouton--contour" href="https://wa.me/41783141514" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+[
+ {
+  "image": "creation-velo",
+  "titre": "Vélo de fonction",
+  "type": "Logo et enseigne",
+  "alt": "Enseigne ronde Vélo de fonction au mur d'une boutique de vélos",
+  "beaute": 4
+ },
+ {
+  "image": "creation-feltrag",
+  "titre": "FELTRAG",
+  "type": "Logo et emballage",
+  "alt": "Carton d'expédition au logo FELTRAG",
+  "beaute": 4
+ },
+ {
+  "image": "creation-buondi",
+  "titre": "Buondì",
+  "type": "Papeterie et menu",
+  "alt": "Papeterie Buondì : papier à lettres, enveloppe, cartes et menu",
+  "beaute": 4
+ },
+ {
+  "image": "creation-feso",
+  "titre": "FESO AG",
+  "type": "Logo",
+  "alt": "Logo FESO AG en relief au mur d'une réception",
+  "beaute": 4
+ },
+ {
+  "image": "creation-ctm",
+  "titre": "Centre de Thérapie de la Main",
+  "type": "Carte de rendez-vous",
+  "alt": "Carte de rendez-vous du Centre de Thérapie de la Main",
+  "beaute": 3
+ },
+ {
+  "image": "creation-buondi-enseigne",
+  "titre": "Buondì",
+  "type": "Enseigne",
+  "alt": "Enseigne Buondì suspendue sur un mur de pierre",
+  "beaute": 4
+ },
+ {
+  "image": "creation-marche",
+  "titre": "Marché à la Ferme",
+  "type": "Cartes de visite",
+  "alt": "Cartes de visite du Marché à la Ferme en éventail",
+  "beaute": 3
+ },
+ {
+  "image": "creation-gestion-compta",
+  "titre": "Gestion & Compta",
+  "type": "Cartes de visite",
+  "alt": "Cartes de visite Gestion & Compta posées sur du marbre",
+  "beaute": 3
+ },
+ {
+  "image": "creation-pain",
+  "titre": "Marquage à chaud",
+  "type": "Identité",
+  "alt": "Petit pain marqué au fer d'un T",
+  "beaute": 3
+ },
+ {
+  "image": "creation-marche-logo",
+  "titre": "Marché à la Ferme",
+  "type": "Logo",
+  "alt": "Logo du Marché à la Ferme imprimé sur bois",
+  "beaute": 3
+ },
+ {
+  "image": "creation-klingtee",
+  "titre": "Klingtee",
+  "type": "Logo et vitrine",
+  "alt": "Logo Klingtee, massage thaï à Genève, sur une vitrine",
+  "beaute": 4
+ },
+ {
+  "image": "creation-dogod",
+  "titre": "DOGOD",
+  "type": "Logo",
+  "alt": "Logo DOGOD, accessoires pour chien",
+  "beaute": 3
+ }
+]

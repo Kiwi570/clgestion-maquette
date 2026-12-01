@@ -1,0 +1,16 @@
+{
+ "id": "20261201-171115-standard-cible-partiel",
+ "date": "2026-12-01T17:12:10.035Z",
+ "niveau": "standard",
+ "pages": "/fiduciaire",
+ "etapes": [
+  "mesures",
+  "captures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 5,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

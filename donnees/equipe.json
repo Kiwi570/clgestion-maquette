@@ -1,0 +1,5 @@
+[
+  { "nom": "Laurent Corrado", "role": "Directeur général", "specialite": "Comptable, spécialiste en comptabilité et fiscalité suisses", "image": "equipe-laurent", "alt": "Laurent Corrado, directeur général de CL Gestion", "linkedin": true },
+  { "nom": "Katarina Ulas", "role": "Comptable", "specialite": "Spécialiste en comptabilité suisse et fiscalité française", "image": "equipe-katarina", "alt": "Katarina Ulas, comptable spécialiste en fiscalité française" },
+  { "nom": "Bastien Sumi", "role": "Responsable marketing et communication", "specialite": "Identité visuelle, site Internet, campagnes et réseaux sociaux", "image": "equipe-bastien", "alt": "Bastien Sumi, responsable marketing et communication" }
+]

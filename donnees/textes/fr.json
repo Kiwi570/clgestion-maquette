@@ -1,0 +1,377 @@
+{
+ "pages": {
+  "accueil": {
+   "nav": "Accueil",
+   "titre": "CL Gestion · Fiduciaire et marketing à Genève",
+   "description": "Fiduciaire à Genève : comptabilité, impôts, TVA, salaires, création de société et marketing, avec un seul interlocuteur. Premier entretien gratuit.",
+   "partageAlt": "CL Gestion, fiduciaire et marketing à Genève",
+   "accroche": "Vos chiffres, un seul interlocuteur."
+  },
+  "fiduciaire": {
+   "nav": "Fiduciaire & conseil",
+   "titre": "Fiduciaire et conseil à Genève · CL Gestion",
+   "description": "Comptabilité, salaires, TVA, impôts, création de société, domiciliation, frontaliers et conseil : les services de CL Gestion pour entreprises et particuliers.",
+   "partageAlt": "Fiduciaire et conseil, CL Gestion à Genève",
+   "accroche": "Votre fiduciaire, de A à Z."
+  },
+  "marketing": {
+   "nav": "Marketing",
+   "titre": "Marketing pour PME à Genève · CL Gestion",
+   "description": "Logo, cartes de visite, brochures, site Internet, référencement, campagnes et réseaux sociaux : le marketing traditionnel et digital de CL Gestion.",
+   "partageAlt": "Marketing traditionnel et digital, CL Gestion",
+   "accroche": "Traditionnel & digital."
+  },
+  "forfaits": {
+   "nav": "Forfaits",
+   "titre": "Forfaits et tarifs · CL Gestion Genève",
+   "description": "Forfaits fiduciaire dès CHF 139.– par mois, marketing dès CHF 179.– par mois, Start-up tout inclus dès CHF 590.– par mois. Premier entretien gratuit.",
+   "partageAlt": "Forfaits de CL Gestion, dès CHF 139.– par mois",
+   "accroche": "Des forfaits clairs, dès CHF 139.–"
+  },
+  "a-propos": {
+   "nav": "À propos",
+   "titre": "À propos · CL Gestion, fiduciaire à taille humaine",
+   "description": "CL Gestion, fondée en 2023 à Genève : notre vision, nos valeurs, notre équipe et les six langues que nous parlons.",
+   "partageAlt": "L'équipe de CL Gestion à Genève",
+   "accroche": "Votre activité, notre priorité."
+  },
+  "contact": {
+   "nav": "Contact",
+   "titre": "Contact et rendez-vous gratuit · CL Gestion",
+   "description": "Prenez rendez-vous gratuitement avec CL Gestion, Avenue de Frontenex 8 à Genève. Réponse sous 24 h par e-mail, téléphone ou WhatsApp.",
+   "partageAlt": "Contacter CL Gestion à Genève",
+   "accroche": "Rendez-vous gratuit, réponse sous 24 h."
+  },
+  "404": {
+   "nav": "Page introuvable",
+   "titre": "Page introuvable · CL Gestion",
+   "description": "Cette page n'existe pas ou a changé d'adresse.",
+   "partageAlt": "CL Gestion",
+   "accroche": "Page introuvable"
+  }
+ },
+ "commun": {
+  "navigation": "Navigation principale",
+  "langueAutre": "Autre langue",
+  "actionEntete": "Rendez-vous gratuit",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "appeler": "Appeler",
+  "ecrire": "WhatsApp",
+  "sommaire": "Sommaire",
+  "contact": "Contact",
+  "suivre": "Nous suivre",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de démonstration : formulaires simulés, rien n'est envoyé.",
+  "legales": "Mentions légales · à compléter",
+  "confidentialite": "Politique de confidentialité · à compléter",
+  "evitement": "Aller au contenu",
+  "introLigne": "Fiduciaire & marketing · Genève",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "logoAccueil": "CL Gestion, accueil",
+  "horairesTexte": "Lundi au vendredi, 9 h – 17 h 30",
+  "statutOuvert": "Joignable maintenant",
+  "statutFerme": "Joignable {jour} dès 9 h",
+  "reponse": "réponse sous 24 h",
+  "fondee": "Fiduciaire à taille humaine, fondée en 2023 à Genève.",
+  "dansLaPage": "Dans cette page",
+  "appel": {
+   "surtitre": "Premier entretien gratuit",
+   "titre": "Parlons de votre <em>activité.</em>",
+   "texte": "Racontez-nous où vous en êtes : nous revenons vers vous sous 24 h, par e-mail, téléphone ou WhatsApp.",
+   "rendezVous": "Prendre rendez-vous",
+   "whatsapp": "Écrire sur WhatsApp",
+   "appeler": "Appeler le +41 22 303 11 31"
+  },
+  "rdvCourt": "Rendez-vous",
+  "equipeRegion": "L'équipe de CL Gestion",
+  "avisRegion": "Avis de clients"
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Fiduciaire à Genève",
+   "titre1": "Vos chiffres,",
+   "titre2": "un seul",
+   "titre3": "interlocuteur.",
+   "texte": "Comptabilité, impôts, TVA, salaires, création de société et marketing : CL Gestion s'occupe de tout pour les indépendants, les PME, les particuliers et les frontaliers.",
+   "action": "Prendre rendez-vous gratuit",
+   "secondaire": "Voir les forfaits",
+   "alt": "Bureau en bois clair près d'une haute fenêtre, dossiers rangés et stylo plume",
+   "pile": "Pièces comptables rangées en pile : facture, ticket, fiche de salaire, relevé et bilan",
+   "pieces": {
+    "facture": "Facture",
+    "ticket": "Ticket",
+    "salaire": "Fiche de salaire",
+    "releve": "Relevé",
+    "bilan": "Bilan annuel",
+    "classe": "Classé"
+   }
+  },
+  "profils": {
+   "surtitre": "Pour qui",
+   "titre": "Vous êtes…",
+   "texte": "Choisissez votre situation : chaque profil a ses démarches, nous les connaissons."
+  },
+  "metiers": {
+   "surtitre": "Nos services",
+   "titre": "Trois métiers, <em>un seul</em> bureau.",
+   "texte": "Vous n'avez plus à coordonner un comptable, un conseiller et une agence : tout passe par la même personne."
+  },
+  "ticket": {
+   "surtitre": "En quelques lignes",
+   "titre": "Le compte <em>est bon.</em>",
+   "texte": "Une fiduciaire à taille humaine, fondée en 2023, qui parle français, anglais, espagnol, italien, slovaque et tchèque.",
+   "entete": "CL Gestion · Genève",
+   "total": "Total",
+   "totalValeur": "1 interlocuteur",
+   "merci": "Merci de votre confiance"
+  },
+  "forfaits": {
+   "surtitre": "Nos forfaits clés",
+   "titre": "Des prix <em>clairs,</em> dès le départ.",
+   "texte": "Prix de départ, ajustés à votre volume. Le premier entretien est gratuit.",
+   "tous": "Comparer tous les forfaits"
+  },
+  "methode": {
+   "surtitre": "Comment ça se passe",
+   "titre": "Quatre étapes, puis on <em>s'occupe</em> du reste.",
+   "tampon": "Pris en charge"
+  },
+  "creations": {
+   "surtitre": "Marketing",
+   "titre": "Des marques <em>créées</em> ici.",
+   "texte": "Logos, cartes de visite, enseignes, sites : quelques réalisations de CL Gestion pour ses clients.",
+   "lien": "Voir le marketing",
+   "region": "Créations marketing, faites défiler"
+  },
+  "equipe": {
+   "surtitre": "L'équipe",
+   "titre": "Trois spécialistes, <em>six</em> langues.",
+   "texte": "Vous savez à qui vous parlez : la personne qui tient vos comptes est celle qui vous répond.",
+   "lien": "Qui sommes-nous"
+  },
+  "avis": {
+   "surtitre": "Ils nous font confiance",
+   "titre": "Ce qu'en disent nos <em>clients.</em>",
+   "logos": "Quelques clients de CL Gestion",
+   "etoiles": "5 étoiles sur 5"
+  }
+ },
+ "fiduciaire": {
+  "surtitre": "Fiduciaire & conseil",
+  "titre1": "Votre fiduciaire,",
+  "titre2": "de A à Z.",
+  "texte": "Entreprises, particuliers, frontaliers : comptabilité, salaires, TVA, impôts et conseil, avec un seul interlocuteur à Genève.",
+  "action": "Prendre rendez-vous gratuit",
+  "info": "Premier entretien gratuit · réponse sous 24 h",
+  "alt": "Longue table de travail avec registres fermés et boîtes d'archives alignées",
+  "onglets": "Choisir un public",
+  "outils": "Quand ils apportent une vraie valeur ajoutée, nous intégrons aussi l'intelligence artificielle et l'automatisation.",
+  "entreprises": {
+   "surtitre": "Entreprises",
+   "titre": "Indépendants, start-ups et <em>PME.</em>",
+   "texte": "Du lancement à la croissance, une gamme de services sur mesure pour votre société, en Sàrl, en SA ou en raison individuelle.",
+   "forfait": "Forfaits entreprises"
+  },
+  "particuliers": {
+   "surtitre": "Particuliers en Suisse",
+   "titre": "Vos impôts, <em>sans</em> les soucis.",
+   "texte": "Déclaration, impôt à la source, acomptes, réclamations : nous préparons, vérifions et répondons à l'administration avec vous."
+  },
+  "france": {
+   "surtitre": "Frontaliers & France",
+   "titre": "Des revenus <em>en France</em> ?",
+   "texte": "Frontalier ou résident suisse avec des revenus en France : nous préparons vos déclarations françaises depuis Genève."
+  },
+  "conseil": {
+   "surtitre": "Conseil",
+   "titre": "Des conseils <em>personnalisés.</em>",
+   "texte": "Dans des domaines variés et complémentaires : juridique, financier, administratif et ressources humaines."
+  },
+  "altEntreprises": "Petit bureau d'entreprise lumineux, deux postes de travail rangés",
+  "altParticuliers": "Table de salle à manger le soir, enveloppe et feuilles vierges sous une lampe",
+  "altFrance": "Studio meublé lumineux : canapé, table et plantes",
+  "altConseil": "Petite table ronde et deux chaises dans une pièce lumineuse, carnet ouvert"
+ },
+ "marketing": {
+  "surtitre": "Marketing",
+  "titre1": "Traditionnel",
+  "titre2": "& digital.",
+  "texte": "Une stratégie sur mesure, des brochures, flyers et cartes de visite jusqu'aux sites web, réseaux sociaux et campagnes en ligne.",
+  "action": "Parler de votre projet",
+  "info": "Branding & Web dès CHF 179.– / mois",
+  "ruban": "Créations réelles de CL Gestion",
+  "prestations": {
+   "surtitre": "Ce que nous faisons",
+   "titre": "Onze savoir-faire, <em>une</em> image cohérente.",
+   "texte": "Votre comptable connaît déjà votre activité : votre image en profite."
+  },
+  "creations": {
+   "surtitre": "Nos créations",
+   "titre": "Des réalisations <em>bien réelles.</em>",
+   "texte": "Logos, papeterie, enseignes, emballages et sites créés pour des clients de CL Gestion."
+  },
+  "tarifs": {
+   "surtitre": "Forfaits marketing",
+   "titre": "Combien ça <em>coûte</em> ?",
+   "texte": "Prix de départ. Les autres prestations sont sur devis, après un premier entretien gratuit.",
+   "lien": "Tous les forfaits"
+  },
+  "altAtelier": "Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes"
+ },
+ "apropos": {
+  "surtitre": "À propos",
+  "titre1": "Votre activité,",
+  "titre2": "notre priorité.",
+  "texte": "CL Gestion est une fiduciaire à taille humaine, fondée en 2023 à Genève, spécialisée en fiduciaire, conseil et marketing.",
+  "action": "Rencontrer l'équipe",
+  "info": "Fondée en 2023 · Avenue de Frontenex 8",
+  "vision": {
+   "surtitre": "Notre vision",
+   "titre": "Un <em>unique</em> partenaire pour tout gérer.",
+   "texte1": "Nous proposons des solutions complètes et sur mesure aux start-ups, aux indépendants, aux PME et aux particuliers : gestion administrative, ressources humaines, comptabilité, fiscalité et marketing, mais aussi vos démarches administratives et fiscales personnelles.",
+   "texte2": "Notre objectif : un service complet, à forte valeur ajoutée, centralisé auprès d'un seul interlocuteur, pour que vous puissiez vous concentrer sur votre cœur de métier.",
+   "alt": "Vue d'une fenêtre de bureau sur des toits de pierre et un lac au petit matin"
+  },
+  "valeurs": {
+   "surtitre": "Nos valeurs",
+   "titre": "Quatre mots, <em>tenus.</em>"
+  },
+  "engagements": {
+   "surtitre": "Nos engagements",
+   "titre": "Ce que vous pouvez <em>attendre</em> de nous."
+  },
+  "langues": {
+   "surtitre": "Langues",
+   "titre": "Nous parlons <em>votre</em> langue.",
+   "texte": "Votre dossier peut être suivi en six langues.",
+   "liste": "français, anglais, espagnol, italien, slovaque, tchèque"
+  },
+  "equipe": {
+   "surtitre": "L'équipe",
+   "titre": "Les personnes <em>derrière</em> vos dossiers."
+  },
+  "partenaires": {
+   "surtitre": "Nos partenaires",
+   "titre": "Bien <em>entourés.</em>",
+   "texte": "Des partenaires choisis pour compléter nos services."
+  }
+ },
+ "forfaits": {
+  "surtitre": "Forfaits",
+  "titre1": "Des forfaits",
+  "titre2": "clairs.",
+  "prixDes": "dès CHF",
+  "prixValeur": "139",
+  "prixSuite": ".– / mois",
+  "prixLegende": "Forfait Indépendant",
+  "texte": "Fiduciaire, marketing ou tout inclus : un prix de départ annoncé, puis un forfait modulable selon votre activité.",
+  "action": "Trouver mon forfait",
+  "info": "Premier entretien gratuit · CHF 140.– de l'heure hors forfait",
+  "trouveur": {
+   "surtitre": "En trois questions",
+   "titre": "Quel forfait <em>pour vous</em> ?",
+   "q1": "Vous êtes…",
+   "q2": "Besoin d'un logo, de cartes et d'un site ?",
+   "q3": "Combien d'employés à payer ?",
+   "r1": {
+    "independant": "Indépendant·e",
+    "creer": "Société à créer",
+    "societe": "Sàrl ou SA existante",
+    "particulier": "Particulier"
+   },
+   "r2": {
+    "oui": "Oui",
+    "non": "Non"
+   },
+   "r3": {
+    "deux": "Aucun à deux",
+    "trois": "Trois",
+    "plus": "Plus de trois"
+   },
+   "resultat": "Notre suggestion",
+   "indicatif": "Suggestion indicative, à confirmer lors du premier entretien gratuit.",
+   "choisir": "Demander ce forfait",
+   "alt": "Calculatrice à l'écran vierge, pince à papier et stylo plume sur papier crème",
+   "heureNom": "Au temps passé",
+   "heurePrix": "CHF 140.– de l'heure"
+  },
+  "onglets": {
+   "titre": "Tous les forfaits",
+   "fiduciaire": "Fiduciaire",
+   "marketing": "Marketing",
+   "toutInclus": "Tout inclus",
+   "region": "Choisir une famille de forfaits"
+  },
+  "conditions": {
+   "titre": "Bon à savoir",
+   "c1": "Les prix sont des prix de départ (« dès ») ; un forfait est révisable selon le volume d'écritures (*).",
+   "c2": "Les prestations hors forfait sont facturées au temps passé : CHF 140.– de l'heure.",
+   "c3": "Tous les forfaits sont modulables : vous choisissez les services adaptés à votre activité.",
+   "c4": "Le premier entretien est gratuit et sans engagement."
+  },
+  "detail": "Ce qui est inclus",
+  "demander": "Demander ce forfait",
+  "surMesure": "Sur mesure",
+  "personnalisable": "Personnalisable",
+  "surDemande": "Sur demande",
+  "parMois": "/ mois"
+ },
+ "contact": {
+  "surtitre": "Contact & rendez-vous",
+  "titre1": "Rendez-vous",
+  "titre2": "gratuit.",
+  "texte": "Dites-nous en plus sur vous : nous revenons vers vous sous 24 h pour fixer l'entretien avec un de nos spécialistes.",
+  "action": "Remplir la demande",
+  "alt": "Porte d'entrée en bois d'un immeuble de pierre, plaque de laiton vierge",
+  "coordonnees": "Nos coordonnées",
+  "telephone": "Téléphone",
+  "whatsapp": "WhatsApp",
+  "email": "E-mail",
+  "adresse": "Adresse",
+  "horaires": "Horaires",
+  "plan": "Plan illustratif : CL Gestion, Avenue de Frontenex 8, quartier des Eaux-Vives, à quelques rues du lac.",
+  "planTitre": "Nous trouver",
+  "planTexte": "Avenue de Frontenex 8, 1207 Genève, quartier des Eaux-Vives.",
+  "planLien": "Ouvrir dans un plan",
+  "planLac": "Lac",
+  "planQuartier": "Eaux-Vives",
+  "formulaire": {
+   "surtitre": "Votre demande",
+   "titre": "Trois étapes, <em>deux</em> minutes.",
+   "texte": "Tout est simulé dans cette maquette : rien n'est envoyé.",
+   "e1": "Votre situation",
+   "e1q": "Vous êtes…",
+   "e1b": "Pour quoi ? (plusieurs choix possibles)",
+   "e2": "Vos coordonnées",
+   "e2q": "Comment vous joindre ?",
+   "e3": "Récapitulatif",
+   "e3q": "Tout est juste ?",
+   "prenom": "Prénom",
+   "nom": "Nom",
+   "email": "E-mail",
+   "tel": "Téléphone",
+   "preference": "Vous préférez être recontacté par",
+   "message": "Un mot sur votre activité (facultatif)",
+   "forfait": "Forfait qui vous intéresse",
+   "aucun": "Pas encore d'idée",
+   "precedent": "Retour",
+   "suivant": "Continuer",
+   "envoyer": "Envoyer la demande",
+   "donnees": "Vos données servent uniquement à répondre à votre demande (nLPD). <span class=\"a-completer\">Politique de confidentialité · à compléter</span>.",
+   "merci": "Merci, c'est noté.",
+   "resume": "Dans la vraie version, votre demande partirait chez CL Gestion. Ici, rien n'a été envoyé.",
+   "recommencer": "Nouvelle demande"
+  }
+ },
+ "introuvable": {
+  "surtitre": "Erreur 404",
+  "titre": "Cette pièce n'est <em>pas</em> au dossier.",
+  "texte": "La page que vous cherchez n'existe pas ou a été reclassée ailleurs.",
+  "retour": "Retour à l'accueil",
+  "contact": "Nous écrire",
+  "alt": "Chemise de classement vide posée sur un bureau, un ticket glissé à côté"
+ }
+}
