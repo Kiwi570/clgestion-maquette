@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F5F1EA">
 <link rel="icon" href="/assets/images/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -74,7 +74,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/marque.webp" alt="" width="400" height="240"><span class="entete-nom">Gestion</span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing" aria-current="page">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/fiduciaire" data-libelle="Entreprises">Entreprises</a></li><li><a href="/particuliers" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li><a href="/marketing" data-libelle="Marketing" aria-current="page">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a>
@@ -101,7 +101,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li style="--i:2"><a href="/marketing" class="menu-lien" data-libelle="Marketing" aria-current="page">Marketing</a></li><li style="--i:3"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:4"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:2"><a href="/particuliers" class="menu-lien" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li style="--i:3"><a href="/marketing" class="menu-lien" data-libelle="Marketing" aria-current="page">Marketing</a></li><li style="--i:4"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:5"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:6"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a> <a class="bouton bouton--contour" href="tel:+41223031131">Appeler +41 22 303 11 31</a></p>
   <p class="menu-infos">Avenue de Frontenex 8, 1207 Genève · Lundi au vendredi, 9 h – 17 h 30</p>
 </div>
@@ -118,31 +118,31 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <div class="ruban-fenetre" data-galerie role="region" aria-label="Créations réelles de CL Gestion" tabindex="0" data-o-apres data-anime="gsap">
     <ul class="ruban-creations" data-effet="ruban-creations">
-      <li class="ruban-carte"><figure class="media ruban-media" style="--cadrage:50% 50%">
+      <li class="ruban-carte"><figure class="media ruban-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-velo-1600.webp" srcset="/assets/images/creation-velo-1024.webp 1024w, /assets/images/creation-velo-1168.webp 1168w, /assets/images/creation-velo-1600.webp 1600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Enseigne ronde Vélo de fonction au mur d&#39;une boutique de vélos" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Vélo de fonction</strong> · Logo et enseigne</p></li><li class="ruban-carte" data-iris-centre><figure class="media ruban-media" style="--cadrage:50% 50%">
+</figure><p class="creation-legende"><strong>Vélo de fonction</strong> · Logo et enseigne</p></li><li class="ruban-carte" data-iris-centre><figure class="media ruban-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-feltrag-1600.webp" srcset="/assets/images/creation-feltrag-1024.webp 1024w, /assets/images/creation-feltrag-1168.webp 1168w, /assets/images/creation-feltrag-1600.webp 1600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Carton d&#39;expédition au logo FELTRAG" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>FELTRAG</strong> · Logo et emballage</p></li><li class="ruban-carte"><figure class="media ruban-media" style="--cadrage:50% 50%">
+</figure><p class="creation-legende"><strong>FELTRAG</strong> · Logo et emballage</p></li><li class="ruban-carte"><figure class="media ruban-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-buondi-1600.webp" srcset="/assets/images/creation-buondi-1024.webp 1024w, /assets/images/creation-buondi-1168.webp 1168w, /assets/images/creation-buondi-1600.webp 1600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Papeterie Buondì : papier à lettres, enveloppe, cartes et menu" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Buondì</strong> · Papeterie et menu</p></li><li class="ruban-carte"><figure class="media ruban-media" style="--cadrage:50% 50%">
+</figure><p class="creation-legende"><strong>Buondì</strong> · Papeterie et menu</p></li><li class="ruban-carte"><figure class="media ruban-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-feso-1600.webp" srcset="/assets/images/creation-feso-1024.webp 1024w, /assets/images/creation-feso-1168.webp 1168w, /assets/images/creation-feso-1600.webp 1600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Logo FESO AG en relief au mur d&#39;une réception" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>FESO AG</strong> · Logo</p></li><li class="ruban-carte"><figure class="media ruban-media" style="--cadrage:50% 50%">
+</figure><p class="creation-legende"><strong>FESO AG</strong> · Logo</p></li><li class="ruban-carte"><figure class="media ruban-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-buondi-enseigne-1600.webp" srcset="/assets/images/creation-buondi-enseigne-1024.webp 1024w, /assets/images/creation-buondi-enseigne-1168.webp 1168w, /assets/images/creation-buondi-enseigne-1600.webp 1600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Enseigne Buondì suspendue sur un mur de pierre" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Buondì</strong> · Enseigne</p></li><li class="ruban-carte"><figure class="media ruban-media" style="--cadrage:50% 50%">
+</figure><p class="creation-legende"><strong>Buondì</strong> · Enseigne</p></li><li class="ruban-carte"><figure class="media ruban-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-klingtee-1600.webp" srcset="/assets/images/creation-klingtee-1024.webp 1024w, /assets/images/creation-klingtee-1168.webp 1168w, /assets/images/creation-klingtee-1600.webp 1600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Logo Klingtee, massage thaï à Genève, sur une vitrine" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Klingtee</strong> · Logo et vitrine</p></li><li class="ruban-carte"><figure class="media ruban-media" style="--cadrage:50% 50%">
+</figure><p class="creation-legende"><strong>Klingtee</strong> · Logo et vitrine</p></li><li class="ruban-carte"><figure class="media ruban-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-ctm-1600.webp" srcset="/assets/images/creation-ctm-1024.webp 1024w, /assets/images/creation-ctm-1168.webp 1168w, /assets/images/creation-ctm-1600.webp 1600w" sizes="(max-width: 760px) 70vw, 30vw" alt="Carte de rendez-vous du Centre de Thérapie de la Main" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
@@ -162,7 +162,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/grok/metier-marketing-1168.webp" srcset="/assets/images/grok/metier-marketing-1168.webp 1168w" sizes="(max-width: 900px) 100vw, 34vw" alt="Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes" width="1168" height="1460" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <ol class="prestations-liste" data-anime="cascade"><li><span class="registre-num">01</span><h3>Graphisme</h3><p>Des visuels qui reflètent l&#39;essence de votre marque.</p></li><li><span class="registre-num">02</span><h3>Typographie</h3><p>Des polices choisies ou créées pour la lisibilité et l&#39;harmonie.</p></li><li><span class="registre-num">03</span><h3>Logo</h3><p>Un logo professionnel, mémorable et sur mesure.</p></li><li><span class="registre-num">04</span><h3>Carte de visite</h3><p>Élégante, avec des informations claires.</p></li><li><span class="registre-num">05</span><h3>Brochures, flyers, affiches</h3><p>Des imprimés pensés pour attirer l&#39;attention.</p></li><li><span class="registre-num">06</span><h3>Domaine &amp; e-mails</h3><p>Votre domaine, vos adresses dédiées et l&#39;infrastructure numérique.</p></li><li><span class="registre-num">07</span><h3>Site Internet</h3><p>Moderne, performant et adapté à tous les écrans.</p></li><li><span class="registre-num">08</span><h3>Référencement (SEO)</h3><p>Contenus, mots-clés et structure travaillés pour Google.</p></li><li><span class="registre-num">09</span><h3>Campagne publicitaire</h3><p>Google Ads, réseaux sociaux : conception et gestion.</p></li><li><span class="registre-num">10</span><h3>Flash e-mail &amp; CRM</h3><p>Des e-mails ciblés, personnalisés et analysés.</p></li><li><span class="registre-num">11</span><h3>Réseaux sociaux</h3><p>Contenus, planification et analyse des performances.</p></li></ol>
+    <ol class="prestations-liste" data-anime="cascade"><li><span class="registre-num">01</span><h3>Graphisme</h3><p>Des visuels qui reflètent l&#39;essence de votre marque.</p><p class="prestation-exemple"><a href="#creation-3" data-sans-transition data-visionneuse-lien>Exemple : Buondì <span aria-hidden="true">→</span></a></p></li><li><span class="registre-num">02</span><h3>Typographie</h3><p>Des polices choisies ou créées pour la lisibilité et l&#39;harmonie.</p></li><li><span class="registre-num">03</span><h3>Logo</h3><p>Un logo professionnel, mémorable et sur mesure.</p><p class="prestation-exemple"><a href="#creation-2" data-sans-transition data-visionneuse-lien>Exemple : FELTRAG <span aria-hidden="true">→</span></a></p></li><li><span class="registre-num">04</span><h3>Carte de visite</h3><p>Élégante, avec des informations claires.</p><p class="prestation-exemple"><a href="#creation-7" data-sans-transition data-visionneuse-lien>Exemple : Marché à la Ferme <span aria-hidden="true">→</span></a></p></li><li><span class="registre-num">05</span><h3>Brochures, flyers, affiches</h3><p>Des imprimés pensés pour attirer l&#39;attention.</p><p class="prestation-exemple"><a href="#creation-5" data-sans-transition data-visionneuse-lien>Exemple : Centre de Thérapie de la Main <span aria-hidden="true">→</span></a></p></li><li><span class="registre-num">06</span><h3>Domaine &amp; e-mails</h3><p>Votre domaine, vos adresses dédiées et l&#39;infrastructure numérique.</p></li><li><span class="registre-num">07</span><h3>Site Internet</h3><p>Moderne, performant et adapté à tous les écrans.</p></li><li><span class="registre-num">08</span><h3>Référencement (SEO)</h3><p>Contenus, mots-clés et structure travaillés pour Google.</p></li><li><span class="registre-num">09</span><h3>Campagne publicitaire</h3><p>Google Ads, réseaux sociaux : conception et gestion.</p></li><li><span class="registre-num">10</span><h3>Flash e-mail &amp; CRM</h3><p>Des e-mails ciblés, personnalisés et analysés.</p></li><li><span class="registre-num">11</span><h3>Réseaux sociaux</h3><p>Contenus, planification et analyse des performances.</p></li></ol>
   </div>
 </section>
 <section class="galerie-creations fond-lin" id="creations">
@@ -172,57 +172,66 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 data-anime="lignes">Des réalisations <em>bien réelles.</em></h2></div>
       <p class="tete-texte" data-anime>Logos, papeterie, enseignes, emballages et sites créés pour des clients de CL Gestion.</p>
     </div>
-    <ul class="mosaique">
-      <li class="mosaique-carte mosaique-carte--grande" id="creation-1"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 50%">
+    <ul class="mosaique" data-galerie-visionneuse>
+      <li class="mosaique-carte mosaique-carte--grande" id="creation-1"><a class="mosaique-lien" href="#creation-1" data-sans-transition data-visionneuse="0" aria-label="Vélo de fonction, Logo et enseigne : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-velo-1600.webp" srcset="/assets/images/creation-velo-1024.webp 1024w, /assets/images/creation-velo-1168.webp 1168w, /assets/images/creation-velo-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Enseigne ronde Vélo de fonction au mur d&#39;une boutique de vélos" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Vélo de fonction</strong> · Logo et enseigne</p></li><li class="mosaique-carte" id="creation-2"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.1s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Vélo de fonction</strong> · Logo et enseigne</span></a></li><li class="mosaique-carte" id="creation-2"><a class="mosaique-lien" href="#creation-2" data-sans-transition data-visionneuse="1" aria-label="FELTRAG, Logo et emballage : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.1s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-feltrag-1600.webp" srcset="/assets/images/creation-feltrag-1024.webp 1024w, /assets/images/creation-feltrag-1168.webp 1168w, /assets/images/creation-feltrag-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Carton d&#39;expédition au logo FELTRAG" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>FELTRAG</strong> · Logo et emballage</p></li><li class="mosaique-carte" id="creation-3"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.2s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>FELTRAG</strong> · Logo et emballage</span></a></li><li class="mosaique-carte" id="creation-3"><a class="mosaique-lien" href="#creation-3" data-sans-transition data-visionneuse="2" aria-label="Buondì, Papeterie et menu : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.2s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-buondi-1600.webp" srcset="/assets/images/creation-buondi-1024.webp 1024w, /assets/images/creation-buondi-1168.webp 1168w, /assets/images/creation-buondi-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Papeterie Buondì : papier à lettres, enveloppe, cartes et menu" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Buondì</strong> · Papeterie et menu</p></li><li class="mosaique-carte" id="creation-4"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Buondì</strong> · Papeterie et menu</span></a></li><li class="mosaique-carte" id="creation-4"><a class="mosaique-lien" href="#creation-4" data-sans-transition data-visionneuse="3" aria-label="FESO AG, Logo : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-feso-1600.webp" srcset="/assets/images/creation-feso-1024.webp 1024w, /assets/images/creation-feso-1168.webp 1168w, /assets/images/creation-feso-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Logo FESO AG en relief au mur d&#39;une réception" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>FESO AG</strong> · Logo</p></li><li class="mosaique-carte" id="creation-5"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.1s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>FESO AG</strong> · Logo</span></a></li><li class="mosaique-carte" id="creation-5"><a class="mosaique-lien" href="#creation-5" data-sans-transition data-visionneuse="4" aria-label="Centre de Thérapie de la Main, Carte de rendez-vous : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.1s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-ctm-1600.webp" srcset="/assets/images/creation-ctm-1024.webp 1024w, /assets/images/creation-ctm-1168.webp 1168w, /assets/images/creation-ctm-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Carte de rendez-vous du Centre de Thérapie de la Main" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Centre de Thérapie de la Main</strong> · Carte de rendez-vous</p></li><li class="mosaique-carte mosaique-carte--grande" id="creation-6"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.2s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Centre de Thérapie de la Main</strong> · Carte de rendez-vous</span></a></li><li class="mosaique-carte mosaique-carte--grande" id="creation-6"><a class="mosaique-lien" href="#creation-6" data-sans-transition data-visionneuse="5" aria-label="Buondì, Enseigne : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.2s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-buondi-enseigne-1600.webp" srcset="/assets/images/creation-buondi-enseigne-1024.webp 1024w, /assets/images/creation-buondi-enseigne-1168.webp 1168w, /assets/images/creation-buondi-enseigne-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Enseigne Buondì suspendue sur un mur de pierre" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Buondì</strong> · Enseigne</p></li><li class="mosaique-carte" id="creation-7"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Buondì</strong> · Enseigne</span></a></li><li class="mosaique-carte" id="creation-7"><a class="mosaique-lien" href="#creation-7" data-sans-transition data-visionneuse="6" aria-label="Marché à la Ferme, Cartes de visite : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-marche-1600.webp" srcset="/assets/images/creation-marche-1024.webp 1024w, /assets/images/creation-marche-1168.webp 1168w, /assets/images/creation-marche-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Cartes de visite du Marché à la Ferme en éventail" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Marché à la Ferme</strong> · Cartes de visite</p></li><li class="mosaique-carte" id="creation-8"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.1s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Marché à la Ferme</strong> · Cartes de visite</span></a></li><li class="mosaique-carte" id="creation-8"><a class="mosaique-lien" href="#creation-8" data-sans-transition data-visionneuse="7" aria-label="Gestion &amp; Compta, Cartes de visite : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.1s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-gestion-compta-1600.webp" srcset="/assets/images/creation-gestion-compta-1024.webp 1024w, /assets/images/creation-gestion-compta-1168.webp 1168w, /assets/images/creation-gestion-compta-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Cartes de visite Gestion &amp; Compta posées sur du marbre" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Gestion &amp; Compta</strong> · Cartes de visite</p></li><li class="mosaique-carte" id="creation-9"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.2s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Gestion &amp; Compta</strong> · Cartes de visite</span></a></li><li class="mosaique-carte" id="creation-9"><a class="mosaique-lien" href="#creation-9" data-sans-transition data-visionneuse="8" aria-label="Marquage à chaud, Identité : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.2s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-pain-1600.webp" srcset="/assets/images/creation-pain-1024.webp 1024w, /assets/images/creation-pain-1168.webp 1168w, /assets/images/creation-pain-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Petit pain marqué au fer d&#39;un T" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Marquage à chaud</strong> · Identité</p></li><li class="mosaique-carte" id="creation-10"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Marquage à chaud</strong> · Identité</span></a></li><li class="mosaique-carte" id="creation-10"><a class="mosaique-lien" href="#creation-10" data-sans-transition data-visionneuse="9" aria-label="Marché à la Ferme, Logo : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-marche-logo-1600.webp" srcset="/assets/images/creation-marche-logo-1024.webp 1024w, /assets/images/creation-marche-logo-1168.webp 1168w, /assets/images/creation-marche-logo-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Logo du Marché à la Ferme imprimé sur bois" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Marché à la Ferme</strong> · Logo</p></li><li class="mosaique-carte mosaique-carte--grande" id="creation-11"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.1s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Marché à la Ferme</strong> · Logo</span></a></li><li class="mosaique-carte mosaique-carte--grande" id="creation-11"><a class="mosaique-lien" href="#creation-11" data-sans-transition data-visionneuse="10" aria-label="Klingtee, Logo et vitrine : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.1s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-klingtee-1600.webp" srcset="/assets/images/creation-klingtee-1024.webp 1024w, /assets/images/creation-klingtee-1168.webp 1168w, /assets/images/creation-klingtee-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Logo Klingtee, massage thaï à Genève, sur une vitrine" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>Klingtee</strong> · Logo et vitrine</p></li><li class="mosaique-carte" id="creation-12"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.2s" style="--cadrage:50% 50%">
+</figure><span class="creation-legende"><strong>Klingtee</strong> · Logo et vitrine</span></a></li><li class="mosaique-carte" id="creation-12"><a class="mosaique-lien" href="#creation-12" data-sans-transition data-visionneuse="11" aria-label="DOGOD, Logo : Voir en grand"><figure class="media mosaique-media" data-anime="rideau" style="--delai:0.2s" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-dogod-800.webp" srcset="/assets/images/creation-dogod-640.webp 640w, /assets/images/creation-dogod-800.webp 800w" sizes="(max-width: 760px) 100vw, 33vw" alt="Logo DOGOD, accessoires pour chien" width="800" height="800" loading="lazy" decoding="async">
   </picture>
-</figure><p class="creation-legende"><strong>DOGOD</strong> · Logo</p></li>
+</figure><span class="creation-legende"><strong>DOGOD</strong> · Logo</span></a></li>
     </ul>
+    <dialog class="visionneuse" data-visionneuse-fenetre data-recouvrement aria-label="Nos créations">
+      <div class="visionneuse-cadre">
+        <figure class="visionneuse-figure" data-visionneuse-figure><figcaption data-visionneuse-legende></figcaption></figure>
+        <button type="button" class="visionneuse-bouton visionneuse-precedent" data-visionneuse-precedent aria-label="Création précédente">←</button>
+        <button type="button" class="visionneuse-bouton visionneuse-suivant" data-visionneuse-suivant aria-label="Création suivante">→</button>
+        <button type="button" class="visionneuse-fermer" data-visionneuse-fermer autofocus>Fermer</button>
+        <p class="visionneuse-compte" data-visionneuse-compte aria-live="polite"></p>
+      </div>
+    </dialog>
   </div>
 </section>
 <section class="tarifs-marketing conteneur" id="tarifs">
@@ -311,7 +320,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Sommaire">
       <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing" aria-current="page">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Entreprises">Entreprises</a></li><li><a href="/particuliers" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li><a href="/marketing" data-libelle="Marketing" aria-current="page">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Nous suivre</p>

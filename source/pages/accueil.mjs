@@ -1,8 +1,8 @@
-/* Accueil de CL Gestion : direction « Le grand livre ».
-   Ouverture : écran partagé, titre à gauche, photo de bureau à droite ; les pièces comptables tombent en désordre
-   puis se rangent en pile (effet « pile », objet d'ouverture [data-iris-centre]). */
+/* Accueil de CL Gestion (v2) : direction « Le grand livre ».
+   Ouverture : écran partagé, les pièces comptables tombent puis se rangent en pile sur la photo (effet « pile »).
+   Le classeur : le visiteur classe une pièce, le dossier s'ouvre sur le service réel, le forfait et son prix. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { appel } from '../gabarits/composants.mjs';
+import { appel, icone } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/accueil-ouverture-1168.webp' };
 
@@ -16,11 +16,14 @@ const PIECES = [
 
 const lien = (c, page, ancre, classe, texte, attrs = '') => html`<a href="${c.url(page, ancre)}" class="${classe}" data-libelle="${c.libelle(page)}"${brut(attrs ? ' ' + attrs : '')}>${texte}</a>`;
 
-const prix = (c, f) => html`<p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur" data-compteur="${f.prix.replace(/\D/g, '')}">${f.prix}</strong><span class="prix-suite">.–${f.mois ? ' / mois' : ''}</span></p>`;
+/* Prix affiché tout de suite : plus de compteur qui part de zéro. */
+const prix = (f) => html`<p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur">${f.prix}</strong><span class="prix-suite">.–${f.mois ? ' / mois' : ''}</span></p>`;
 
 export default (c) => {
   const D = c.donnees;
+  const A = 'accueil.classeur';
   const cles = [...D.forfaits.fiduciaire, ...D.forfaits.marketing, ...D.forfaits.toutInclus].filter((f) => f.cle_accueil);
+  const vedettes = D.creations.map((x, i) => ({ ...x, n: i + 1 })).sort((a, b) => b.beaute - a.beaute).slice(0, 8);
   return html`
 <section class="hero" id="debut">
   <div class="hero-texte">
@@ -35,48 +38,43 @@ export default (c) => {
   </div>
   <div class="hero-visuel">
     ${c.media({ nom: 'grok/accueil-ouverture', alt: c.s('accueil.hero.alt'), cadrage: '40% 50%', priorite: true, classe: 'hero-media', sizes: '(max-width: 760px) 100vw, 46vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-    <div class="pile" data-anime="gsap" data-iris-centre data-superpose role="img" aria-label="${c.s('accueil.hero.pile')}">
-      ${PIECES.map((p, i) => html`<div class="piece${p.etroit ? ' piece--etroite' : ''}${p.dessus ? ' piece--dessus' : ''}" style="--x:${p.x}%;--y:${p.y}%;--r:${p.r}deg;--i:${i}"><div class="piece-deco"${brut(p.dessus ? ' data-effet="pile"' : '')}><div class="feuille" aria-hidden="true"><span class="piece-titre">${c.t('accueil.hero.pieces.' + p.cle)}</span>${p.lignes.map((l) => html`<i style="width:${l}%"></i>`)}${p.dessus ? html`<span class="piece-coche">✓</span>` : ''}</div></div></div>`)}
-    </div>
+    <a class="pile" href="#classeur" data-anime="gsap" data-iris-centre data-superpose aria-label="${c.s('accueil.hero.pileLien')}">
+      ${PIECES.map((p, i) => html`<span class="piece${p.etroit ? ' piece--etroite' : ''}${p.dessus ? ' piece--dessus' : ''}" style="--x:${p.x}%;--y:${p.y}%;--r:${p.r}deg;--i:${i}"><span class="piece-deco"${brut(p.dessus ? ' data-effet="pile"' : '')}><span class="feuille" aria-hidden="true"><span class="piece-titre">${c.t('accueil.hero.pieces.' + p.cle)}</span>${p.lignes.map((l) => html`<i style="width:${l}%"></i>`)}${p.dessus ? html`<span class="piece-coche">✓</span>` : ''}</span></span></span>`)}
+    </a>
   </div>
 </section>
 
-<section class="profils fond-lin" id="profils">
-  <svg class="filets" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M0 40H1200M0 90H1200M0 140H1200M0 190H1200" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+<section class="classeur fond-lin" id="classeur" data-grille="manipuler">
   <div class="conteneur">
-    <div class="tete-section">
-      <p class="surtitre">${c.t('accueil.profils.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('accueil.profils.titre')}</h2>
-      <p class="tete-texte" data-anime>${c.t('accueil.profils.texte')}</p>
+    <div class="tete-section tete-section--ligne">
+      <div><p class="surtitre">${c.t(A + '.surtitre')}</p>
+      <h2 data-anime="lignes">${c.tb(A + '.titre')}</h2></div>
+      <p class="tete-texte" data-anime>${c.t(A + '.texte')}</p>
     </div>
-    <ul class="profils-grille" data-anime="cascade">
-      ${D.profils.map((p, i) => html`<li class="profil"><a href="${c.url(p.page, p.ancre)}" data-libelle="${c.libelle(p.page)}">
-        <span class="profil-num">0${i + 1}</span>
-        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="${p.icone}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="profil-titre">${p.titre}</span>
-        <span class="profil-texte">${p.texte}</span>
-        <span class="profil-lien">${p.lien} <span aria-hidden="true">→</span></span>
-      </a></li>`)}
-    </ul>
-  </div>
-</section>
-
-<section class="metiers conteneur" id="services">
-  <div class="tete-section tete-section--ligne">
-    <div><p class="surtitre">${c.t('accueil.metiers.surtitre')}</p>
-    <h2 data-anime="lignes">${c.tb('accueil.metiers.titre')}</h2></div>
-    <p class="tete-texte" data-anime>${c.t('accueil.metiers.texte')}</p>
-  </div>
-  <div class="metiers-grille">
-    ${D.metiers.map((m, i) => html`<article class="metier" data-anime style="--delai:${i * 0.12}s">
-      ${c.media({ nom: 'grok/' + m.image, alt: m.alt, classe: 'metier-media', sizes: '(max-width: 760px) 100vw, 31vw', attrs: 'data-fx="parallaxe" data-fx-force="12"' })}
-      <div class="metier-corps">
-        <h3>${m.titre}</h3>
-        <p>${m.texte}</p>
-        <ul>${m.points.map((pt) => html`<li>${pt}</li>`)}</ul>
-        <a class="lien-fleche" href="${c.url(m.page, m.ancre)}" data-libelle="${c.libelle(m.page)}">${m.titre} <span aria-hidden="true">→</span></a>
+    <div class="classeur-grille" data-classeur>
+      <div class="bac">
+        <p class="bac-aide"><span class="aide-souris">${c.t(A + '.aideSouris')}</span><span class="aide-doigt">${c.t(A + '.aideDoigt')}</span></p>
+        <ul class="bac-pieces" aria-label="${c.s(A + '.pieces')}" data-anime="cascade">
+          ${D.classeur.map((x, i) => html`<li><button type="button" class="bac-piece" data-piece="${x.cle}" aria-controls="dossier-${x.cle}" aria-pressed="${i === 0 ? 'true' : 'false'}">${icone(c, x.icone, 'bac-icone')}<span>${x.piece}</span></button></li>`)}
+        </ul>
       </div>
-    </article>`)}
+      <div class="dossier" data-dossier data-effet="classeur" aria-live="polite" aria-label="${c.s(A + '.dossier')}">
+        <span class="dossier-onglet" aria-hidden="true"></span>
+        ${D.classeur.map((x, i) => html`<article class="dossier-contenu" id="dossier-${x.cle}" data-contenu="${x.cle}"${brut(i === 0 ? ' data-actif' : '')}>
+          ${c.media({ nom: x.image, alt: '', classe: 'dossier-media', sizes: '(max-width: 760px) 100vw, 26vw' })}
+          <div class="dossier-texte">
+            <p class="dossier-piece">${icone(c, x.icone, 'dossier-icone')} ${x.piece}</p>
+            <h3>${x.dossier}</h3>
+            <p>${x.texte}</p>
+            ${x.prix
+              ? html`<p class="dossier-forfait"><span>${c.t(A + '.inclus')} ${x.forfait}</span> <strong data-prix>${c.t(A + '.des')} ${x.prix}.–${x.mois ? ' / mois' : ''}</strong></p>`
+              : html`<p class="dossier-forfait dossier-forfait--texte"><strong data-prix>${x.prixTexte}</strong></p>`}
+            <p class="dossier-actions"><a class="lien-fleche" href="${c.url(x.page, x.ancre)}" data-libelle="${c.libelle(x.page)}">${c.t(A + '.voir')} <span aria-hidden="true">→</span></a> <a class="bouton" href="${c.url('contact', 'rendez-vous', 'besoins=' + encodeURIComponent(x.besoin))}" data-libelle="${c.libelle('contact')}">${c.t(A + '.parler')}</a></p>
+          </div>
+          <span class="tampon tampon--classe" aria-hidden="true" data-grille="retour">${c.t(A + '.classe')}</span>
+        </article>`)}
+      </div>
+    </div>
   </div>
 </section>
 
@@ -113,7 +111,7 @@ export default (c) => {
     ${cles.map((f, i) => html`<li class="forfait${i === 2 ? ' forfait--fonce' : ''}">
       <h3>${f.nom}</h3>
       <p class="forfait-phrase">${f.phrase}</p>
-      ${prix(c, f)}
+      ${prix(f)}
       <ul class="forfait-inclus">${f.inclus.slice(0, 4).map((x) => html`<li>${x}</li>`)}</ul>
       <a class="bouton${i === 2 ? '' : ' bouton--contour'}" href="${c.url('contact', 'rendez-vous', 'forfait=' + f.cle)}" data-libelle="${c.libelle('contact')}">${c.t('forfaits.demander')}</a>
     </li>`)}
@@ -128,7 +126,7 @@ export default (c) => {
       <h2 data-anime="lignes">${c.tb('accueil.methode.titre')}</h2>
     </div>
     <div class="methode-piste">
-      <svg class="methode-trait" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M0 10H1000" fill="none" stroke="#901814" stroke-width="2" stroke-dasharray="1 0"/></svg>
+      <svg class="methode-trait" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M0 10H1000" fill="none" stroke="#901814" stroke-width="2"/></svg>
       <ol class="methode-etapes" data-anime="cascade">
         ${D.methode.map((e, i) => html`<li class="etape${e.tampon ? ' etape--tampon' : ''}">
           <span class="etape-num">${i + 1}</span>
@@ -146,14 +144,14 @@ export default (c) => {
     <div><p class="surtitre">${c.t('accueil.creations.surtitre')}</p>
     <h2 data-anime="lignes">${c.tb('accueil.creations.titre')}</h2></div>
     <div><p class="tete-texte" data-anime>${c.t('accueil.creations.texte')}</p>
-    <p data-anime>${lien(c, 'marketing', '', 'lien-fleche', html`${c.t('accueil.creations.lien')} <span aria-hidden="true">→</span>`)}</p></div>
+    <p data-anime>${lien(c, 'marketing', 'creations', 'lien-fleche', html`${c.t('accueil.creations.lien')} <span aria-hidden="true">→</span>`)}</p></div>
   </div>
   <div class="rangee-fenetre" data-galerie role="region" aria-label="${c.s('accueil.creations.region')}" tabindex="0">
     <ul class="rangee" data-effet="rangee">
-      ${[...D.creations].sort((a, b) => b.beaute - a.beaute).slice(0, 8).map((x) => html`<li class="creation">
+      ${vedettes.map((x) => html`<li class="creation"><a class="creation-lien" href="${c.url('marketing', 'creation-' + x.n)}" data-libelle="${c.libelle('marketing')}" aria-label="${x.titre}, ${x.type} : ${c.s('accueil.creations.agrandir')}">
         ${c.media({ nom: x.image, alt: x.alt, classe: 'creation-media', sizes: '(max-width: 760px) 78vw, 34vw' })}
-        <p class="creation-legende"><strong>${x.titre}</strong> · ${x.type}</p>
-      </li>`)}
+        <span class="creation-legende"><strong>${x.titre}</strong> · ${x.type}</span>
+      </a></li>`)}
     </ul>
   </div>
 </section>
@@ -178,18 +176,24 @@ export default (c) => {
 </section>
 
 <section class="avis" id="avis">
-  <div class="conteneur">
-    <div class="tete-section">
+  <div class="conteneur avis-grille-v2">
+    <div class="avis-tete">
       <p class="surtitre">${c.t('accueil.avis.surtitre')}</p>
       <h2 data-anime="lignes">${c.tb('accueil.avis.titre')}</h2>
+      <p class="etoiles etoiles--grandes" aria-label="${c.s('accueil.avis.etoiles')}">★★★★★</p>
     </div>
-    <ul class="avis-grille" data-anime="cascade" tabindex="0" aria-label="${c.s('commun.avisRegion')}">
-      ${D.avis.map((a) => html`<li class="avis-carte">
-        <p class="etoiles" aria-label="${c.s('accueil.avis.etoiles')}">★★★★★</p>
-        <blockquote><p>«&nbsp;${a.texte}&nbsp;»</p></blockquote>
-        <p class="avis-auteur"><strong>${a.auteur}</strong><br>${a.contexte}</p>
-      </li>`)}
-    </ul>
+    <div class="temoignages" data-temoignages data-effet="avis" aria-roledescription="carrousel" aria-label="${c.s('commun.avisRegion')}">
+      <div class="temoignages-pile">
+        ${D.avis.map((a, i) => html`<figure class="temoignage" id="avis-${i + 1}"${brut(i === 0 ? ' data-actif' : '')}>
+          <blockquote><p>«&nbsp;${a.texte}&nbsp;»</p></blockquote>
+          <figcaption><strong>${a.auteur}</strong> · ${a.contexte}</figcaption>
+        </figure>`)}
+      </div>
+      <div class="temoignages-commandes">
+        ${D.avis.map((a, i) => html`<button type="button" class="temoignage-point" data-aller="${i}" aria-label="${c.s('accueil.avis.choisir')} ${i + 1}"${brut(i === 0 ? ' aria-current="true"' : '')}><span></span></button>`)}
+        <button type="button" class="ruban-pause" data-temoignages-pause data-libelle-pause="${c.s('commun.pause')}" data-libelle-lecture="${c.s('commun.lecture')}">${c.t('commun.pause')}</button>
+      </div>
+    </div>
   </div>
   <div class="logos-ruban">
     <p class="visuellement-cache">${c.t('accueil.avis.logos')}</p>

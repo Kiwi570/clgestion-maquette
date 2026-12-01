@@ -28,3 +28,9 @@ export const tarif = (c, f, court = false) => html`<li class="tarif${f.prix ? ''
   <ul class="forfait-inclus">${(court ? f.inclus.slice(0, 3) : f.inclus).map((x) => html`<li>${x}</li>`)}</ul>
   <a class="bouton bouton--contour" href="${c.url('contact', 'rendez-vous', 'forfait=' + f.cle)}" data-libelle="${c.libelle('contact')}">${c.t('forfaits.demander')}</a>
 </li>`;
+
+/* Icône du site : trait 1,5, bouts arrondis, et la goutte rouge du logo en haut à droite. */
+export const icone = (c, nom, classe = 'icone') => html`<svg class="${classe}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${c.donnees.icones[nom] || ''}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg>`;
+
+/* Questions fréquentes (réponses tirées du site actuel uniquement). */
+export const faq = (c, liste) => html`<div class="faq-liste" data-anime="cascade">${liste.map((x) => html`<details class="faq-item"><summary><span>${x.q}</span><span class="faq-signe" aria-hidden="true"></span></summary><p>${x.r}</p></details>`)}</div>`;

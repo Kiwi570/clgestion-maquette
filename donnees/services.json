@@ -2,31 +2,61 @@
  "entreprises": [
   {
    "titre": "Administratif & RH",
-   "texte": "Permis de travail, Registre du commerce, gestion du courrier, affiliations sociales et de prévoyance, contrats de travail et de prêt, pactes d'actionnaires, absences maladie."
+   "texte": "Permis de travail, Registre du commerce, gestion du courrier, affiliations sociales et de prévoyance, contrats de travail et de prêt, pactes d'actionnaires, absences maladie.",
+   "forfaits": [
+    "independant",
+    "lancement",
+    "accompagnement"
+   ]
   },
   {
    "titre": "Comptabilité",
-   "texte": "Tenue en temps réel, consolidation de plusieurs entités, comptes annuels, assistance aux audits et mise en conformité."
+   "texte": "Tenue en temps réel, consolidation de plusieurs entités, comptes annuels, assistance aux audits et mise en conformité.",
+   "forfaits": [
+    "independant",
+    "lancement",
+    "accompagnement"
+   ]
   },
   {
    "titre": "Salaires",
-   "texte": "Fiches de paie, prestations sociales, impôt à la source, déclarations sociales et certificats de salaire."
+   "texte": "Fiches de paie, prestations sociales, impôt à la source, déclarations sociales et certificats de salaire.",
+   "forfaits": [
+    "lancement",
+    "accompagnement"
+   ]
   },
   {
    "titre": "TVA",
-   "texte": "Traitement complet et déclarations de TVA selon la méthode la plus adaptée à votre entreprise."
+   "texte": "Traitement complet et déclarations de TVA selon la méthode la plus adaptée à votre entreprise.",
+   "forfaits": [
+    "lancement",
+    "accompagnement"
+   ]
   },
   {
    "titre": "Impôts",
-   "texte": "Représentation auprès des autorités fiscales, ICC et IFD, taxe professionnelle communale, formulaires 102, 103 et 106."
+   "texte": "Représentation auprès des autorités fiscales, ICC et IFD, taxe professionnelle communale, formulaires 102, 103 et 106.",
+   "forfaits": [
+    "independant",
+    "lancement",
+    "accompagnement"
+   ]
   },
   {
    "titre": "Création de sociétés",
-   "texte": "Choix de la structure juridique et accompagnement complet : raison individuelle, Sàrl, SA, association ou fondation."
+   "texte": "Choix de la structure juridique et accompagnement complet : raison individuelle, Sàrl, SA, association ou fondation.",
+   "forfaits": [
+    "creation",
+    "lancement"
+   ]
   },
   {
    "titre": "Domiciliation",
-   "texte": "Adresse de siège au centre-ville de Genève, gestion et transmission du courrier entrant."
+   "texte": "Adresse de siège au centre-ville de Genève, gestion et transmission du courrier entrant.",
+   "forfaits": [
+    "domiciliation"
+   ]
   },
   {
    "titre": "Gérance",
@@ -34,7 +64,11 @@
   },
   {
    "titre": "Juridique",
-   "texte": "Procès-verbaux d'assemblées générales et conseils juridiques personnalisés."
+   "texte": "Procès-verbaux d'assemblées générales et conseils juridiques personnalisés.",
+   "forfaits": [
+    "lancement",
+    "accompagnement"
+   ]
   },
   {
    "titre": "Assurances",

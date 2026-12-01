@@ -1,7 +1,8 @@
 /* Effets propres à CL Gestion (direction « Le grand livre »). Le socle gère l'ouverture, le voile en rideau,
    l'en-tête, les mesures et la bibliothèque d'effets posée par attributs dans les pages.
-   Effets du plan (data-effet) : pile, ticket, tampon, rangee, onglets, ruban-creations, chiffre-geant, plan. */
-import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=1';
+   Effets du plan (data-effet) : pile, ticket, tampon, rangee, onglets, ruban-creations, chiffre-geant, plan ;
+   v2 : classeur, avis, frontiere (et la visionneuse, le curseur de pièces, le tampon « Reçu »). */
+import { demarrer, boucle, etat, versObjet, quand, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -85,7 +86,7 @@ function ticket() {
 
 /* Tampon « Pris en charge » qui frappe la troisième étape, puis l'étape encaisse le coup (effet « tampon »). */
 function tampon() {
-  const tp = $('.tampon');
+  const tp = $('[data-effet="tampon"]');
   if (!tp) return;
   const etape = tp.closest('.etape');
   ST.create({
@@ -215,16 +216,236 @@ async function formulaire() {
   const fpe = $('.fpe');
   if (!fpe) return;
   try {
-    const { init } = await import('./formulaire-par-etapes.js?v=1');
+    const { init } = await import('./formulaire-par-etapes.js?v=2');
     const choix = new URLSearchParams(location.search).get('forfait');
     const sel = $('#f-forfait');
     if (choix && sel && [...sel.options].some((o) => o.value === choix)) sel.value = choix;
+    /* Besoins cochés d'avance quand le visiteur arrive du classeur ou d'une page (?besoins=Impôts). */
+    const besoins = (new URLSearchParams(location.search).get('besoins') || '').split(',').map((x) => x.trim()).filter(Boolean);
+    $$('input[name="besoins"]', fpe).forEach((x) => { if (besoins.includes(x.value)) x.checked = true; });
     init(fpe, { mailto: '', defilement: true });
     fpe.addEventListener('formulaire:envoye', () => {
       const fin = $('.fpe__fin', fpe);
       requestAnimationFrame(() => fin && fin.scrollIntoView({ block: 'center' }));
+      /* Retour physique de l'envoi : le tampon « Reçu » frappe la demande. */
+      const tp = $('.tampon--recu', fpe);
+      if (tp && gsap) gsap.fromTo(tp, { opacity: 0, scale: 2.4, rotation: -20 }, { opacity: 1, scale: 1, rotation: -6, duration: 0.42, delay: 0.25, ease: 'power4.in' });
     });
   } catch (err) { console.error('[clgestion] formulaire', err); }
+}
+
+/* Classeur de l'accueil : le visiteur classe une pièce (clic, doigt, ou glisser à la souris), le dossier s'ouvre
+   sur le vrai service, le forfait et son prix, et le tampon « Classé » frappe (effet « classeur »). */
+function classeur() {
+  const zone = $('[data-classeur]');
+  if (!zone) return;
+  const dossier = $('[data-dossier]', zone);
+  const boutons = $$('.bac-piece', zone);
+  const contenus = $$('[data-contenu]', zone);
+  let actif = contenus.find((x) => x.hasAttribute('data-actif')) || contenus[0];
+  gsap.set($$('.tampon--classe', zone), { opacity: 0 });
+  const frapper = (c) => {
+    const tp = $('.tampon--classe', c);
+    gsap.timeline()
+      .fromTo(tp, { opacity: 0, scale: 2.4, rotation: -22 }, { opacity: 1, scale: 1, rotation: -8, duration: 0.38, ease: 'power4.in' })
+      .fromTo(dossier, { y: 0 }, { y: 4, duration: 0.07, ease: 'power2.out', yoyo: true, repeat: 1 }, '>-0.02');
+  };
+  const classer = (cle, depuis) => {
+    const c = contenus.find((x) => x.dataset.contenu === cle);
+    if (!c) return;
+    boutons.forEach((b) => b.setAttribute('aria-pressed', b.dataset.piece === cle ? 'true' : 'false'));
+    if (c === actif) { frapper(c); return; }
+    const ancien = actif;
+    actif = c;
+    gsap.killTweensOf([ancien, c]);
+    ancien.removeAttribute('data-actif');
+    c.setAttribute('data-actif', '');
+    gsap.set($('.tampon--classe', c), { opacity: 0 });
+    const r = depuis ? depuis.getBoundingClientRect() : null;
+    const d = dossier.getBoundingClientRect();
+    const x0 = r && ordi() ? (r.left + r.width / 2) - (d.left + d.width / 2) : 0;
+    gsap.timeline()
+      .fromTo(c, { x: x0 * 0.25, y: 26, rotation: x0 ? -2.5 : 0, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: 'power3.out', clearProps: 'transform,opacity' })
+      .call(() => frapper(c), null, 0.42);
+  };
+  boutons.forEach((b) => {
+    b.addEventListener('click', () => { if (b.dataset.glisse) { delete b.dataset.glisse; return; } classer(b.dataset.piece, b); });
+    /* Glisser à la souris jusqu'au dossier ; au doigt, un simple toucher suffit (le bac défile à l'horizontale). */
+    b.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      const x0 = e.clientX, y0 = e.clientY;
+      let parti = false;
+      const dessus = (ev) => { const d = dossier.getBoundingClientRect(); return ev.clientX > d.left && ev.clientX < d.right && ev.clientY > d.top && ev.clientY < d.bottom; };
+      const bouger = (ev) => {
+        const dx = ev.clientX - x0, dy = ev.clientY - y0;
+        if (!parti && Math.hypot(dx, dy) < 6) return;
+        if (!parti) { parti = true; b.classList.add('glisse'); }
+        gsap.set(b, { x: dx, y: dy, rotation: dx * 0.02 });
+        dossier.classList.toggle('survol', dessus(ev));
+      };
+      const finir = (ev) => {
+        removeEventListener('pointermove', bouger);
+        removeEventListener('pointerup', finir);
+        if (!parti) return;
+        b.dataset.glisse = '1';
+        setTimeout(() => delete b.dataset.glisse, 50);
+        b.classList.remove('glisse');
+        dossier.classList.remove('survol');
+        if (dessus(ev)) { gsap.set(b, { clearProps: 'transform' }); classer(b.dataset.piece, null); }
+        else gsap.to(b, { x: 0, y: 0, rotation: 0, duration: 0.45, ease: 'back.out(1.6)', clearProps: 'transform' });
+      };
+      addEventListener('pointermove', bouger);
+      addEventListener('pointerup', finir);
+    });
+  });
+  /* À l'arrivée dans la section, la première pièce se pose dans le dossier ouvert et le tampon frappe. */
+  ST.create({
+    trigger: zone, start: 'top 70%', once: true,
+    onEnter: () => {
+      const b = boutons.find((x) => x.dataset.piece === actif.dataset.contenu);
+      if (b) gsap.fromTo(b, { x: 0 }, { x: 10, duration: 0.18, yoyo: true, repeat: 1, ease: 'power2.out' });
+      gsap.delayedCall(0.25, () => frapper(actif));
+    },
+  });
+}
+
+/* Avis : un grand témoignage à la fois, qui change seul toutes les 7 s (pause, points, survol et clavier l'arrêtent). */
+function temoignages() {
+  const z = $('[data-temoignages]');
+  if (!z) return;
+  const avis = $$('.temoignage', z);
+  const points = $$('[data-aller]', z);
+  const pause = $('[data-temoignages-pause]', z);
+  const calme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i = 0, minuteur = 0, arrete = calme, survol = false, visible = false;
+  const montrer = (n) => {
+    const ancien = avis[i];
+    i = (n + avis.length) % avis.length;
+    if (ancien === avis[i]) return;
+    ancien.removeAttribute('data-actif');
+    avis[i].setAttribute('data-actif', '');
+    points.forEach((p, k) => (k === i ? p.setAttribute('aria-current', 'true') : p.removeAttribute('aria-current')));
+  };
+  const relancer = () => {
+    clearInterval(minuteur);
+    if (!arrete && !survol && visible) minuteur = setInterval(() => montrer(i + 1), 7000);
+  };
+  const libelle = () => { if (pause) pause.textContent = arrete ? pause.dataset.libelleLecture : pause.dataset.libellePause; };
+  points.forEach((p) => p.addEventListener('click', () => { montrer(+p.dataset.aller); relancer(); }));
+  if (pause) pause.addEventListener('click', () => { arrete = !arrete; libelle(); relancer(); });
+  z.addEventListener('pointerenter', () => { survol = true; relancer(); });
+  z.addEventListener('pointerleave', () => { survol = false; relancer(); });
+  z.addEventListener('focusin', () => { survol = true; relancer(); });
+  z.addEventListener('focusout', () => { survol = false; relancer(); });
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; relancer(); }).observe(z);
+  /* Le témoignage monte doucement pendant que la section passe. */
+  gsap.fromTo(z, { y: 36 }, { y: -36, ease: 'none', scrollTrigger: { trigger: z.closest('section'), start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
+  libelle();
+}
+
+/* Visionneuse de la page Marketing : chaque création s'ouvre en grand (flèches, clavier, glisser au doigt) ;
+   une adresse #creation-N (depuis l'accueil ou les prestations) ouvre directement la bonne. */
+function visionneuse() {
+  const fen = $('[data-visionneuse-fenetre]');
+  if (!fen || typeof fen.showModal !== 'function') return;
+  const liens = $$('[data-visionneuse]');
+  /* Image créée à la première ouverture : une balise sans adresse compterait comme une image non chargée. */
+  const img = document.createElement('img');
+  img.decoding = 'async';
+  let posee = false;
+  const legende = $('[data-visionneuse-legende]', fen);
+  const compte = $('[data-visionneuse-compte]', fen);
+  let n = 0, retour = null;
+  const source = (k) => {
+    const im = $('img', liens[k]);
+    const set = (im && (im.getAttribute('srcset') || $('source', liens[k])?.getAttribute('srcset'))) || '';
+    const plus = set.split(',').map((s) => s.trim().split(/\s+/)).filter((x) => x[0]).sort((a, b) => parseInt(b[1], 10) - parseInt(a[1], 10))[0];
+    return { src: plus ? plus[0] : im?.currentSrc || im?.src, alt: im?.alt || '' };
+  };
+  const afficher = (k, sens = 0) => {
+    n = (k + liens.length) % liens.length;
+    try { history.replaceState(null, '', '#creation-' + (n + 1)); } catch {}
+    const s = source(n);
+    if (!posee) { $('[data-visionneuse-figure]', fen).prepend(img); posee = true; }
+    img.src = s.src; img.alt = s.alt;
+    legende.innerHTML = $('.creation-legende', liens[n])?.innerHTML || '';
+    compte.textContent = `${n + 1} / ${liens.length}`;
+    if (gsap && sens) gsap.fromTo(img, { x: 40 * sens, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: 'power3.out' });
+  };
+  const ouvrir = (k, depuis) => {
+    retour = depuis || null;
+    afficher(k);
+    fen.showModal();
+    suivre(fen);
+    bloquerDefilement('visionneuse');
+    if (gsap) gsap.fromTo($('.visionneuse-figure', fen), { scale: 0.94, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: 'power3.out' });
+  };
+  const fermer = () => { if (fen.open) fen.close(); };
+  fen.addEventListener('close', () => {
+    lacher(fen);
+    debloquerDefilement('visionneuse');
+    const carte = liens[n];
+    if (retour && document.contains(retour)) retour.focus({ preventScroll: true });
+    else if (carte) carte.focus({ preventScroll: true });
+  });
+  liens.forEach((a, k) => a.addEventListener('click', (e) => { e.preventDefault(); ouvrir(k, a); }));
+  $$('[data-visionneuse-lien]').forEach((a) => a.addEventListener('click', (e) => {
+    const k = parseInt(a.hash.replace('#creation-', ''), 10) - 1;
+    if (!liens[k]) return;
+    e.preventDefault();
+    ouvrir(k, a);
+  }));
+  $('[data-visionneuse-precedent]', fen).addEventListener('click', () => afficher(n - 1, -1));
+  $('[data-visionneuse-suivant]', fen).addEventListener('click', () => afficher(n + 1, 1));
+  $('[data-visionneuse-fermer]', fen).addEventListener('click', fermer);
+  fen.addEventListener('click', (e) => { if (e.target === fen || e.target.classList.contains('visionneuse-cadre')) fermer(); });
+  fen.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); afficher(n + 1, 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); afficher(n - 1, -1); }
+  });
+  let x0 = null;
+  fen.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') x0 = e.clientX; });
+  fen.addEventListener('pointerup', (e) => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) afficher(n + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+  });
+  /* Arrivée depuis l'accueil sur #creation-N : la carte est à l'écran, elle s'ouvre en grand une fois la page prête. */
+  const m = /^#creation-(\d+)$/.exec(location.hash);
+  if (m && liens[+m[1] - 1]) quand('pret', () => setTimeout(() => ouvrir(+m[1] - 1, liens[+m[1] - 1]), 350));
+}
+
+/* Curseur de pièces (Forfaits) : la colonne qui couvre le volume choisi s'allume dans le comparateur. */
+function curseurPieces() {
+  const z = $('[data-curseur-pieces]');
+  if (!z) return;
+  const r = $('input[type="range"]', z);
+  const sortie = $('[data-valeur]', z);
+  const res = $('#curseur-resultat');
+  const cellules = $$('.comparateur [data-col]');
+  const maj = () => {
+    const v = +r.value;
+    sortie.textContent = v >= 800 ? '800+' : String(v);
+    const cols = v <= 200 ? ['0', '1'] : v <= 600 ? ['2'] : [];
+    cellules.forEach((c) => c.classList.toggle('allume', cols.includes(c.dataset.col)));
+    res.textContent = v <= 200 ? res.dataset.res200 : v <= 600 ? res.dataset.res600 : res.dataset.resplus;
+  };
+  r.addEventListener('input', maj);
+  maj();
+}
+
+/* Frontière (Particuliers) : au défilement, la Suisse et la France s'écartent, la ligne pointillée reste au milieu. */
+function frontiere() {
+  const f = $('[data-effet="frontiere"]');
+  if (!f) return;
+  const ch = $('.frontiere-cote--ch', f), fr = $('.frontiere-cote--fr', f);
+  const st = { trigger: f.closest('section'), start: 'top top', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true };
+  gsap.fromTo(ch, { xPercent: 0 }, { xPercent: -5, ease: 'none', scrollTrigger: st });
+  gsap.fromTo(fr, { xPercent: 0 }, { xPercent: 5, ease: 'none', scrollTrigger: { ...st } });
+  gsap.fromTo($$('.frontiere-media img', f), { scale: 1.12 }, { scale: 1, ease: 'none', scrollTrigger: { ...st } });
+  gsap.fromTo($('.frontiere-badge', f), { rotation: 0 }, { rotation: -14, ease: 'none', scrollTrigger: { ...st } });
+  /* La ligne pointillée de la frontière défile avec la page. */
+  gsap.fromTo($('.frontiere-ligne path', f), { strokeDashoffset: 0 }, { strokeDashoffset: -152, ease: 'none', scrollTrigger: { ...st } });
 }
 
 /* Titre d'ouverture de chaque page : surtitre, lignes qui montent de leur masque, puis le reste. */
@@ -254,6 +475,11 @@ demarrer({
     trouveur();
     familles();
     formulaire();
+    classeur();
+    temoignages();
+    visionneuse();
+    curseurPieces();
+    frontiere();
   },
   /* Intro (moins de 3 s) : logo et trait sur le papier, le logo glisse jusqu'à l'objet d'ouverture,
      le panneau s'ouvre en cercle ; sur l'accueil, les pièces tombent et se rangent pendant que le titre monte. */
@@ -274,7 +500,7 @@ demarrer({
     if (!gsap) return;
     gsap.set('.hero-ligne, .hero-sur, .hero-intro, .hero-actions, .hero-info, [data-o-apres], .pile .piece', { clearProps: 'transform,opacity' });
     gsap.set('.piece-coche', { clearProps: 'transform' });
-    gsap.set('.tampon', { opacity: 1, scale: 1, rotation: -8 });
+    gsap.set('.tampon:not(.tampon--recu)', { opacity: 1, scale: 1, rotation: -8 });
     gsap.set('.rouleau-piste', { yPercent: 0 });
   },
   /* Arrivée par le voile : la page se découvre, puis son titre monte. */

@@ -1,0 +1,42 @@
+{
+ "forfaits": [
+  {
+   "q": "Le premier entretien est-il payant ?",
+   "r": "Non. Le premier entretien est gratuit et sans engagement : il sert à faire le point sur votre situation et à vous proposer le bon forfait."
+  },
+  {
+   "q": "Combien coûte une prestation hors forfait ?",
+   "r": "Les prestations hors forfait sont facturées au temps passé : CHF 140.– de l'heure."
+  },
+  {
+   "q": "Et si j'ai plus de pièces comptables que prévu ?",
+   "r": "Les forfaits Lancement et Accompagnement sont révisables selon le volume d'écritures. Au-delà de 600 pièces par année, l'offre est établie sur mesure."
+  },
+  {
+   "q": "Quelles formes de société pouvez-vous créer ?",
+   "r": "Raison individuelle, Sàrl, SA, association ou fondation. La création coûte dès CHF 300.– pour une activité indépendante, dès CHF 800.– pour une Sàrl et dès CHF 1'000.– pour une SA, frais de notaire inclus."
+  },
+  {
+   "q": "Les forfaits sont-ils modulables ?",
+   "r": "Oui : vous choisissez les services adaptés à votre activité, et nous établissons un forfait sur mesure si aucun ne correspond."
+  }
+ ],
+ "particuliers": [
+  {
+   "q": "Je suis frontalier : que pouvez-vous faire pour moi ?",
+   "r": "Nous traitons l'impôt à la source (demande de rectification DRIS, taxation ordinaire ultérieure TOU), l'élection de domicile pour les frontaliers et la simulation fiscale, ainsi que votre déclaration de revenus française et le formulaire 2778."
+  },
+  {
+   "q": "Combien coûte l'accompagnement d'un particulier ?",
+   "r": "Le premier entretien est gratuit. Les prestations hors forfait sont facturées au temps passé, CHF 140.– de l'heure."
+  },
+  {
+   "q": "Dans quelles langues pouvons-nous échanger ?",
+   "r": "En français, anglais, espagnol, italien, slovaque ou tchèque."
+  },
+  {
+   "q": "En combien de temps répondez-vous ?",
+   "r": "Sous 24 h, par e-mail, téléphone ou WhatsApp."
+  }
+ ]
+}

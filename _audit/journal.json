@@ -104,6 +104,84 @@
    "effetsRetires": [],
    "grilleDispenses": {},
    "notes": "Accueil validé par l'utilisateur sur l'aperçu en films. Safari non testé ici (liste dans le rapport)."
+  },
+  {
+   "version": 2,
+   "skill": "v11.1",
+   "perimetre": [
+    "accueil",
+    "fiduciaire",
+    "particuliers",
+    "marketing",
+    "forfaits",
+    "a-propos",
+    "contact",
+    "404"
+   ],
+   "demande": "audit complet de l'expérience, puis v2 selon le plan d'amélioration",
+   "etapes": [
+    {
+     "etape": "audit d'expérience (document)",
+     "budget": 20,
+     "debut": "2026-12-01T18:20:00+01:00",
+     "fin": "2026-12-01T18:35:00+01:00"
+    },
+    {
+     "etape": "données, textes et gabarits v2",
+     "budget": 15,
+     "debut": "2026-12-01T18:36:00+01:00",
+     "fin": "2026-12-01T18:55:00+01:00"
+    },
+    {
+     "etape": "styles et effets v2",
+     "budget": 15,
+     "debut": "2026-12-01T18:55:00+01:00",
+     "fin": "2026-12-01T19:10:00+01:00"
+    },
+    {
+     "etape": "audit et corrections",
+     "budget": 20,
+     "debut": "2026-12-01T19:10:00+01:00",
+     "fin": "2026-12-01T18:52:00+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-01T18:52:00+01:00",
+     "fin": "2026-12-01T18:56:00+01:00"
+    }
+   ],
+   "attentes": [],
+   "allersRetours": 0,
+   "modules": [
+    "formulaire-par-etapes"
+   ],
+   "nouveautes": [
+    "classeur à manipuler (data-grille manipuler)",
+    "page Particuliers & frontaliers (frontière)",
+    "comparateur et curseur de pièces",
+    "visionneuse des créations",
+    "témoignages un par un",
+    "questions fréquentes",
+    "tampon « Reçu » (data-grille retour)"
+   ],
+   "audit": {
+    "niveau": "standard + passe des formats (complet : mesures, écran)",
+    "echecsPremierPassage": 31,
+    "relances": 4,
+    "corrections": [
+     "classe .curseur déjà prise par le curseur du socle : jauge renommée",
+     "tampon placé en grid-column 2 sur téléphone (règle v1) : tampons du classeur et « Reçu » sortis de la grille",
+     "tampon « Classé » sur l'image et caché sans JavaScript (chevauchait les titres)",
+     "noms En Suisse / En France en haut sur téléphone (chevauchaient la mention)",
+     "marge sous le titre de Particuliers en tablette",
+     "liens des forfaits inclus et des exemples à 44 px",
+     "image de la visionneuse créée à l'ouverture (balise sans adresse)",
+     "espaces insécables avant les deux-points des textes passés en attribut",
+     "témoignage déplacé avec ses commandes (chevauchait le bouton Pause)",
+     "tarif horaire du classeur sur deux lignes (débordement à 1000 px sans JavaScript)"
+    ]
+   }
   }
  ]
 }

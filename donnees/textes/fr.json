@@ -8,10 +8,10 @@
    "accroche": "Vos chiffres, un seul interlocuteur."
   },
   "fiduciaire": {
-   "nav": "Fiduciaire & conseil",
-   "titre": "Fiduciaire et conseil à Genève · CL Gestion",
-   "description": "Comptabilité, salaires, TVA, impôts, création de société, domiciliation, frontaliers et conseil : les services de CL Gestion pour entreprises et particuliers.",
-   "partageAlt": "Fiduciaire et conseil, CL Gestion à Genève",
+   "nav": "Entreprises",
+   "titre": "Fiduciaire pour entreprises à Genève · CL Gestion",
+   "description": "Comptabilité, salaires, TVA, impôts, création de société, domiciliation, gérance et conseil pour indépendants, start-ups et PME à Genève.",
+   "partageAlt": "Fiduciaire et conseil pour entreprises, CL Gestion",
    "accroche": "Votre fiduciaire, de A à Z."
   },
   "marketing": {
@@ -48,6 +48,13 @@
    "description": "Cette page n'existe pas ou a changé d'adresse.",
    "partageAlt": "CL Gestion",
    "accroche": "Page introuvable"
+  },
+  "particuliers": {
+   "nav": "Particuliers & frontaliers",
+   "titre": "Impôts des particuliers et frontaliers · CL Gestion Genève",
+   "description": "Déclaration d'impôts en Suisse, impôt à la source, DRIS, TOU, frontaliers, déclaration française, formulaire 2778 et LMNP, depuis Genève.",
+   "partageAlt": "Particuliers et frontaliers, CL Gestion à Genève",
+   "accroche": "Vos impôts, des deux côtés de la frontière."
   }
  },
  "commun": {
@@ -107,7 +114,8 @@
     "releve": "Relevé",
     "bilan": "Bilan annuel",
     "classe": "Classé"
-   }
+   },
+   "pileLien": "Classer une pièce dans le classeur"
   },
   "profils": {
    "surtitre": "Pour qui",
@@ -144,7 +152,8 @@
    "titre": "Des marques <em>créées</em> ici.",
    "texte": "Logos, cartes de visite, enseignes, sites : quelques réalisations de CL Gestion pour ses clients.",
    "lien": "Voir le marketing",
-   "region": "Créations marketing, faites défiler"
+   "region": "Créations marketing, faites défiler",
+   "agrandir": "Voir en grand"
   },
   "equipe": {
    "surtitre": "L'équipe",
@@ -156,14 +165,31 @@
    "surtitre": "Ils nous font confiance",
    "titre": "Ce qu'en disent nos <em>clients.</em>",
    "logos": "Quelques clients de CL Gestion",
-   "etoiles": "5 étoiles sur 5"
+   "etoiles": "5 étoiles sur 5",
+   "suivant": "Avis suivant",
+   "precedent": "Avis précédent",
+   "choisir": "Afficher l'avis"
+  },
+  "classeur": {
+   "surtitre": "Le classeur",
+   "titre": "Classez une pièce, on vous dit <em>qui s'en occupe.</em>",
+   "texte": "Choisissez une pièce : le dossier s'ouvre sur le service qui la traite, le forfait qui l'inclut et son prix.",
+   "aideSouris": "Cliquez une pièce ou glissez-la dans le dossier.",
+   "aideDoigt": "Touchez une pièce pour la classer.",
+   "classe": "Classé",
+   "inclus": "Inclus dans",
+   "des": "dès CHF",
+   "voir": "Voir le détail",
+   "parler": "En parler",
+   "pieces": "Pièces à classer",
+   "dossier": "Dossier ouvert"
   }
  },
  "fiduciaire": {
-  "surtitre": "Fiduciaire & conseil",
+  "surtitre": "Entreprises & conseil",
   "titre1": "Votre fiduciaire,",
   "titre2": "de A à Z.",
-  "texte": "Entreprises, particuliers, frontaliers : comptabilité, salaires, TVA, impôts et conseil, avec un seul interlocuteur à Genève.",
+  "texte": "Indépendants, start-ups et PME : comptabilité, salaires, TVA, impôts, création de société et conseil, avec un seul interlocuteur à Genève.",
   "action": "Prendre rendez-vous gratuit",
   "info": "Premier entretien gratuit · réponse sous 24 h",
   "alt": "Longue table de travail avec registres fermés et boîtes d'archives alignées",
@@ -193,7 +219,9 @@
   "altEntreprises": "Petit bureau d'entreprise lumineux, deux postes de travail rangés",
   "altParticuliers": "Table de salle à manger le soir, enveloppe et feuilles vierges sous une lampe",
   "altFrance": "Studio meublé lumineux : canapé, table et plantes",
-  "altConseil": "Petite table ronde et deux chaises dans une pièce lumineuse, carnet ouvert"
+  "altConseil": "Petite table ronde et deux chaises dans une pièce lumineuse, carnet ouvert",
+  "inclus": "Inclus dans",
+  "versParticuliers": "Particuliers & frontaliers"
  },
  "marketing": {
   "surtitre": "Marketing",
@@ -219,7 +247,14 @@
    "texte": "Prix de départ. Les autres prestations sont sur devis, après un premier entretien gratuit.",
    "lien": "Tous les forfaits"
   },
-  "altAtelier": "Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes"
+  "altAtelier": "Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes",
+  "visionneuse": {
+   "fermer": "Fermer",
+   "precedent": "Création précédente",
+   "suivant": "Création suivante",
+   "agrandir": "Voir en grand"
+  },
+  "exemple": "Exemple"
  },
  "apropos": {
   "surtitre": "À propos",
@@ -317,7 +352,28 @@
   "surMesure": "Sur mesure",
   "personnalisable": "Personnalisable",
   "surDemande": "Sur demande",
-  "parMois": "/ mois"
+  "parMois": "/ mois",
+  "comparer": {
+   "surtitre": "Côte à côte",
+   "titre": "Trois forfaits, <em>une ligne</em> à lire.",
+   "texte": "Les trois forfaits fiduciaires comparés, ligne par ligne. Faites glisser le curseur : le forfait qui couvre votre volume s'allume.",
+   "curseur": "Pièces comptables par année",
+   "aide": "Factures, tickets, relevés : chaque justificatif compte pour une pièce.",
+   "res200": "Jusqu'à 200 pièces : Indépendant ou Lancement suffisent.",
+   "res600": "De 201 à 600 pièces : forfait Accompagnement.",
+   "resPlus": "Au-delà de 600 pièces : forfait sur mesure, établi lors du premier entretien.",
+   "note": "(*) Tarif révisable selon le volume d'écritures.",
+   "colonne": "Forfait"
+  },
+  "startup": {
+   "surtitre": "Tout inclus",
+   "titre": "Start-up : <em>tout</em> en un seul forfait.",
+   "texte": "Création de votre société, identité visuelle et numérique, et gestion intégrale de votre activité."
+  },
+  "faq": {
+   "surtitre": "Questions fréquentes",
+   "titre": "Avant de <em>choisir.</em>"
+  }
  },
  "contact": {
   "surtitre": "Contact & rendez-vous",
@@ -363,7 +419,8 @@
    "donnees": "Vos données servent uniquement à répondre à votre demande (nLPD). <span class=\"a-completer\">Politique de confidentialité · à compléter</span>.",
    "merci": "Merci, c'est noté.",
    "resume": "Dans la vraie version, votre demande partirait chez CL Gestion. Ici, rien n'a été envoyé.",
-   "recommencer": "Nouvelle demande"
+   "recommencer": "Nouvelle demande",
+   "recu": "Reçu"
   }
  },
  "introuvable": {
@@ -373,5 +430,31 @@
   "retour": "Retour à l'accueil",
   "contact": "Nous écrire",
   "alt": "Chemise de classement vide posée sur un bureau, un ticket glissé à côté"
+ },
+ "particuliers": {
+  "surtitre": "Particuliers & frontaliers",
+  "titre1": "Vos impôts,",
+  "titre2": "des deux côtés",
+  "titre3": "de la frontière.",
+  "texte": "En Suisse comme en France : déclaration, impôt à la source, réclamations, location meublée. Nous préparons, vérifions et répondons à l'administration avec vous.",
+  "action": "Prendre rendez-vous gratuit",
+  "info": "Premier entretien gratuit · 6 langues",
+  "badge": "CH · FR",
+  "altSuisse": "Table de salle à manger le soir, enveloppe et feuilles vierges sous une lampe",
+  "altFrance": "Studio meublé lumineux : canapé, table et plantes",
+  "suisse": {
+   "surtitre": "En Suisse",
+   "titre": "Vos impôts, <em>sans</em> les soucis.",
+   "texte": "Déclaration, impôt à la source, acomptes, réclamations, succession : nous préparons, vérifions et répondons à l'administration avec vous."
+  },
+  "france": {
+   "surtitre": "En France",
+   "titre": "Des revenus <em>en France ?</em>",
+   "texte": "Frontalier ou résident suisse avec des revenus en France : nous préparons vos déclarations françaises depuis Genève."
+  },
+  "faq": {
+   "surtitre": "Questions fréquentes",
+   "titre": "Ce qu'on nous <em>demande souvent.</em>"
+  }
  }
 }

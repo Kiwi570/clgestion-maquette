@@ -1,6 +1,6 @@
 /* À propos : le slogan en géant au-dessus des trois portraits ; vision, valeurs, langues, équipe, partenaires. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { appel } from '../gabarits/composants.mjs';
+import { appel, icone } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'a-propos', fichier: 'a-propos', imagePartage: 'grok/apropos-vision-1280.webp' };
 
@@ -18,7 +18,7 @@ export default (c) => {
         <p class="hero-info statut" data-anime="gsap" data-info-cle>${c.t('apropos.info')}</p>
       </div>
       <ul class="trio" data-o-apres data-anime="gsap">
-        ${D.equipe.map((p, i) => html`<li class="trio-portrait"${brut(i === 1 ? ' data-iris-centre' : '')}>${c.media({ nom: p.image, alt: p.alt, cadrage: '50% 28%', priorite: true, classe: 'trio-media', sizes: '(max-width: 760px) 30vw, 16vw' })}</li>`)}
+        ${D.equipe.map((p, i) => html`<li class="trio-portrait"${brut(i === 1 ? ' data-iris-centre' : '')}>${c.media({ nom: p.image, alt: p.alt, cadrage: '50% 28%', priorite: true, classe: 'trio-media', sizes: '(max-width: 760px) 30vw, 16vw', attrs: 'data-fx="parallaxe" data-fx-force="7"' })}</li>`)}
       </ul>
     </div>
   </div>
@@ -47,7 +47,7 @@ export default (c) => {
       <p class="surtitre">${c.t('apropos.engagements.surtitre')}</p>
       <h2 data-anime="lignes">${c.tb('apropos.engagements.titre')}</h2>
     </div>
-    <ul class="engagements" data-anime="cascade">${D.engagements.map((e) => html`<li><h3>${e.titre}</h3><p>${e.texte}</p></li>`)}</ul>
+    <ul class="engagements" data-anime="cascade">${D.engagements.map((e) => html`<li>${icone(c, e.icone, 'engagement-icone')}<h3>${e.titre}</h3><p>${e.texte}</p></li>`)}</ul>
   </div>
 </section>
 

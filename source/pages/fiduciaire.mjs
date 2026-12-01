@@ -1,13 +1,13 @@
-/* Fiduciaire & conseil : photo plein cadre, titre à gauche ; onglets collants vers les quatre publics. */
+/* Entreprises & conseil : photo plein cadre, titre à gauche ; registres des services, chacun relié au forfait qui l'inclut. */
 import { html } from '../../outils/gabarit.mjs';
 import { appel } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'fiduciaire', fichier: 'fiduciaire', imagePartage: 'grok/fiduciaire-ouverture-1280.webp' };
 
-const registre = (liste, debut = 1) => html`<ol class="registre" data-anime="cascade">${liste.map((s, i) => html`<li class="registre-ligne"><span class="registre-num">${String(i + debut).padStart(2, '0')}</span><div><h3>${s.titre}</h3><p>${s.texte}</p></div></li>`)}</ol>`;
-
 export default (c) => {
   const S = c.donnees.services;
+  const F = Object.fromEntries([...c.donnees.forfaits.fiduciaire].map((f) => [f.cle, f]));
+  const inclus = (cles) => (cles && cles.length ? html`<p class="registre-inclus">${c.t('fiduciaire.inclus')} ${cles.map((k, i) => html`${i ? ' · ' : ''}<a href="${c.url('forfaits', 'forfait-' + k)}" data-libelle="${c.libelle('forfaits')}">${F[k].nom} <span class="registre-prix">${c.s('forfaits.prixDes')} ${F[k].prix}.–</span></a>`)}</p>` : '');
   return html`
 <section class="ouv-plein" id="debut">
   ${c.media({ nom: 'grok/fiduciaire-ouverture', alt: c.s('fiduciaire.alt'), cadrage: '60% 50%', cadrageMobile: '50% 60%', priorite: true, classe: 'ouv-plein-media', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="7"' })}
@@ -24,9 +24,8 @@ export default (c) => {
 <nav class="onglets" data-onglets aria-label="${c.s('fiduciaire.onglets')}">
   <div class="onglets-rangee">
     <a href="#entreprises" data-sans-transition>${c.t('fiduciaire.entreprises.surtitre')}</a>
-    <a href="#particuliers" data-sans-transition>${c.t('fiduciaire.particuliers.surtitre')}</a>
-    <a href="#france" data-sans-transition>${c.t('fiduciaire.france.surtitre')}</a>
     <a href="#conseil" data-sans-transition>${c.t('fiduciaire.conseil.surtitre')}</a>
+    <a href="${c.url('particuliers')}" data-libelle="${c.libelle('particuliers')}" class="onglets-externe">${c.t('fiduciaire.versParticuliers')} <span aria-hidden="true">→</span></a>
     <span class="onglets-marque" data-effet="onglets" aria-hidden="true"></span>
   </div>
 </nav>
@@ -39,35 +38,9 @@ export default (c) => {
       <p class="tete-texte" data-anime>${c.t('fiduciaire.entreprises.texte')}</p>
       ${c.media({ nom: 'grok/fiduciaire-entreprises', alt: c.s('fiduciaire.altEntreprises'), classe: 'partie-media', sizes: '(max-width: 900px) 100vw, 38vw', attrs: 'data-fx="parallaxe"' })}
       <p class="partie-note">${c.t('fiduciaire.outils')}</p>
-      <p><a class="lien-fleche" href="${c.url('forfaits', 'fiduciaire')}" data-libelle="${c.libelle('forfaits')}">${c.t('fiduciaire.entreprises.forfait')} <span aria-hidden="true">→</span></a></p>
+      <p><a class="lien-fleche" href="${c.url('forfaits', 'comparer')}" data-libelle="${c.libelle('forfaits')}">${c.t('fiduciaire.entreprises.forfait')} <span aria-hidden="true">→</span></a></p>
     </div>
-    ${registre(S.entreprises)}
-  </div>
-</section>
-
-<section class="partie fond-lin" id="particuliers">
-  <div class="conteneur partie-grille partie-grille--inverse">
-    <div class="partie-tete">
-      <p class="surtitre">${c.t('fiduciaire.particuliers.surtitre')}</p>
-      <h2 data-anime="lignes">${c.tb('fiduciaire.particuliers.titre')}</h2>
-      <p class="tete-texte" data-anime>${c.t('fiduciaire.particuliers.texte')}</p>
-      ${c.media({ nom: 'grok/fiduciaire-particuliers', alt: c.s('fiduciaire.altParticuliers'), classe: 'partie-media', sizes: '(max-width: 900px) 100vw, 38vw', attrs: 'data-anime="rideau"' })}
-    </div>
-    ${registre(S.particuliers)}
-  </div>
-</section>
-
-<section class="partie" id="france">
-  <div class="conteneur">
-    <div class="tete-section tete-section--ligne">
-      <div><p class="surtitre">${c.t('fiduciaire.france.surtitre')}</p>
-      <h2 data-anime="lignes">${c.tb('fiduciaire.france.titre')}</h2></div>
-      <p class="tete-texte" data-anime>${c.t('fiduciaire.france.texte')}</p>
-    </div>
-    <div class="france-grille">
-      ${c.media({ nom: 'grok/fiduciaire-france', alt: c.s('fiduciaire.altFrance'), classe: 'france-media', sizes: '(max-width: 900px) 100vw, 50vw', attrs: 'data-fx="zoom"' })}
-      <ul class="france-cartes" data-anime="cascade">${S.france.map((s) => html`<li class="carte-papier"><h3>${s.titre}</h3><p>${s.texte}</p></li>`)}</ul>
-    </div>
+    <ol class="registre" data-anime="cascade">${S.entreprises.map((s, i) => html`<li class="registre-ligne"><span class="registre-num">${String(i + 1).padStart(2, '0')}</span><div><h3>${s.titre}</h3><p>${s.texte}</p>${inclus(s.forfaits)}</div></li>`)}</ol>
   </div>
 </section>
 

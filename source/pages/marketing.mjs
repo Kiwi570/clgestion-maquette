@@ -20,7 +20,7 @@ export default (c) => {
   </div>
   <div class="ruban-fenetre" data-galerie role="region" aria-label="${c.s('marketing.ruban')}" tabindex="0" data-o-apres data-anime="gsap">
     <ul class="ruban-creations" data-effet="ruban-creations">
-      ${ruban.map((x, i) => html`<li class="ruban-carte"${brut(i === 1 ? ' data-iris-centre' : '')}>${c.media({ nom: x.image, alt: x.alt, classe: 'ruban-media', priorite: i < 3, sizes: '(max-width: 760px) 70vw, 30vw' })}<p class="creation-legende"><strong>${x.titre}</strong> · ${x.type}</p></li>`)}
+      ${ruban.map((x, i) => html`<li class="ruban-carte"${brut(i === 1 ? ' data-iris-centre' : '')}>${c.media({ nom: x.image, alt: x.alt, classe: 'ruban-media', priorite: i < 3, sizes: '(max-width: 760px) 70vw, 30vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}<p class="creation-legende"><strong>${x.titre}</strong> · ${x.type}</p></li>`)}
     </ul>
   </div>
 </section>
@@ -33,7 +33,7 @@ export default (c) => {
   </div>
   <div class="prestations-grille">
     ${c.media({ nom: 'grok/metier-marketing', alt: c.s('marketing.altAtelier'), classe: 'prestations-media', sizes: '(max-width: 900px) 100vw, 34vw', attrs: 'data-fx="parallaxe"' })}
-    <ol class="prestations-liste" data-anime="cascade">${D.marketing.map((p, i) => html`<li><span class="registre-num">${String(i + 1).padStart(2, '0')}</span><h3>${p.titre}</h3><p>${p.texte}</p></li>`)}</ol>
+    <ol class="prestations-liste" data-anime="cascade">${D.marketing.map((p, i) => html`<li><span class="registre-num">${String(i + 1).padStart(2, '0')}</span><h3>${p.titre}</h3><p>${p.texte}</p>${p.exemple ? html`<p class="prestation-exemple"><a href="#creation-${p.exemple}" data-sans-transition data-visionneuse-lien>${c.t('marketing.exemple')} : ${D.creations[p.exemple - 1].titre} <span aria-hidden="true">→</span></a></p>` : ''}</li>`)}</ol>
   </div>
 </section>
 
@@ -44,9 +44,18 @@ export default (c) => {
       <h2 data-anime="lignes">${c.tb('marketing.creations.titre')}</h2></div>
       <p class="tete-texte" data-anime>${c.t('marketing.creations.texte')}</p>
     </div>
-    <ul class="mosaique">
-      ${D.creations.map((x, i) => html`<li class="mosaique-carte${i % 5 === 0 ? ' mosaique-carte--grande' : ''}" id="creation-${i + 1}">${c.media({ nom: x.image, alt: x.alt, classe: 'mosaique-media', sizes: '(max-width: 760px) 100vw, 33vw', attrs: `data-anime="rideau" style="--delai:${(i % 3) * 0.1}s"` })}<p class="creation-legende"><strong>${x.titre}</strong> · ${x.type}</p></li>`)}
+    <ul class="mosaique" data-galerie-visionneuse>
+      ${D.creations.map((x, i) => html`<li class="mosaique-carte${i % 5 === 0 ? ' mosaique-carte--grande' : ''}" id="creation-${i + 1}"><a class="mosaique-lien" href="#creation-${i + 1}" data-sans-transition data-visionneuse="${i}" aria-label="${x.titre}, ${x.type} : ${c.s('marketing.visionneuse.agrandir')}">${c.media({ nom: x.image, alt: x.alt, classe: 'mosaique-media', sizes: '(max-width: 760px) 100vw, 33vw', attrs: `data-anime="rideau" style="--delai:${(i % 3) * 0.1}s"` })}<span class="creation-legende"><strong>${x.titre}</strong> · ${x.type}</span></a></li>`)}
     </ul>
+    <dialog class="visionneuse" data-visionneuse-fenetre data-recouvrement aria-label="${c.s('marketing.creations.surtitre')}">
+      <div class="visionneuse-cadre">
+        <figure class="visionneuse-figure" data-visionneuse-figure><figcaption data-visionneuse-legende></figcaption></figure>
+        <button type="button" class="visionneuse-bouton visionneuse-precedent" data-visionneuse-precedent aria-label="${c.s('marketing.visionneuse.precedent')}">←</button>
+        <button type="button" class="visionneuse-bouton visionneuse-suivant" data-visionneuse-suivant aria-label="${c.s('marketing.visionneuse.suivant')}">→</button>
+        <button type="button" class="visionneuse-fermer" data-visionneuse-fermer autofocus>${c.t('marketing.visionneuse.fermer')}</button>
+        <p class="visionneuse-compte" data-visionneuse-compte aria-live="polite"></p>
+      </div>
+    </dialog>
   </div>
 </section>
 

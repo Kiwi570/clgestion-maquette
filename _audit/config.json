@@ -3,15 +3,19 @@
  "pagesTypes": [
   "/",
   "/fiduciaire",
+  "/particuliers",
   "/forfaits",
   "/contact"
  ],
  "effets": [
   "pile",
+  "classeur",
   "ticket",
   "tampon",
   "rangee",
+  "avis",
   "onglets",
+  "frontiere",
   "ruban-creations",
   "chiffre-geant",
   "plan"

@@ -1,0 +1,150 @@
+{
+ "mission": "prix-independant",
+ "taille": "390x844",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.7,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11914,
+   "titres": [
+    "h1 Vos chiffres, un seul interlocuteur."
+   ],
+   "actions": [
+    "Gestion",
+    "Menu",
+    "Prendre rendez-vous gratuit",
+    "Voir les forfaits",
+    "Appeler",
+    "WhatsApp",
+    "Rendez-vous"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "attendre 3200",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 6.9,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11914,
+   "titres": [
+    "h1 Vos chiffres, un seul interlocuteur."
+   ],
+   "actions": [
+    "Gestion",
+    "Menu",
+    "Prendre rendez-vous gratuit",
+    "Voir les forfaits",
+    "Appeler",
+    "WhatsApp",
+    "Rendez-vous"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 2,
+   "geste": "menu",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 7.7,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11914,
+   "titres": [
+    "h1 Vos chiffres, un seul interlocuteur."
+   ],
+   "actions": [
+    "Gestion",
+    "Fermer",
+    "Accueil",
+    "Fiduciaire & conseil",
+    "Marketing",
+    "Forfaits",
+    "À propos",
+    "Contact",
+    "Rendez-vous gratuit",
+    "Appeler +41 22 303 11 31",
+    "Prendre rendez-vous gratuit",
+    "Voir les forfaits",
+    "Appeler",
+    "WhatsApp"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": true
+  },
+  {
+   "k": 3,
+   "geste": "cliquer Forfaits",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 10.1,
+   "adresse": "/forfaits",
+   "y": 0,
+   "hauteurPage": 7686,
+   "titres": [
+    "h1 Des forfaits clairs."
+   ],
+   "actions": [
+    "Gestion",
+    "Menu",
+    "Trouver mon forfait",
+    "Appeler",
+    "WhatsApp",
+    "Rendez-vous"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 4,
+   "geste": "attendre 2500",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 12.6,
+   "adresse": "/forfaits",
+   "y": 0,
+   "hauteurPage": 7686,
+   "titres": [
+    "h1 Des forfaits clairs."
+   ],
+   "actions": [
+    "Gestion",
+    "Menu",
+    "Trouver mon forfait",
+    "Appeler",
+    "WhatsApp",
+    "Rendez-vous"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false,
+   "capture": "etape-4.png"
+  }
+ ]
+}

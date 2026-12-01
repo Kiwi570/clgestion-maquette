@@ -1,0 +1,18 @@
+{
+ "id": "20261201-183103-standard-cible-partiel",
+ "date": "2026-12-01T18:38:18.196Z",
+ "niveau": "standard",
+ "pages": "/,/fiduciaire,/marketing,/particuliers",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours",
+  "mouvement"
+ ],
+ "version": "2",
+ "echecs": 1,
+ "aRegarder": 31,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

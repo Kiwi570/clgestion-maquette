@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F5F1EA">
 <link rel="icon" href="/assets/images/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -74,7 +74,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/marque.webp" alt="" width="400" height="240"><span class="entete-nom">Gestion</span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/fiduciaire" data-libelle="Entreprises">Entreprises</a></li><li><a href="/particuliers" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a>
@@ -101,7 +101,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li style="--i:2"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:3"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:4"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:2"><a href="/particuliers" class="menu-lien" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li style="--i:3"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:4"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:5"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:6"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a> <a class="bouton bouton--contour" href="tel:+41223031131">Appeler +41 22 303 11 31</a></p>
   <p class="menu-infos">Avenue de Frontenex 8, 1207 Genève · Lundi au vendredi, 9 h – 17 h 30</p>
 </div>
@@ -123,92 +123,128 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/grok/accueil-ouverture-1600.webp" srcset="/assets/images/grok/accueil-ouverture-1024.webp 1024w, /assets/images/grok/accueil-ouverture-1168.webp 1168w, /assets/images/grok/accueil-ouverture-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Bureau en bois clair près d&#39;une haute fenêtre, dossiers rangés et stylo plume" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="pile" data-anime="gsap" data-iris-centre data-superpose role="img" aria-label="Pièces comptables rangées en pile : facture, ticket, fiche de salaire, relevé et bilan">
-      <div class="piece" style="--x:-4%;--y:6%;--r:-6deg;--i:0"><div class="piece-deco"><div class="feuille" aria-hidden="true"><span class="piece-titre">Facture</span><i style="width:70%"></i><i style="width:45%"></i><i style="width:80%"></i><i style="width:30%"></i></div></div></div><div class="piece piece--etroite" style="--x:20%;--y:-4%;--r:5deg;--i:1"><div class="piece-deco"><div class="feuille" aria-hidden="true"><span class="piece-titre">Ticket</span><i style="width:50%"></i><i style="width:70%"></i><i style="width:40%"></i><i style="width:60%"></i><i style="width:35%"></i></div></div></div><div class="piece" style="--x:-10%;--y:14%;--r:-2deg;--i:2"><div class="piece-deco"><div class="feuille" aria-hidden="true"><span class="piece-titre">Fiche de salaire</span><i style="width:80%"></i><i style="width:60%"></i><i style="width:75%"></i></div></div></div><div class="piece" style="--x:8%;--y:22%;--r:3deg;--i:3"><div class="piece-deco"><div class="feuille" aria-hidden="true"><span class="piece-titre">Relevé</span><i style="width:65%"></i><i style="width:85%"></i><i style="width:50%"></i><i style="width:70%"></i></div></div></div><div class="piece piece--dessus" style="--x:2%;--y:30%;--r:-1deg;--i:4"><div class="piece-deco" data-effet="pile"><div class="feuille" aria-hidden="true"><span class="piece-titre">Bilan annuel</span><i style="width:90%"></i><i style="width:60%"></i><i style="width:75%"></i><i style="width:40%"></i><span class="piece-coche">✓</span></div></div></div>
-    </div>
+    <a class="pile" href="#classeur" data-anime="gsap" data-iris-centre data-superpose aria-label="Classer une pièce dans le classeur">
+      <span class="piece" style="--x:-4%;--y:6%;--r:-6deg;--i:0"><span class="piece-deco"><span class="feuille" aria-hidden="true"><span class="piece-titre">Facture</span><i style="width:70%"></i><i style="width:45%"></i><i style="width:80%"></i><i style="width:30%"></i></span></span></span><span class="piece piece--etroite" style="--x:20%;--y:-4%;--r:5deg;--i:1"><span class="piece-deco"><span class="feuille" aria-hidden="true"><span class="piece-titre">Ticket</span><i style="width:50%"></i><i style="width:70%"></i><i style="width:40%"></i><i style="width:60%"></i><i style="width:35%"></i></span></span></span><span class="piece" style="--x:-10%;--y:14%;--r:-2deg;--i:2"><span class="piece-deco"><span class="feuille" aria-hidden="true"><span class="piece-titre">Fiche de salaire</span><i style="width:80%"></i><i style="width:60%"></i><i style="width:75%"></i></span></span></span><span class="piece" style="--x:8%;--y:22%;--r:3deg;--i:3"><span class="piece-deco"><span class="feuille" aria-hidden="true"><span class="piece-titre">Relevé</span><i style="width:65%"></i><i style="width:85%"></i><i style="width:50%"></i><i style="width:70%"></i></span></span></span><span class="piece piece--dessus" style="--x:2%;--y:30%;--r:-1deg;--i:4"><span class="piece-deco" data-effet="pile"><span class="feuille" aria-hidden="true"><span class="piece-titre">Bilan annuel</span><i style="width:90%"></i><i style="width:60%"></i><i style="width:75%"></i><i style="width:40%"></i><span class="piece-coche">✓</span></span></span></span>
+    </a>
   </div>
 </section>
-<section class="profils fond-lin" id="profils">
-  <svg class="filets" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M0 40H1200M0 90H1200M0 140H1200M0 190H1200" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+<section class="classeur fond-lin" id="classeur" data-grille="manipuler">
   <div class="conteneur">
-    <div class="tete-section">
-      <p class="surtitre">Pour qui</p>
-      <h2 data-anime="lignes">Vous êtes…</h2>
-      <p class="tete-texte" data-anime>Choisissez votre situation : chaque profil a ses démarches, nous les connaissons.</p>
+    <div class="tete-section tete-section--ligne">
+      <div><p class="surtitre">Le classeur</p>
+      <h2 data-anime="lignes">Classez une pièce, on vous dit <em>qui s'en occupe.</em></h2></div>
+      <p class="tete-texte" data-anime>Choisissez une pièce : le dossier s&#39;ouvre sur le service qui la traite, le forfait qui l&#39;inclut et son prix.</p>
     </div>
-    <ul class="profils-grille" data-anime="cascade">
-      <li class="profil"><a href="/forfaits#fiduciaire" data-libelle="Forfaits">
-        <span class="profil-num">01</span>
-        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 30h24M12 22h24M12 14h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="profil-titre">Indépendant·e</span>
-        <span class="profil-texte">Création de votre activité, affiliations AVS, comptabilité et déclaration fiscale personnelle.</span>
-        <span class="profil-lien">Forfait Indépendant dès CHF 139.– <span aria-hidden="true">→</span></span>
-      </a></li><li class="profil"><a href="/fiduciaire#entreprises" data-libelle="Fiduciaire &amp; conseil">
-        <span class="profil-num">02</span>
-        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 36V16l14-6 14 6v20M18 36V24h12v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="profil-titre">Start-up ou PME</span>
-        <span class="profil-texte">Création de Sàrl ou de SA, TVA, salaires, comptes annuels et déclaration de la société.</span>
-        <span class="profil-lien">Services aux entreprises <span aria-hidden="true">→</span></span>
-      </a></li><li class="profil"><a href="/fiduciaire#particuliers" data-libelle="Fiduciaire &amp; conseil">
-        <span class="profil-num">03</span>
-        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 22l14-12 14 12M14 20v16h20V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="profil-titre">Particulier en Suisse</span>
-        <span class="profil-texte">Déclaration d&#39;impôts, impôt à la source, acomptes provisionnels, réclamations et succession.</span>
-        <span class="profil-lien">Services aux particuliers <span aria-hidden="true">→</span></span>
-      </a></li><li class="profil"><a href="/fiduciaire#france" data-libelle="Fiduciaire &amp; conseil">
-        <span class="profil-num">04</span>
-        <svg class="profil-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8v32M10 18h28M10 30h28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="profil-titre">Frontalier ou revenus en France</span>
-        <span class="profil-texte">Déclaration française, formulaire 2778 et location meublée (LMNP), préparés depuis Genève.</span>
-        <span class="profil-lien">Frontaliers &amp; France <span aria-hidden="true">→</span></span>
-      </a></li>
-    </ul>
-  </div>
-</section>
-<section class="metiers conteneur" id="services">
-  <div class="tete-section tete-section--ligne">
-    <div><p class="surtitre">Nos services</p>
-    <h2 data-anime="lignes">Trois métiers, <em>un seul</em> bureau.</h2></div>
-    <p class="tete-texte" data-anime>Vous n&#39;avez plus à coordonner un comptable, un conseiller et une agence : tout passe par la même personne.</p>
-  </div>
-  <div class="metiers-grille">
-    <article class="metier" data-anime style="--delai:0s">
-      <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+    <div class="classeur-grille" data-classeur>
+      <div class="bac">
+        <p class="bac-aide"><span class="aide-souris">Cliquez une pièce ou glissez-la dans le dossier.</span><span class="aide-doigt">Touchez une pièce pour la classer.</span></p>
+        <ul class="bac-pieces" aria-label="Pièces à classer" data-anime="cascade">
+          <li><button type="button" class="bac-piece" data-piece="facture" aria-controls="dossier-facture" aria-pressed="true"><svg class="bac-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 5h12v14H6zM9 9h6M9 12h6M9 15h3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span>Factures et tickets</span></button></li><li><button type="button" class="bac-piece" data-piece="salaire" aria-controls="dossier-salaire" aria-pressed="false"><svg class="bac-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 6h14v12H5zM8 10h4M8 13h8M15 9.5h1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span>Fiche de salaire</span></button></li><li><button type="button" class="bac-piece" data-piece="tva" aria-controls="dossier-tva" aria-pressed="false"><svg class="bac-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18L18 6M7.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM16.5 18a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span>Décompte de TVA</span></button></li><li><button type="button" class="bac-piece" data-piece="impots" aria-controls="dossier-impots" aria-pressed="false"><svg class="bac-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h8l3 3v13H7zM15 4v3h3M10 12h5M10 15h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span>Déclaration d&#39;impôts</span></button></li><li><button type="button" class="bac-piece" data-piece="statuts" aria-controls="dossier-statuts" aria-pressed="false"><svg class="bac-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19V9l7-4 7 4v10M10 19v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span>Projet de statuts</span></button></li><li><button type="button" class="bac-piece" data-piece="france" aria-controls="dossier-france" aria-pressed="false"><svg class="bac-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span>Revenus en France</span></button></li><li><button type="button" class="bac-piece" data-piece="logo" aria-controls="dossier-logo" aria-pressed="false"><svg class="bac-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19l3-1 10-10-2-2L6 16l-1 3zM14 8l2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span>Croquis de logo</span></button></li>
+        </ul>
+      </div>
+      <div class="dossier" data-dossier data-effet="classeur" aria-live="polite" aria-label="Dossier ouvert">
+        <span class="dossier-onglet" aria-hidden="true"></span>
+        <article class="dossier-contenu" id="dossier-facture" data-contenu="facture" data-actif>
+          <figure class="media dossier-media" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/metier-fiduciaire-1168.webp" srcset="/assets/images/grok/metier-fiduciaire-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 31vw" alt="Registre ouvert aux colonnes vierges, crayon et classeurs alignés" width="1168" height="1460" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/metier-fiduciaire-1168.webp" srcset="/assets/images/grok/metier-fiduciaire-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 26vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-      <div class="metier-corps">
-        <h3>Fiduciaire</h3>
-        <p>Nous vous accompagnons dans votre gestion financière et administrative.</p>
-        <ul><li>Comptabilité et comptes annuels</li><li>Salaires et TVA</li><li>Impôts et création de société</li></ul>
-        <a class="lien-fleche" href="/fiduciaire#entreprises" data-libelle="Fiduciaire &amp; conseil">Fiduciaire <span aria-hidden="true">→</span></a>
-      </div>
-    </article><article class="metier" data-anime style="--delai:0.12s">
-      <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
+          <div class="dossier-texte">
+            <p class="dossier-piece"><svg class="dossier-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 5h12v14H6zM9 9h6M9 12h6M9 15h3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg> Factures et tickets</p>
+            <h3>Comptabilité</h3>
+            <p>Tenue de la comptabilité en temps réel, états financiers annuels, assistance aux audits et mise en conformité.</p>
+            <p class="dossier-forfait"><span>Inclus dans Indépendant</span> <strong data-prix>dès CHF 139.– / mois</strong></p>
+            <p class="dossier-actions"><a class="lien-fleche" href="/fiduciaire#entreprises" data-libelle="Entreprises">Voir le détail <span aria-hidden="true">→</span></a> <a class="bouton" href="/contact?besoins=Comptabilit%C3%A9#rendez-vous" data-libelle="Contact">En parler</a></p>
+          </div>
+          <span class="tampon tampon--classe" aria-hidden="true" data-grille="retour">Classé</span>
+        </article><article class="dossier-contenu" id="dossier-salaire" data-contenu="salaire">
+          <figure class="media dossier-media" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/metier-conseil-1168.webp" srcset="/assets/images/grok/metier-conseil-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 31vw" alt="Petite table ronde et deux chaises dans une pièce lumineuse, carnet ouvert" width="1168" height="1460" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/fiduciaire-entreprises-1600.webp" srcset="/assets/images/grok/fiduciaire-entreprises-1024.webp 1024w, /assets/images/grok/fiduciaire-entreprises-1168.webp 1168w, /assets/images/grok/fiduciaire-entreprises-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 26vw" alt="" width="1600" height="1067" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-      <div class="metier-corps">
-        <h3>Conseil</h3>
-        <p>Optimisez votre développement et réalisez vos objectifs avec notre expertise.</p>
-        <ul><li>Structure juridique et statuts</li><li>Planification fiscale, business plan</li><li>Contrats, permis, affiliations</li></ul>
-        <a class="lien-fleche" href="/fiduciaire#conseil" data-libelle="Fiduciaire &amp; conseil">Conseil <span aria-hidden="true">→</span></a>
-      </div>
-    </article><article class="metier" data-anime style="--delai:0.24s">
-      <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/grok/metier-marketing-1168.webp" srcset="/assets/images/grok/metier-marketing-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 31vw" alt="Table de graphiste : nuanciers, cartes de visite vierges et esquisses de formes" width="1168" height="1460" loading="lazy" decoding="async">
+          <div class="dossier-texte">
+            <p class="dossier-piece"><svg class="dossier-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 6h14v12H5zM8 10h4M8 13h8M15 9.5h1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg> Fiche de salaire</p>
+            <h3>Salaires</h3>
+            <p>Fiches de paie, prestations sociales, impôt à la source, déclarations sociales et certificats de salaire.</p>
+            <p class="dossier-forfait"><span>Inclus dans Lancement, jusqu&#39;à 2 employés</span> <strong data-prix>dès CHF 289.– / mois</strong></p>
+            <p class="dossier-actions"><a class="lien-fleche" href="/fiduciaire#entreprises" data-libelle="Entreprises">Voir le détail <span aria-hidden="true">→</span></a> <a class="bouton" href="/contact?besoins=TVA%20et%20salaires#rendez-vous" data-libelle="Contact">En parler</a></p>
+          </div>
+          <span class="tampon tampon--classe" aria-hidden="true" data-grille="retour">Classé</span>
+        </article><article class="dossier-contenu" id="dossier-tva" data-contenu="tva">
+          <figure class="media dossier-media" data-grok style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/fiduciaire-ouverture-mobile-640.webp 640w, /assets/images/grok/fiduciaire-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 26vw">
+    <img src="/assets/images/grok/fiduciaire-ouverture-1280.webp" srcset="/assets/images/grok/fiduciaire-ouverture-640.webp 640w, /assets/images/grok/fiduciaire-ouverture-1280.webp 1280w, /assets/images/grok/fiduciaire-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 26vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-      <div class="metier-corps">
-        <h3>Marketing</h3>
-        <p>Distinguez-vous de vos concurrents et attirez un plus grand nombre de clients.</p>
-        <ul><li>Logo, cartes, brochures</li><li>Site Internet et référencement</li><li>Campagnes et réseaux sociaux</li></ul>
-        <a class="lien-fleche" href="/marketing" data-libelle="Marketing">Marketing <span aria-hidden="true">→</span></a>
+          <div class="dossier-texte">
+            <p class="dossier-piece"><svg class="dossier-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18L18 6M7.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM16.5 18a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg> Décompte de TVA</p>
+            <h3>TVA</h3>
+            <p>Traitement complet de la TVA et déclarations selon la méthode la plus adaptée à votre entreprise.</p>
+            <p class="dossier-forfait"><span>Inclus dans Lancement</span> <strong data-prix>dès CHF 289.– / mois</strong></p>
+            <p class="dossier-actions"><a class="lien-fleche" href="/fiduciaire#entreprises" data-libelle="Entreprises">Voir le détail <span aria-hidden="true">→</span></a> <a class="bouton" href="/contact?besoins=TVA%20et%20salaires#rendez-vous" data-libelle="Contact">En parler</a></p>
+          </div>
+          <span class="tampon tampon--classe" aria-hidden="true" data-grille="retour">Classé</span>
+        </article><article class="dossier-contenu" id="dossier-impots" data-contenu="impots">
+          <figure class="media dossier-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/fiduciaire-particuliers-1600.webp" srcset="/assets/images/grok/fiduciaire-particuliers-1024.webp 1024w, /assets/images/grok/fiduciaire-particuliers-1168.webp 1168w, /assets/images/grok/fiduciaire-particuliers-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 26vw" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="dossier-texte">
+            <p class="dossier-piece"><svg class="dossier-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h8l3 3v13H7zM15 4v3h3M10 12h5M10 15h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg> Déclaration d&#39;impôts</p>
+            <h3>Impôts des particuliers</h3>
+            <p>Préparation et optimisation de votre déclaration, impôt à la source (DRIS, TOU), réclamations et contrôle de l&#39;avis de taxation.</p>
+            <p class="dossier-forfait dossier-forfait--texte"><strong data-prix>Hors forfait : CHF 140.– de l&#39;heure</strong></p>
+            <p class="dossier-actions"><a class="lien-fleche" href="/particuliers#suisse" data-libelle="Particuliers &amp; frontaliers">Voir le détail <span aria-hidden="true">→</span></a> <a class="bouton" href="/contact?besoins=Imp%C3%B4ts#rendez-vous" data-libelle="Contact">En parler</a></p>
+          </div>
+          <span class="tampon tampon--classe" aria-hidden="true" data-grille="retour">Classé</span>
+        </article><article class="dossier-contenu" id="dossier-statuts" data-contenu="statuts">
+          <figure class="media dossier-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/metier-conseil-1168.webp" srcset="/assets/images/grok/metier-conseil-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 26vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="dossier-texte">
+            <p class="dossier-piece"><svg class="dossier-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19V9l7-4 7 4v10M10 19v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg> Projet de statuts</p>
+            <h3>Création de société</h3>
+            <p>Choix de la structure et accompagnement complet : raison individuelle, Sàrl, SA, association ou fondation, frais de notaire inclus.</p>
+            <p class="dossier-forfait"><span>Inclus dans Création, Sàrl dès CHF 800.–</span> <strong data-prix>dès CHF 300.–</strong></p>
+            <p class="dossier-actions"><a class="lien-fleche" href="/fiduciaire#entreprises" data-libelle="Entreprises">Voir le détail <span aria-hidden="true">→</span></a> <a class="bouton" href="/contact?besoins=Cr%C3%A9ation%20de%20soci%C3%A9t%C3%A9#rendez-vous" data-libelle="Contact">En parler</a></p>
+          </div>
+          <span class="tampon tampon--classe" aria-hidden="true" data-grille="retour">Classé</span>
+        </article><article class="dossier-contenu" id="dossier-france" data-contenu="france">
+          <figure class="media dossier-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/fiduciaire-france-1600.webp" srcset="/assets/images/grok/fiduciaire-france-1024.webp 1024w, /assets/images/grok/fiduciaire-france-1168.webp 1168w, /assets/images/grok/fiduciaire-france-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 26vw" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="dossier-texte">
+            <p class="dossier-piece"><svg class="dossier-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg> Revenus en France</p>
+            <h3>Frontaliers &amp; France</h3>
+            <p>Déclaration de revenus française, formulaire 2778 et location meublée (LMNP) au réel simplifié, préparés depuis Genève.</p>
+            <p class="dossier-forfait dossier-forfait--texte"><strong data-prix>Hors forfait : CHF 140.– de l&#39;heure</strong></p>
+            <p class="dossier-actions"><a class="lien-fleche" href="/particuliers#france" data-libelle="Particuliers &amp; frontaliers">Voir le détail <span aria-hidden="true">→</span></a> <a class="bouton" href="/contact?besoins=Imp%C3%B4ts#rendez-vous" data-libelle="Contact">En parler</a></p>
+          </div>
+          <span class="tampon tampon--classe" aria-hidden="true" data-grille="retour">Classé</span>
+        </article><article class="dossier-contenu" id="dossier-logo" data-contenu="logo">
+          <figure class="media dossier-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/metier-marketing-1168.webp" srcset="/assets/images/grok/metier-marketing-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 26vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="dossier-texte">
+            <p class="dossier-piece"><svg class="dossier-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19l3-1 10-10-2-2L6 16l-1 3zM14 8l2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg> Croquis de logo</p>
+            <h3>Marketing</h3>
+            <p>Logo, carte de visite, nom de domaine, adresses e-mail et site Internet : votre identité visuelle et numérique.</p>
+            <p class="dossier-forfait"><span>Inclus dans Branding &amp; Web</span> <strong data-prix>dès CHF 179.– / mois</strong></p>
+            <p class="dossier-actions"><a class="lien-fleche" href="/marketing" data-libelle="Marketing">Voir le détail <span aria-hidden="true">→</span></a> <a class="bouton" href="/contact?besoins=Marketing#rendez-vous" data-libelle="Contact">En parler</a></p>
+          </div>
+          <span class="tampon tampon--classe" aria-hidden="true" data-grille="retour">Classé</span>
+        </article>
       </div>
-    </article>
+    </div>
   </div>
 </section>
 <section class="ticket-section fond-encre" id="en-bref">
@@ -243,19 +279,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <li class="forfait">
       <h3>Indépendant</h3>
       <p class="forfait-phrase">Solution complète pour votre activité d&#39;indépendant·e.</p>
-      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur" data-compteur="139">139</strong><span class="prix-suite">.– / mois</span></p>
+      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur">139</strong><span class="prix-suite">.– / mois</span></p>
       <ul class="forfait-inclus"><li>Création de l&#39;activité indépendante : permis de travail (si besoin), affiliations AVS, APG, LAA et RC professionnelle, registre du commerce (si besoin)</li><li>Gestion administrative &amp; RH (3 heures incluses)</li><li>Saisie des pièces comptables (jusqu&#39;à 200 par année)</li><li>États financiers annuels</li></ul>
       <a class="bouton bouton--contour" href="/contact?forfait=independant#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
     </li><li class="forfait">
       <h3>Branding &amp; Web</h3>
       <p class="forfait-phrase">Votre identité visuelle et numérique, pour être vu.</p>
-      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur" data-compteur="179">179</strong><span class="prix-suite">.– / mois</span></p>
+      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur">179</strong><span class="prix-suite">.– / mois</span></p>
       <ul class="forfait-inclus"><li>Création du logo</li><li>Réalisation de la carte de visite</li><li>Enregistrement du nom de domaine</li><li>Création d&#39;e-mail(s)</li></ul>
       <a class="bouton bouton--contour" href="/contact?forfait=branding-web#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
     </li><li class="forfait forfait--fonce">
       <h3>Start-up</h3>
       <p class="forfait-phrase">Création de votre société, de votre identité visuelle et numérique, et gestion intégrale de votre activité.</p>
-      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur" data-compteur="590">590</strong><span class="prix-suite">.– / mois</span></p>
+      <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur">590</strong><span class="prix-suite">.– / mois</span></p>
       <ul class="forfait-inclus"><li>Création de la société (frais de notaire inclus)</li><li>Logo, carte de visite, nom de domaine, e-mail(s) et site Internet</li><li>Gestion administrative &amp; RH</li><li>Saisie des pièces comptables (jusqu&#39;à 200 par année)</li></ul>
       <a class="bouton" href="/contact?forfait=start-up#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
     </li>
@@ -269,7 +305,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 data-anime="lignes">Quatre étapes, puis on <em>s'occupe</em> du reste.</h2>
     </div>
     <div class="methode-piste">
-      <svg class="methode-trait" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M0 10H1000" fill="none" stroke="#901814" stroke-width="2" stroke-dasharray="1 0"/></svg>
+      <svg class="methode-trait" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M0 10H1000" fill="none" stroke="#901814" stroke-width="2"/></svg>
       <ol class="methode-etapes" data-anime="cascade">
         <li class="etape">
           <span class="etape-num">1</span>
@@ -298,67 +334,67 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div><p class="surtitre">Marketing</p>
     <h2 data-anime="lignes">Des marques <em>créées</em> ici.</h2></div>
     <div><p class="tete-texte" data-anime>Logos, cartes de visite, enseignes, sites : quelques réalisations de CL Gestion pour ses clients.</p>
-    <p data-anime><a href="/marketing" class="lien-fleche" data-libelle="Marketing">Voir le marketing <span aria-hidden="true">→</span></a></p></div>
+    <p data-anime><a href="/marketing#creations" class="lien-fleche" data-libelle="Marketing">Voir le marketing <span aria-hidden="true">→</span></a></p></div>
   </div>
   <div class="rangee-fenetre" data-galerie role="region" aria-label="Créations marketing, faites défiler" tabindex="0">
     <ul class="rangee" data-effet="rangee">
-      <li class="creation">
+      <li class="creation"><a class="creation-lien" href="/marketing#creation-1" data-libelle="Marketing" aria-label="Vélo de fonction, Logo et enseigne : Voir en grand">
         <figure class="media creation-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-velo-1600.webp" srcset="/assets/images/creation-velo-1024.webp 1024w, /assets/images/creation-velo-1168.webp 1168w, /assets/images/creation-velo-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Enseigne ronde Vélo de fonction au mur d&#39;une boutique de vélos" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="creation-legende"><strong>Vélo de fonction</strong> · Logo et enseigne</p>
-      </li><li class="creation">
+        <span class="creation-legende"><strong>Vélo de fonction</strong> · Logo et enseigne</span>
+      </a></li><li class="creation"><a class="creation-lien" href="/marketing#creation-2" data-libelle="Marketing" aria-label="FELTRAG, Logo et emballage : Voir en grand">
         <figure class="media creation-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-feltrag-1600.webp" srcset="/assets/images/creation-feltrag-1024.webp 1024w, /assets/images/creation-feltrag-1168.webp 1168w, /assets/images/creation-feltrag-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Carton d&#39;expédition au logo FELTRAG" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="creation-legende"><strong>FELTRAG</strong> · Logo et emballage</p>
-      </li><li class="creation">
+        <span class="creation-legende"><strong>FELTRAG</strong> · Logo et emballage</span>
+      </a></li><li class="creation"><a class="creation-lien" href="/marketing#creation-3" data-libelle="Marketing" aria-label="Buondì, Papeterie et menu : Voir en grand">
         <figure class="media creation-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-buondi-1600.webp" srcset="/assets/images/creation-buondi-1024.webp 1024w, /assets/images/creation-buondi-1168.webp 1168w, /assets/images/creation-buondi-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Papeterie Buondì : papier à lettres, enveloppe, cartes et menu" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="creation-legende"><strong>Buondì</strong> · Papeterie et menu</p>
-      </li><li class="creation">
+        <span class="creation-legende"><strong>Buondì</strong> · Papeterie et menu</span>
+      </a></li><li class="creation"><a class="creation-lien" href="/marketing#creation-4" data-libelle="Marketing" aria-label="FESO AG, Logo : Voir en grand">
         <figure class="media creation-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-feso-1600.webp" srcset="/assets/images/creation-feso-1024.webp 1024w, /assets/images/creation-feso-1168.webp 1168w, /assets/images/creation-feso-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Logo FESO AG en relief au mur d&#39;une réception" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="creation-legende"><strong>FESO AG</strong> · Logo</p>
-      </li><li class="creation">
+        <span class="creation-legende"><strong>FESO AG</strong> · Logo</span>
+      </a></li><li class="creation"><a class="creation-lien" href="/marketing#creation-6" data-libelle="Marketing" aria-label="Buondì, Enseigne : Voir en grand">
         <figure class="media creation-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-buondi-enseigne-1600.webp" srcset="/assets/images/creation-buondi-enseigne-1024.webp 1024w, /assets/images/creation-buondi-enseigne-1168.webp 1168w, /assets/images/creation-buondi-enseigne-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Enseigne Buondì suspendue sur un mur de pierre" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="creation-legende"><strong>Buondì</strong> · Enseigne</p>
-      </li><li class="creation">
+        <span class="creation-legende"><strong>Buondì</strong> · Enseigne</span>
+      </a></li><li class="creation"><a class="creation-lien" href="/marketing#creation-11" data-libelle="Marketing" aria-label="Klingtee, Logo et vitrine : Voir en grand">
         <figure class="media creation-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-klingtee-1600.webp" srcset="/assets/images/creation-klingtee-1024.webp 1024w, /assets/images/creation-klingtee-1168.webp 1168w, /assets/images/creation-klingtee-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Logo Klingtee, massage thaï à Genève, sur une vitrine" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="creation-legende"><strong>Klingtee</strong> · Logo et vitrine</p>
-      </li><li class="creation">
+        <span class="creation-legende"><strong>Klingtee</strong> · Logo et vitrine</span>
+      </a></li><li class="creation"><a class="creation-lien" href="/marketing#creation-5" data-libelle="Marketing" aria-label="Centre de Thérapie de la Main, Carte de rendez-vous : Voir en grand">
         <figure class="media creation-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-ctm-1600.webp" srcset="/assets/images/creation-ctm-1024.webp 1024w, /assets/images/creation-ctm-1168.webp 1168w, /assets/images/creation-ctm-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Carte de rendez-vous du Centre de Thérapie de la Main" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="creation-legende"><strong>Centre de Thérapie de la Main</strong> · Carte de rendez-vous</p>
-      </li><li class="creation">
+        <span class="creation-legende"><strong>Centre de Thérapie de la Main</strong> · Carte de rendez-vous</span>
+      </a></li><li class="creation"><a class="creation-lien" href="/marketing#creation-7" data-libelle="Marketing" aria-label="Marché à la Ferme, Cartes de visite : Voir en grand">
         <figure class="media creation-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/creation-marche-1600.webp" srcset="/assets/images/creation-marche-1024.webp 1024w, /assets/images/creation-marche-1168.webp 1168w, /assets/images/creation-marche-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 34vw" alt="Cartes de visite du Marché à la Ferme en éventail" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <p class="creation-legende"><strong>Marché à la Ferme</strong> · Cartes de visite</p>
-      </li>
+        <span class="creation-legende"><strong>Marché à la Ferme</strong> · Cartes de visite</span>
+      </a></li>
     </ul>
   </div>
 </section>
@@ -403,26 +439,30 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="avis" id="avis">
-  <div class="conteneur">
-    <div class="tete-section">
+  <div class="conteneur avis-grille-v2">
+    <div class="avis-tete">
       <p class="surtitre">Ils nous font confiance</p>
       <h2 data-anime="lignes">Ce qu'en disent nos <em>clients.</em></h2>
+      <p class="etoiles etoiles--grandes" aria-label="5 étoiles sur 5">★★★★★</p>
     </div>
-    <ul class="avis-grille" data-anime="cascade" tabindex="0" aria-label="Avis de clients">
-      <li class="avis-carte">
-        <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
-        <blockquote><p>«&nbsp;Laurent est disponible, compétent et toujours prêt à répondre à toutes les questions.&nbsp;»</p></blockquote>
-        <p class="avis-auteur"><strong>Marta Rozzoni</strong><br>Déclaration d&#39;impôts</p>
-      </li><li class="avis-carte">
-        <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
-        <blockquote><p>«&nbsp;Accompagnement personnalisé, disponibilité et compétence !&nbsp;»</p></blockquote>
-        <p class="avis-auteur"><strong>Vélo de fonction</strong><br>Gestion de la Sàrl</p>
-      </li><li class="avis-carte">
-        <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
-        <blockquote><p>«&nbsp;C&#39;est un vrai plaisir de travailler avec lui.&nbsp;»</p></blockquote>
-        <p class="avis-auteur"><strong>Centre de Thérapie de la Main</strong><br>Création de la société, site, logo, cartes de visite et comptabilité</p>
-      </li>
-    </ul>
+    <div class="temoignages" data-temoignages data-effet="avis" aria-roledescription="carrousel" aria-label="Avis de clients">
+      <div class="temoignages-pile">
+        <figure class="temoignage" id="avis-1" data-actif>
+          <blockquote><p>«&nbsp;Laurent est disponible, compétent et toujours prêt à répondre à toutes les questions.&nbsp;»</p></blockquote>
+          <figcaption><strong>Marta Rozzoni</strong> · Déclaration d&#39;impôts</figcaption>
+        </figure><figure class="temoignage" id="avis-2">
+          <blockquote><p>«&nbsp;Accompagnement personnalisé, disponibilité et compétence !&nbsp;»</p></blockquote>
+          <figcaption><strong>Vélo de fonction</strong> · Gestion de la Sàrl</figcaption>
+        </figure><figure class="temoignage" id="avis-3">
+          <blockquote><p>«&nbsp;C&#39;est un vrai plaisir de travailler avec lui.&nbsp;»</p></blockquote>
+          <figcaption><strong>Centre de Thérapie de la Main</strong> · Création de la société, site, logo, cartes de visite et comptabilité</figcaption>
+        </figure>
+      </div>
+      <div class="temoignages-commandes">
+        <button type="button" class="temoignage-point" data-aller="0" aria-label="Afficher l&#39;avis 1" aria-current="true"><span></span></button><button type="button" class="temoignage-point" data-aller="1" aria-label="Afficher l&#39;avis 2"><span></span></button><button type="button" class="temoignage-point" data-aller="2" aria-label="Afficher l&#39;avis 3"><span></span></button>
+        <button type="button" class="ruban-pause" data-temoignages-pause data-libelle-pause="Pause" data-libelle-lecture="Lecture">Pause</button>
+      </div>
+    </div>
   </div>
   <div class="logos-ruban">
     <p class="visuellement-cache">Quelques clients de CL Gestion</p>
@@ -461,7 +501,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Sommaire">
       <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Entreprises">Entreprises</a></li><li><a href="/particuliers" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Nous suivre</p>

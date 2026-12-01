@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F5F1EA">
 <link rel="icon" href="/assets/images/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -74,7 +74,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/marque.webp" alt="" width="400" height="240"><span class="entete-nom">Gestion</span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits" aria-current="page">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/fiduciaire" data-libelle="Entreprises">Entreprises</a></li><li><a href="/particuliers" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits" aria-current="page">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a>
@@ -101,7 +101,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li style="--i:2"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:3"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits" aria-current="page">Forfaits</a></li><li style="--i:4"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:2"><a href="/particuliers" class="menu-lien" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li style="--i:3"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:4"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits" aria-current="page">Forfaits</a></li><li style="--i:5"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:6"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a> <a class="bouton bouton--contour" href="tel:+41223031131">Appeler +41 22 303 11 31</a></p>
   <p class="menu-infos">Avenue de Frontenex 8, 1207 Genève · Lundi au vendredi, 9 h – 17 h 30</p>
 </div>
@@ -147,12 +147,45 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <script type="application/json" id="forfaits-donnees">{"independant":{"nom":"Indépendant","prix":"dès CHF 139.– / mois"},"lancement":{"nom":"Lancement","prix":"dès CHF 289.– / mois"},"accompagnement":{"nom":"Accompagnement","prix":"dès CHF 409.– / mois"},"creation":{"nom":"Création","prix":"dès CHF 300.–"},"domiciliation":{"nom":"Domiciliation","prix":"dès CHF 100.– / mois"},"sur-mesure":{"nom":"Sur mesure","prix":"Personnalisable"},"branding-web":{"nom":"Branding & Web","prix":"dès CHF 179.– / mois"},"logo":{"nom":"Logo","prix":"dès CHF 399.–"},"carte":{"nom":"Carte de visite","prix":"dès CHF 350.–"},"site":{"nom":"Site Internet","prix":"dès CHF 1'590.–"},"reseaux":{"nom":"Réseaux sociaux","prix":"Sur demande"},"campagne":{"nom":"Campagne","prix":"Sur demande"},"referencement":{"nom":"Référencement","prix":"Sur demande"},"brochure":{"nom":"Brochure / flyer","prix":"Sur demande"},"start-up":{"nom":"Start-up","prix":"dès CHF 590.– / mois"},"sur-mesure-tout":{"nom":"Sur mesure","prix":"Personnalisable"},"heure":{"nom":"Au temps passé","prix":"CHF 140.– de l'heure"}}</script>
 </section>
+<section class="comparer conteneur" id="comparer">
+  <div class="tete-section tete-section--ligne">
+    <div><p class="surtitre">Côte à côte</p>
+    <h2 data-anime="lignes">Trois forfaits, <em>une ligne</em> à lire.</h2></div>
+    <p class="tete-texte" data-anime>Les trois forfaits fiduciaires comparés, ligne par ligne. Faites glisser le curseur : le forfait qui couvre votre volume s&#39;allume.</p>
+  </div>
+  <div class="jauge" data-curseur-pieces data-anime>
+    <label for="curseur-pieces" class="jauge-libelle">Pièces comptables par année <output for="curseur-pieces" class="jauge-valeur" data-valeur>150</output></label>
+    <input type="range" id="curseur-pieces" min="10" max="800" step="10" value="150" aria-describedby="curseur-aide curseur-resultat">
+    <p class="jauge-aide" id="curseur-aide">Factures, tickets, relevés : chaque justificatif compte pour une pièce.</p>
+    <p class="jauge-resultat" id="curseur-resultat" aria-live="polite" data-res200="Jusqu&#39;à 200 pièces : Indépendant ou Lancement suffisent." data-res600="De 201 à 600 pièces : forfait Accompagnement." data-resplus="Au-delà de 600 pièces : forfait sur mesure, établi lors du premier entretien.">Jusqu&#39;à 200 pièces : Indépendant ou Lancement suffisent.</p>
+  </div>
+  <div class="comparateur-cadre" tabindex="0" role="region" aria-label="Côte à côte">
+    <table class="comparateur" data-anime>
+      <thead><tr><th scope="col">Forfait</th><th scope="col" data-col="0"><span class="comparateur-nom">Indépendant</span><span class="comparateur-prix" data-prix>dès CHF <strong>139</strong>.– / mois</span></th><th scope="col" data-col="1"><span class="comparateur-nom">Lancement</span><span class="comparateur-prix" data-prix>dès CHF <strong>289</strong>.– / mois</span></th><th scope="col" data-col="2"><span class="comparateur-nom">Accompagnement</span><span class="comparateur-prix" data-prix>dès CHF <strong>409</strong>.– / mois</span></th></tr></thead>
+      <tbody><tr><th scope="row">Pour qui</th><td data-col="0">Activité indépendante</td><td data-col="1">Création d&#39;une Sàrl</td><td data-col="2">Sàrl ou SA existante</td></tr><tr><th scope="row">Création de l&#39;activité</th><td data-col="0">Incluse (permis, affiliations, registre si besoin)</td><td data-col="1">Incluse, frais de notaire compris</td><td data-col="2">—</td></tr><tr><th scope="row">Gestion administrative &amp; RH</th><td data-col="0">3 heures incluses</td><td data-col="1">Incluse</td><td data-col="2">Incluse</td></tr><tr><th scope="row">Pièces comptables par an</th><td data-col="0">Jusqu&#39;à 200</td><td data-col="1">Jusqu&#39;à 200 *</td><td data-col="2">Jusqu&#39;à 600 *</td></tr><tr><th scope="row">États financiers annuels</th><td data-col="0">✓</td><td data-col="1">✓</td><td data-col="2">✓</td></tr><tr><th scope="row">PV de l&#39;assemblée générale</th><td data-col="0">—</td><td data-col="1">✓</td><td data-col="2">✓</td></tr><tr><th scope="row">Gestion de la TVA</th><td data-col="0">—</td><td data-col="1">✓</td><td data-col="2">✓</td></tr><tr><th scope="row">Gestion des salaires</th><td data-col="0">—</td><td data-col="1">Jusqu&#39;à 2 employés</td><td data-col="2">Jusqu&#39;à 3 employés</td></tr><tr><th scope="row">Déclaration fiscale</th><td data-col="0">Personnelle</td><td data-col="1">De la société</td><td data-col="2">De la société</td></tr></tbody>
+      <tfoot><tr><td></td><td data-col="0"><a class="bouton bouton--contour" href="/contact?forfait=independant#rendez-vous" data-libelle="Contact">Demander ce forfait</a></td><td data-col="1"><a class="bouton bouton--contour" href="/contact?forfait=lancement#rendez-vous" data-libelle="Contact">Demander ce forfait</a></td><td data-col="2"><a class="bouton bouton--contour" href="/contact?forfait=accompagnement#rendez-vous" data-libelle="Contact">Demander ce forfait</a></td></tr></tfoot>
+    </table>
+  </div>
+  <p class="comparateur-note">(*) Tarif révisable selon le volume d&#39;écritures.</p>
+</section>
+<section class="startup fond-encre" id="tout-inclus">
+  <div class="conteneur startup-grille">
+    <div>
+      <p class="surtitre">Tout inclus</p>
+      <h2 data-anime="lignes">Start-up : <em>tout</em> en un seul forfait.</h2>
+      <p class="tete-texte" data-anime>Création de votre société, identité visuelle et numérique, et gestion intégrale de votre activité.</p>
+      <p class="prix prix--startup" data-prix data-anime><span class="prix-des">dès CHF</span> <strong class="prix-valeur">590</strong><span class="prix-suite">.– / mois</span></p>
+      <p data-anime><a class="bouton" href="/contact?forfait=start-up#rendez-vous" data-libelle="Contact" data-survol="magnetique">Demander ce forfait</a></p>
+    </div>
+    <ul class="startup-inclus" data-anime="cascade"><li>Création de la société (frais de notaire inclus)</li><li>Logo, carte de visite, nom de domaine, e-mail(s) et site Internet</li><li>Gestion administrative &amp; RH</li><li>Saisie des pièces comptables (jusqu&#39;à 200 par année)</li><li>États financiers annuels et PV de l&#39;assemblée générale</li><li>Gestion de la TVA et des salaires (jusqu&#39;à 2 employés)</li><li>Déclaration fiscale de la société</li></ul>
+  </div>
+</section>
 <section class="familles conteneur" id="tous">
   <div class="tete-section tete-section--ligne">
     <div><p class="surtitre">Forfaits</p>
     <h2 data-anime="lignes">Tous les forfaits</h2></div>
     <div class="familles-onglets" role="tablist" aria-label="Choisir une famille de forfaits" data-familles data-anime>
-      <button type="button" role="tab" id="onglet-fiduciaire" aria-controls="fiduciaire" aria-selected="true" tabindex="0" data-famille="fiduciaire">Fiduciaire</button><button type="button" role="tab" id="onglet-marketing" aria-controls="marketing" aria-selected="false" tabindex="-1" data-famille="marketing">Marketing</button><button type="button" role="tab" id="onglet-tout-inclus" aria-controls="tout-inclus" aria-selected="false" tabindex="-1" data-famille="tout-inclus">Tout inclus</button>
+      <button type="button" role="tab" id="onglet-fiduciaire" aria-controls="fiduciaire" aria-selected="true" tabindex="0" data-famille="fiduciaire">Fiduciaire</button><button type="button" role="tab" id="onglet-marketing" aria-controls="marketing" aria-selected="false" tabindex="-1" data-famille="marketing">Marketing</button>
     </div>
   </div>
   <div class="famille" id="fiduciaire" role="tabpanel" aria-labelledby="onglet-fiduciaire" tabindex="0">
@@ -245,26 +278,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <ul class="forfait-inclus"><li>Design et mise en page</li><li>Retouches illimitées</li><li>Fichiers originaux fournis</li></ul>
   <a class="bouton bouton--contour" href="/contact?forfait=brochure#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
 </li></ul>
-  </div><div class="famille" id="tout-inclus" role="tabpanel" aria-labelledby="onglet-tout-inclus" tabindex="0">
-    <h3 class="famille-titre">Tout inclus</h3>
-    <ul class="tarifs-grille" data-anime="cascade"><li class="tarif" id="forfait-start-up">
-  <h3>Start-up</h3>
-  <p class="tarif-phrase">Création de votre société, de votre identité visuelle et numérique, et gestion intégrale de votre activité.</p>
-  <p class="prix" data-prix><span class="prix-des">dès CHF</span> <strong class="prix-valeur">590</strong><span class="prix-suite">.– / mois</span></p>
-  <ul class="forfait-inclus"><li>Création de la société (frais de notaire inclus)</li><li>Logo, carte de visite, nom de domaine, e-mail(s) et site Internet</li><li>Gestion administrative &amp; RH</li><li>Saisie des pièces comptables (jusqu&#39;à 200 par année)</li><li>États financiers annuels et PV de l&#39;assemblée générale</li><li>Gestion de la TVA et des salaires (jusqu&#39;à 2 employés)</li><li>Déclaration fiscale de la société</li></ul>
-  <a class="bouton bouton--contour" href="/contact?forfait=start-up#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
-</li><li class="tarif tarif--libre" id="forfait-sur-mesure-tout">
-  <h3>Sur mesure</h3>
-  <p class="tarif-phrase">Fiduciaire et marketing à la carte : composez votre forfait avec nous.</p>
-  <p class="prix prix--libre" data-prix><strong>Personnalisable</strong></p>
-  <ul class="forfait-inclus"><li>Services fiduciaires et marketing combinés</li><li>Offre établie lors du premier entretien gratuit</li></ul>
-  <a class="bouton bouton--contour" href="/contact?forfait=sur-mesure-tout#rendez-vous" data-libelle="Contact">Demander ce forfait</a>
-</li></ul>
   </div>
-  <div class="conditions" data-anime>
-    <h3>Bon à savoir</h3>
-    <ul><li>Les prix sont des prix de départ (« dès ») ; un forfait est révisable selon le volume d&#39;écritures (*).</li><li>Les prestations hors forfait sont facturées au temps passé : CHF 140.– de l&#39;heure.</li><li>Tous les forfaits sont modulables : vous choisissez les services adaptés à votre activité.</li><li>Le premier entretien est gratuit et sans engagement.</li></ul>
+</section>
+<section class="questions conteneur" id="questions">
+  <div class="tete-section">
+    <p class="surtitre">Questions fréquentes</p>
+    <h2 data-anime="lignes">Avant de <em>choisir.</em></h2>
   </div>
+  <div class="faq-liste" data-anime="cascade"><details class="faq-item"><summary><span>Le premier entretien est-il payant ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>Non. Le premier entretien est gratuit et sans engagement : il sert à faire le point sur votre situation et à vous proposer le bon forfait.</p></details><details class="faq-item"><summary><span>Combien coûte une prestation hors forfait ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>Les prestations hors forfait sont facturées au temps passé : CHF 140.– de l&#39;heure.</p></details><details class="faq-item"><summary><span>Et si j&#39;ai plus de pièces comptables que prévu ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>Les forfaits Lancement et Accompagnement sont révisables selon le volume d&#39;écritures. Au-delà de 600 pièces par année, l&#39;offre est établie sur mesure.</p></details><details class="faq-item"><summary><span>Quelles formes de société pouvez-vous créer ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>Raison individuelle, Sàrl, SA, association ou fondation. La création coûte dès CHF 300.– pour une activité indépendante, dès CHF 800.– pour une Sàrl et dès CHF 1&#39;000.– pour une SA, frais de notaire inclus.</p></details><details class="faq-item"><summary><span>Les forfaits sont-ils modulables ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>Oui : vous choisissez les services adaptés à votre activité, et nous établissons un forfait sur mesure si aucun ne correspond.</p></details></div>
 </section>
 <section class="appel fond-lin" id="rendez-vous-gratuit">
   <div class="conteneur appel-grille">
@@ -295,7 +316,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Sommaire">
       <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits" aria-current="page">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Entreprises">Entreprises</a></li><li><a href="/particuliers" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits" aria-current="page">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Nous suivre</p>

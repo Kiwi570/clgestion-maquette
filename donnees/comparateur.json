@@ -1,0 +1,86 @@
+{
+ "colonnes": [
+  "independant",
+  "lancement",
+  "accompagnement"
+ ],
+ "lignes": [
+  {
+   "libelle": "Pour qui",
+   "valeurs": [
+    "Activité indépendante",
+    "Création d'une Sàrl",
+    "Sàrl ou SA existante"
+   ]
+  },
+  {
+   "libelle": "Création de l'activité",
+   "valeurs": [
+    "Incluse (permis, affiliations, registre si besoin)",
+    "Incluse, frais de notaire compris",
+    "—"
+   ]
+  },
+  {
+   "libelle": "Gestion administrative & RH",
+   "valeurs": [
+    "3 heures incluses",
+    "Incluse",
+    "Incluse"
+   ]
+  },
+  {
+   "libelle": "Pièces comptables par an",
+   "valeurs": [
+    "Jusqu'à 200",
+    "Jusqu'à 200 *",
+    "Jusqu'à 600 *"
+   ],
+   "seuils": [
+    200,
+    200,
+    600
+   ]
+  },
+  {
+   "libelle": "États financiers annuels",
+   "valeurs": [
+    "✓",
+    "✓",
+    "✓"
+   ]
+  },
+  {
+   "libelle": "PV de l'assemblée générale",
+   "valeurs": [
+    "—",
+    "✓",
+    "✓"
+   ]
+  },
+  {
+   "libelle": "Gestion de la TVA",
+   "valeurs": [
+    "—",
+    "✓",
+    "✓"
+   ]
+  },
+  {
+   "libelle": "Gestion des salaires",
+   "valeurs": [
+    "—",
+    "Jusqu'à 2 employés",
+    "Jusqu'à 3 employés"
+   ]
+  },
+  {
+   "libelle": "Déclaration fiscale",
+   "valeurs": [
+    "Personnelle",
+    "De la société",
+    "De la société"
+   ]
+  }
+ ]
+}

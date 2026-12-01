@@ -1,27 +1,61 @@
 {
-  "nom": "CL Gestion",
-  "adresse": "https://clgestion-maquette.vercel.app",
-  "siteActuel": "www.clgestion.ch",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "fiduciaire", "marketing", "forfaits", "a-propos", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "rendez-vous" },
-  "couleurs": { "fond": "#F5F1EA", "texte": "#15130F", "voile": "#15130F", "ouverture": "#F5F1EA", "menu": "#F5F1EA", "theme": "#F5F1EA" },
-  "formeVoile": "rideau",
-  "contact": {
-    "telephone": "+41 22 303 11 31",
-    "telephoneLien": "+41223031131",
-    "whatsapp": "+41 78 314 15 14",
-    "whatsappLien": "https://wa.me/41783141514",
-    "email": "info@clgestion.ch",
-    "adresse": "Avenue de Frontenex 8, 1207 Genève",
-    "rue": "Avenue de Frontenex 8",
-    "ville": "1207 Genève",
-    "linkedin": "https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve",
-    "instagram": "https://www.instagram.com/cl_gestion/"
-  },
-  "horaires": { "fuseau": "Europe/Zurich", "jours": [1, 2, 3, 4, 5], "debut": "09:00", "fin": "17:30" },
-  "polices": ["/assets/fonts/bodoni-moda.woff2", "/assets/fonts/jost.woff2"],
-  "imagePartage": "accueil-ouverture-1280.webp",
-  "curseur": false
+ "nom": "CL Gestion",
+ "adresse": "https://clgestion-maquette.vercel.app",
+ "siteActuel": "www.clgestion.ch",
+ "version": 2,
+ "langues": [
+  "fr"
+ ],
+ "navigation": [
+  "accueil",
+  "fiduciaire",
+  "particuliers",
+  "marketing",
+  "forfaits",
+  "a-propos",
+  "contact"
+ ],
+ "actionEntete": {
+  "page": "contact",
+  "ancre": "rendez-vous"
+ },
+ "couleurs": {
+  "fond": "#F5F1EA",
+  "texte": "#15130F",
+  "voile": "#15130F",
+  "ouverture": "#F5F1EA",
+  "menu": "#F5F1EA",
+  "theme": "#F5F1EA"
+ },
+ "formeVoile": "rideau",
+ "contact": {
+  "telephone": "+41 22 303 11 31",
+  "telephoneLien": "+41223031131",
+  "whatsapp": "+41 78 314 15 14",
+  "whatsappLien": "https://wa.me/41783141514",
+  "email": "info@clgestion.ch",
+  "adresse": "Avenue de Frontenex 8, 1207 Genève",
+  "rue": "Avenue de Frontenex 8",
+  "ville": "1207 Genève",
+  "linkedin": "https://www.linkedin.com/company/cl-gestion-gen%C3%A8ve",
+  "instagram": "https://www.instagram.com/cl_gestion/"
+ },
+ "horaires": {
+  "fuseau": "Europe/Zurich",
+  "jours": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "debut": "09:00",
+  "fin": "17:30"
+ },
+ "polices": [
+  "/assets/fonts/bodoni-moda.woff2",
+  "/assets/fonts/jost.woff2"
+ ],
+ "imagePartage": "accueil-ouverture-1280.webp",
+ "curseur": false
 }

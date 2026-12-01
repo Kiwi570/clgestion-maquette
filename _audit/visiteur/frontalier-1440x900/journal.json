@@ -1,0 +1,158 @@
+{
+ "mission": "frontalier",
+ "taille": "1440x900",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.2,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 9674,
+   "titres": [
+    "h1 Vos chiffres, un seul interlocuteur."
+   ],
+   "actions": [
+    "Gestion",
+    "Fiduciaire & conseil",
+    "Marketing",
+    "Forfaits",
+    "À propos",
+    "Contact",
+    "Rendez-vous gratuit",
+    "Prendre rendez-vous gratuit",
+    "Voir les forfaits"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "attendre 3200",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 6.4,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 9674,
+   "titres": [
+    "h1 Vos chiffres, un seul interlocuteur."
+   ],
+   "actions": [
+    "Gestion",
+    "Fiduciaire & conseil",
+    "Marketing",
+    "Forfaits",
+    "À propos",
+    "Contact",
+    "Rendez-vous gratuit",
+    "Prendre rendez-vous gratuit",
+    "Voir les forfaits"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 2,
+   "geste": "defiler 1",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 7.2,
+   "adresse": "/",
+   "y": 765,
+   "hauteurPage": 9674,
+   "titres": [
+    "h2 Vous êtes…"
+   ],
+   "actions": [
+    "01 Indépendant·e Création de votre activité, affiliations AVS, comptabilité et d",
+    "02 Start-up ou PME Création de Sàrl ou de SA, TVA, salaires, comptes annuels et ",
+    "03 Particulier en Suisse Déclaration d'impôts, impôt à la source, acomptes provi",
+    "04 Frontalier ou revenus en France Déclaration française, formulaire 2778 et loc"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 3,
+   "geste": "cliquer Frontalier",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 10.3,
+   "adresse": "/fiduciaire#france",
+   "y": 3709,
+   "hauteurPage": 6967,
+   "titres": [
+    "h2 Des revenus en France ?",
+    "h3 Location meublée (LMNP)",
+    "h3 Déclarations de revenus et 2778"
+   ],
+   "actions": [
+    "Gestion",
+    "Fiduciaire & conseil",
+    "Marketing",
+    "Forfaits",
+    "À propos",
+    "Contact",
+    "Rendez-vous gratuit",
+    "Entreprises",
+    "Particuliers en Suisse",
+    "Frontaliers & France",
+    "Conseil"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 4,
+   "geste": "attendre 2500",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 12.8,
+   "adresse": "/fiduciaire#france",
+   "y": 3709,
+   "hauteurPage": 6967,
+   "titres": [
+    "h2 Des revenus en France ?",
+    "h3 Location meublée (LMNP)",
+    "h3 Déclarations de revenus et 2778"
+   ],
+   "actions": [
+    "Gestion",
+    "Fiduciaire & conseil",
+    "Marketing",
+    "Forfaits",
+    "À propos",
+    "Contact",
+    "Rendez-vous gratuit",
+    "Entreprises",
+    "Particuliers en Suisse",
+    "Frontaliers & France",
+    "Conseil"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false,
+   "capture": "etape-4.png"
+  }
+ ]
+}

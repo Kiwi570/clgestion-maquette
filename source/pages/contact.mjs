@@ -1,5 +1,6 @@
 /* Contact & rendez-vous : coordonnées et statut à gauche, porte d'entrée à droite ; demande en trois étapes ; plan dessiné. */
 import { html, brut } from '../../outils/gabarit.mjs';
+import { icone } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'contact', fichier: 'contact', imagePartage: 'grok/contact-ouverture-1168.webp' };
 
@@ -49,14 +50,13 @@ export default (c) => {
         <fieldset class="fpe__etape" data-etape="${c.s(F + '.e1')}">
           <legend class="fpe__legende"><h3 class="fpe__titre" tabindex="-1">${c.t(F + '.e1q')}</h3></legend>
           <div class="fpe__groupe fpe__cartes" role="radiogroup" data-libelle="${c.s(F + '.e1q')}">
-            ${Object.keys(ICONES).map((k) => html`<label class="fpe__carte"><input type="radio" name="profil" value="${c.s(T + '.' + k)}" required><svg class="fpe__icone" viewBox="0 0 34 34" aria-hidden="true"><path d="${ICONES[k]}"/></svg><span class="fpe__carte-titre">${c.t(T + '.' + k)}</span></label>`)}
+            ${Object.keys(ICONES).map((k) => html`<label class="fpe__carte"><input type="radio" name="profil" value="${c.s(T + '.' + k)}" required>${icone(c, k, 'fpe__icone')}<span class="fpe__carte-titre">${c.t(T + '.' + k)}</span></label>`)}
           </div>
           <fieldset class="fpe__groupe" data-min="1" data-libelle="${c.s(F + '.e1b')}">
             <legend class="fpe__groupe-titre">${c.t(F + '.e1b')}</legend>
             <div class="fpe__puces">${besoins.map((b) => html`<label class="fpe__puce"><input type="checkbox" name="besoins" value="${b}"><span>${b}</span></label>`)}</div>
           </fieldset>
-          <div class="fpe__champ"><label for="f-forfait">${c.t(F + '.forfait')}</label>
-            <select id="f-forfait" name="forfait" data-libelle="${c.s(F + '.forfait')}"><option value="">${c.t(F + '.aucun')}</option>${forfaits.map((f) => html`<option value="${f.cle}">${f.nom}</option>`)}</select></div>
+
         </fieldset>
         <fieldset class="fpe__etape" data-etape="${c.s(F + '.e2')}">
           <legend class="fpe__legende"><h3 class="fpe__titre" tabindex="-1">${c.t(F + '.e2q')}</h3></legend>
@@ -70,6 +70,8 @@ export default (c) => {
             <legend class="fpe__groupe-titre">${c.t(F + '.preference')}</legend>
             <div class="fpe__puces">${preferences.map((p, i) => html`<label class="fpe__puce"><input type="radio" name="preference" value="${p}"${brut(i === 0 ? ' checked' : '')}><span>${p}</span></label>`)}</div>
           </fieldset>
+          <div class="fpe__champ"><label for="f-forfait">${c.t(F + '.forfait')}</label>
+            <select id="f-forfait" name="forfait" data-libelle="${c.s(F + '.forfait')}"><option value="">${c.t(F + '.aucun')}</option>${forfaits.map((f) => html`<option value="${f.cle}">${f.nom}</option>`)}</select></div>
           <div class="fpe__champ"><label for="f-message">${c.t(F + '.message')}</label><textarea id="f-message" name="message" rows="4" data-libelle="${c.s(F + '.message')}"></textarea></div>
           <p class="mention-donnees">${c.tb(F + '.donnees')}</p>
         </fieldset>
@@ -85,6 +87,7 @@ export default (c) => {
       </form>
       <div class="fpe__fin" hidden>
         <svg class="fpe__coche" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33l8 8 16-17"/></svg>
+        <span class="tampon tampon--recu" aria-hidden="true" data-grille="retour">${c.t(F + '.recu')}</span>
         <h3 tabindex="-1">${c.t(F + '.merci')}</h3>
         <p>${c.t(F + '.resume')}</p>
         <p data-resume></p>

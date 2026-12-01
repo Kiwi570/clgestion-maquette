@@ -1,7 +1,8 @@
 [
  {
   "titre": "Graphisme",
-  "texte": "Des visuels qui reflètent l'essence de votre marque."
+  "texte": "Des visuels qui reflètent l'essence de votre marque.",
+  "exemple": 3
  },
  {
   "titre": "Typographie",
@@ -9,15 +10,18 @@
  },
  {
   "titre": "Logo",
-  "texte": "Un logo professionnel, mémorable et sur mesure."
+  "texte": "Un logo professionnel, mémorable et sur mesure.",
+  "exemple": 2
  },
  {
   "titre": "Carte de visite",
-  "texte": "Élégante, avec des informations claires."
+  "texte": "Élégante, avec des informations claires.",
+  "exemple": 7
  },
  {
   "titre": "Brochures, flyers, affiches",
-  "texte": "Des imprimés pensés pour attirer l'attention."
+  "texte": "Des imprimés pensés pour attirer l'attention.",
+  "exemple": 5
  },
  {
   "titre": "Domaine & e-mails",

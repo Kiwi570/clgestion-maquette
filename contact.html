@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F5F1EA">
 <link rel="icon" href="/assets/images/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -74,7 +74,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/marque.webp" alt="" width="400" height="240"><span class="entete-nom">Gestion</span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+      <ul><li><a href="/fiduciaire" data-libelle="Entreprises">Entreprises</a></li><li><a href="/particuliers" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a>
@@ -101,7 +101,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li style="--i:2"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:3"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:4"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fiduciaire" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:2"><a href="/particuliers" class="menu-lien" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li style="--i:3"><a href="/marketing" class="menu-lien" data-libelle="Marketing">Marketing</a></li><li style="--i:4"><a href="/forfaits" class="menu-lien" data-libelle="Forfaits">Forfaits</a></li><li style="--i:5"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:6"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous gratuit</a> <a class="bouton bouton--contour" href="tel:+41223031131">Appeler +41 22 303 11 31</a></p>
   <p class="menu-infos">Avenue de Frontenex 8, 1207 Genève · Lundi au vendredi, 9 h – 17 h 30</p>
 </div>
@@ -141,14 +141,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <fieldset class="fpe__etape" data-etape="Votre situation">
           <legend class="fpe__legende"><h3 class="fpe__titre" tabindex="-1">Vous êtes…</h3></legend>
           <div class="fpe__groupe fpe__cartes" role="radiogroup" data-libelle="Vous êtes…">
-            <label class="fpe__carte"><input type="radio" name="profil" value="Indépendant·e" required><svg class="fpe__icone" viewBox="0 0 34 34" aria-hidden="true"><path d="M8 26h18M8 18h18M8 10h12"/></svg><span class="fpe__carte-titre">Indépendant·e</span></label><label class="fpe__carte"><input type="radio" name="profil" value="Société à créer" required><svg class="fpe__icone" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 28V12l11-5 11 5v16M13 28v-8h8v8"/></svg><span class="fpe__carte-titre">Société à créer</span></label><label class="fpe__carte"><input type="radio" name="profil" value="Sàrl ou SA existante" required><svg class="fpe__icone" viewBox="0 0 34 34" aria-hidden="true"><path d="M5 28h24M8 28V10h18v18M12 14h3M19 14h3M12 20h3M19 20h3"/></svg><span class="fpe__carte-titre">Sàrl ou SA existante</span></label><label class="fpe__carte"><input type="radio" name="profil" value="Particulier" required><svg class="fpe__icone" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 16l11-9 11 9M9 14v14h16V14"/></svg><span class="fpe__carte-titre">Particulier</span></label>
+            <label class="fpe__carte"><input type="radio" name="profil" value="Indépendant·e" required><svg class="fpe__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM5 20c1-4 4-6 7-6s6 2 7 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span class="fpe__carte-titre">Indépendant·e</span></label><label class="fpe__carte"><input type="radio" name="profil" value="Société à créer" required><svg class="fpe__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19V10l6-4 6 4v9M9 19v-4h4v4M18 4v4M16 6h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span class="fpe__carte-titre">Société à créer</span></label><label class="fpe__carte"><input type="radio" name="profil" value="Sàrl ou SA existante" required><svg class="fpe__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19h16M6 19V8h7v11M13 11h5v8M8.5 11h2M8.5 14h2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span class="fpe__carte-titre">Sàrl ou SA existante</span></label><label class="fpe__carte"><input type="radio" name="profil" value="Particulier" required><svg class="fpe__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 11l7-6 7 6M7 10v9h10v-9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#901814"/></svg><span class="fpe__carte-titre">Particulier</span></label>
           </div>
           <fieldset class="fpe__groupe" data-min="1" data-libelle="Pour quoi ? (plusieurs choix possibles)">
             <legend class="fpe__groupe-titre">Pour quoi ? (plusieurs choix possibles)</legend>
             <div class="fpe__puces"><label class="fpe__puce"><input type="checkbox" name="besoins" value="Comptabilité"><span>Comptabilité</span></label><label class="fpe__puce"><input type="checkbox" name="besoins" value="Impôts"><span>Impôts</span></label><label class="fpe__puce"><input type="checkbox" name="besoins" value="TVA et salaires"><span>TVA et salaires</span></label><label class="fpe__puce"><input type="checkbox" name="besoins" value="Création de société"><span>Création de société</span></label><label class="fpe__puce"><input type="checkbox" name="besoins" value="Marketing"><span>Marketing</span></label><label class="fpe__puce"><input type="checkbox" name="besoins" value="Autre"><span>Autre</span></label></div>
           </fieldset>
-          <div class="fpe__champ"><label for="f-forfait">Forfait qui vous intéresse</label>
-            <select id="f-forfait" name="forfait" data-libelle="Forfait qui vous intéresse"><option value="">Pas encore d&#39;idée</option><option value="independant">Indépendant</option><option value="lancement">Lancement</option><option value="accompagnement">Accompagnement</option><option value="creation">Création</option><option value="domiciliation">Domiciliation</option><option value="sur-mesure">Sur mesure</option><option value="branding-web">Branding &amp; Web</option><option value="logo">Logo</option><option value="carte">Carte de visite</option><option value="site">Site Internet</option><option value="reseaux">Réseaux sociaux</option><option value="campagne">Campagne</option><option value="referencement">Référencement</option><option value="brochure">Brochure / flyer</option><option value="start-up">Start-up</option><option value="sur-mesure-tout">Sur mesure</option></select></div>
         </fieldset>
         <fieldset class="fpe__etape" data-etape="Vos coordonnées">
           <legend class="fpe__legende"><h3 class="fpe__titre" tabindex="-1">Comment vous joindre ?</h3></legend>
@@ -162,6 +160,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
             <legend class="fpe__groupe-titre">Vous préférez être recontacté par</legend>
             <div class="fpe__puces"><label class="fpe__puce"><input type="radio" name="preference" value="E-mail" checked><span>E-mail</span></label><label class="fpe__puce"><input type="radio" name="preference" value="Téléphone"><span>Téléphone</span></label><label class="fpe__puce"><input type="radio" name="preference" value="WhatsApp"><span>WhatsApp</span></label></div>
           </fieldset>
+          <div class="fpe__champ"><label for="f-forfait">Forfait qui vous intéresse</label>
+            <select id="f-forfait" name="forfait" data-libelle="Forfait qui vous intéresse"><option value="">Pas encore d&#39;idée</option><option value="independant">Indépendant</option><option value="lancement">Lancement</option><option value="accompagnement">Accompagnement</option><option value="creation">Création</option><option value="domiciliation">Domiciliation</option><option value="sur-mesure">Sur mesure</option><option value="branding-web">Branding &amp; Web</option><option value="logo">Logo</option><option value="carte">Carte de visite</option><option value="site">Site Internet</option><option value="reseaux">Réseaux sociaux</option><option value="campagne">Campagne</option><option value="referencement">Référencement</option><option value="brochure">Brochure / flyer</option><option value="start-up">Start-up</option><option value="sur-mesure-tout">Sur mesure</option></select></div>
           <div class="fpe__champ"><label for="f-message">Un mot sur votre activité (facultatif)</label><textarea id="f-message" name="message" rows="4" data-libelle="Un mot sur votre activité (facultatif)"></textarea></div>
           <p class="mention-donnees">Vos données servent uniquement à répondre à votre demande (nLPD). <span class="a-completer">Politique de confidentialité · à compléter</span>.</p>
         </fieldset>
@@ -177,6 +177,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </form>
       <div class="fpe__fin" hidden>
         <svg class="fpe__coche" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33l8 8 16-17"/></svg>
+        <span class="tampon tampon--recu" aria-hidden="true" data-grille="retour">Reçu</span>
         <h3 tabindex="-1">Merci, c&#39;est noté.</h3>
         <p>Dans la vraie version, votre demande partirait chez CL Gestion. Ici, rien n&#39;a été envoyé.</p>
         <p data-resume></p>
@@ -231,7 +232,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Sommaire">
       <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Fiduciaire &amp; conseil">Fiduciaire &amp; conseil</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/fiduciaire" data-libelle="Entreprises">Entreprises</a></li><li><a href="/particuliers" data-libelle="Particuliers &amp; frontaliers">Particuliers &amp; frontaliers</a></li><li><a href="/marketing" data-libelle="Marketing">Marketing</a></li><li><a href="/forfaits" data-libelle="Forfaits">Forfaits</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Nous suivre</p>

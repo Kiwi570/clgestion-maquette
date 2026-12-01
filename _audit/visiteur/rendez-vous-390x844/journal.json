@@ -1,0 +1,450 @@
+{
+ "mission": "rendez-vous",
+ "taille": "390x844",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.3,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11914,
+   "titres": [
+    "h1 Vos chiffres, un seul interlocuteur."
+   ],
+   "actions": [
+    "Gestion",
+    "Menu",
+    "Prendre rendez-vous gratuit",
+    "Voir les forfaits",
+    "Appeler",
+    "WhatsApp",
+    "Rendez-vous"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "attendre 3200",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 6.5,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11914,
+   "titres": [
+    "h1 Vos chiffres, un seul interlocuteur."
+   ],
+   "actions": [
+    "Gestion",
+    "Menu",
+    "Prendre rendez-vous gratuit",
+    "Voir les forfaits",
+    "Appeler",
+    "WhatsApp",
+    "Rendez-vous"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 2,
+   "geste": "cliquer Rendez-vous",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 8.8,
+   "adresse": "/contact#rendez-vous",
+   "y": 1203,
+   "hauteurPage": 4888,
+   "titres": [
+    "h2 Trois étapes, deux minutes.",
+    "h3 Vous êtes…"
+   ],
+   "actions": [
+    "Gestion",
+    "Menu"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 3,
+   "geste": "attendre 2500",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 11.3,
+   "adresse": "/contact#rendez-vous",
+   "y": 1203,
+   "hauteurPage": 4888,
+   "titres": [
+    "h2 Trois étapes, deux minutes.",
+    "h3 Vous êtes…"
+   ],
+   "actions": [
+    "Gestion",
+    "Menu"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 4,
+   "geste": "defiler 1",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 12.4,
+   "adresse": "/contact#rendez-vous",
+   "y": 1920,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "Continuer"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 5,
+   "geste": "cliquer Indépendant",
+   "resultat": "ok",
+   "gestes": 3,
+   "secondes": 14.7,
+   "adresse": "/contact#rendez-vous",
+   "y": 1898,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "Gestion",
+    "Menu",
+    "Continuer"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 6,
+   "geste": "cliquer Comptabilité",
+   "resultat": "ok",
+   "gestes": 4,
+   "secondes": 16.8,
+   "adresse": "/contact#rendez-vous",
+   "y": 1898,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "Gestion",
+    "Menu",
+    "Continuer"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 7,
+   "geste": "defiler 1",
+   "resultat": "ok",
+   "gestes": 5,
+   "secondes": 18,
+   "adresse": "/contact#rendez-vous",
+   "y": 2615,
+   "hauteurPage": 4888,
+   "titres": [
+    "h2 Nous trouver"
+   ],
+   "actions": [
+    "Ouvrir dans un plan"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 8,
+   "geste": "cliquer Continuer",
+   "resultat": "introuvable dans l'écran : « Continuer »",
+   "gestes": 6,
+   "secondes": 18,
+   "adresse": "/contact#rendez-vous",
+   "y": 2615,
+   "hauteurPage": 4888,
+   "titres": [
+    "h2 Nous trouver"
+   ],
+   "actions": [
+    "Ouvrir dans un plan"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 9,
+   "geste": "attendre 800",
+   "resultat": "ok",
+   "gestes": 6,
+   "secondes": 18.8,
+   "adresse": "/contact#rendez-vous",
+   "y": 2615,
+   "hauteurPage": 4888,
+   "titres": [
+    "h2 Nous trouver"
+   ],
+   "actions": [
+    "Ouvrir dans un plan"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 10,
+   "geste": "remplir Prénom=Paul",
+   "resultat": "champ introuvable : « Prénom »",
+   "gestes": 7,
+   "secondes": 22.8,
+   "adresse": "/contact#rendez-vous",
+   "y": 2615,
+   "hauteurPage": 4888,
+   "titres": [
+    "h2 Nous trouver"
+   ],
+   "actions": [
+    "Ouvrir dans un plan"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 11,
+   "geste": "remplir Nom=Martin",
+   "resultat": "champ introuvable : « Nom »",
+   "gestes": 8,
+   "secondes": 26.8,
+   "adresse": "/contact#rendez-vous",
+   "y": 2615,
+   "hauteurPage": 4888,
+   "titres": [
+    "h2 Nous trouver"
+   ],
+   "actions": [
+    "Ouvrir dans un plan"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 12,
+   "geste": "remplir E-mail=paul@exemple.ch",
+   "resultat": "champ introuvable : « E-mail »",
+   "gestes": 9,
+   "secondes": 30.8,
+   "adresse": "/contact#rendez-vous",
+   "y": 2615,
+   "hauteurPage": 4888,
+   "titres": [
+    "h2 Nous trouver"
+   ],
+   "actions": [
+    "Ouvrir dans un plan"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 13,
+   "geste": "defiler 1",
+   "resultat": "ok",
+   "gestes": 10,
+   "secondes": 32,
+   "adresse": "/contact#rendez-vous",
+   "y": 3332,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "+41 22 303 11 31",
+    "info@clgestion.ch",
+    "WhatsApp +41 78 314 15 14",
+    "Accueil",
+    "Fiduciaire & conseil",
+    "Marketing"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 14,
+   "geste": "cliquer Continuer",
+   "resultat": "introuvable dans l'écran : « Continuer »",
+   "gestes": 11,
+   "secondes": 32,
+   "adresse": "/contact#rendez-vous",
+   "y": 3332,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "+41 22 303 11 31",
+    "info@clgestion.ch",
+    "WhatsApp +41 78 314 15 14",
+    "Accueil",
+    "Fiduciaire & conseil",
+    "Marketing"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 15,
+   "geste": "attendre 800",
+   "resultat": "ok",
+   "gestes": 11,
+   "secondes": 32.8,
+   "adresse": "/contact#rendez-vous",
+   "y": 3332,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "+41 22 303 11 31",
+    "info@clgestion.ch",
+    "WhatsApp +41 78 314 15 14",
+    "Accueil",
+    "Fiduciaire & conseil",
+    "Marketing"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 16,
+   "geste": "defiler 1",
+   "resultat": "ok",
+   "gestes": 12,
+   "secondes": 34,
+   "adresse": "/contact#rendez-vous",
+   "y": 4044,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "Accueil",
+    "Fiduciaire & conseil",
+    "Marketing",
+    "Forfaits",
+    "À propos",
+    "Contact",
+    "LinkedIn",
+    "Instagram",
+    "Retour en haut"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 17,
+   "geste": "cliquer Envoyer",
+   "resultat": "introuvable dans l'écran : « Envoyer »",
+   "gestes": 13,
+   "secondes": 34,
+   "adresse": "/contact#rendez-vous",
+   "y": 4044,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "Accueil",
+    "Fiduciaire & conseil",
+    "Marketing",
+    "Forfaits",
+    "À propos",
+    "Contact",
+    "LinkedIn",
+    "Instagram",
+    "Retour en haut"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false
+  },
+  {
+   "k": 18,
+   "geste": "attendre 1500",
+   "resultat": "ok",
+   "gestes": 13,
+   "secondes": 35.5,
+   "adresse": "/contact#rendez-vous",
+   "y": 4044,
+   "hauteurPage": 4888,
+   "titres": [],
+   "actions": [
+    "Accueil",
+    "Fiduciaire & conseil",
+    "Marketing",
+    "Forfaits",
+    "À propos",
+    "Contact",
+    "LinkedIn",
+    "Instagram",
+    "Retour en haut"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [],
+   "menuOuvert": false,
+   "capture": "etape-18.png"
+  }
+ ]
+}

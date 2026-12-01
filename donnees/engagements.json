@@ -1,30 +1,22 @@
 [
  {
   "titre": "Interlocuteur unique",
-  "texte": "Un seul contact centralise l'ensemble des services liés à votre activité."
- },
- {
-  "titre": "Accompagnement personnalisé",
-  "texte": "Une approche sur mesure, adaptée à chaque client."
- },
- {
-  "titre": "Qualité & expertise",
-  "texte": "Des solutions sûres, fiables et adaptées."
+  "texte": "Un seul contact centralise l'ensemble des services liés à votre activité.",
+  "icone": "interlocuteur"
  },
  {
   "titre": "Réactivité",
-  "texte": "Réponse sous 24 h, par e-mail, téléphone ou WhatsApp."
- },
- {
-  "titre": "Délais",
-  "texte": "Des services efficaces et ponctuels."
+  "texte": "Réponse sous 24 h, par e-mail, téléphone ou WhatsApp.",
+  "icone": "reactivite"
  },
  {
   "titre": "Confidentialité & sécurité",
-  "texte": "Des processus rigoureux et des outils fiables."
+  "texte": "Des processus rigoureux et des outils fiables.",
+  "icone": "confidentialite"
  },
  {
   "titre": "Éthique",
-  "texte": "Des solutions qui privilégient les entreprises suisses."
+  "texte": "Des solutions qui privilégient les entreprises suisses.",
+  "icone": "ethique"
  }
 ]

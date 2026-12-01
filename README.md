@@ -1,4 +1,4 @@
-# CL Gestion — maquette v1
+# CL Gestion — maquette v2
 
 Maquette de démonstration du site de **CL Gestion**, fiduciaire et marketing à Genève (site actuel : www.clgestion.ch).
 Direction artistique « Le grand livre » : papier, encre et rouge brique du logo ; Bodoni Moda pour les titres, Jost pour le texte.
@@ -9,15 +9,16 @@ Adresse de la maquette : https://clgestion-maquette.vercel.app
 
 | Page | Adresse | Ouverture |
 |---|---|---|
-| Accueil | `/` | écran partagé, les pièces comptables tombent et se rangent en pile sur la photo |
-| Fiduciaire & conseil | `/fiduciaire` | photo plein cadre, sceau du logo, onglets collants Entreprises · Particuliers en Suisse · Frontaliers & France · Conseil |
-| Marketing | `/marketing` | très grand titre, ruban des vraies créations |
-| Forfaits | `/forfaits` | « dès CHF 139.– » en très grand, chiffres qui roulent ; trouveur en trois questions ; trois familles de forfaits |
+| Accueil | `/` | écran partagé, les pièces comptables tombent et se rangent en pile ; la pile mène au classeur |
+| Entreprises & conseil | `/fiduciaire` | photo plein cadre, sceau du logo, onglets collants Entreprises · Conseil ; chaque service indique le forfait qui l'inclut |
+| Particuliers & frontaliers | `/particuliers` | écran partagé Suisse · France, ligne de frontière pointillée et badge CH · FR ; les deux côtés s'écartent au défilement |
+| Marketing | `/marketing` | très grand titre, ruban des vraies créations ; chaque création s'ouvre en grand (visionneuse) |
+| Forfaits | `/forfaits` | « dès CHF 139.– » en très grand, chiffres qui roulent ; trouveur en trois questions, comparateur avec curseur de pièces, Start-up tout inclus, questions fréquentes |
 | À propos | `/a-propos` | le slogan en géant au-dessus des trois portraits |
-| Contact & rendez-vous | `/contact` | coordonnées et statut « joignable maintenant » (heure de Genève), demande en trois étapes, plan illustratif |
+| Contact & rendez-vous | `/contact` | coordonnées et statut « joignable maintenant » (heure de Genève), demande en trois étapes (tampon « Reçu » à l'envoi), plan illustratif |
 | 404 | `/404` | la chemise vide |
 
-Pages du site actuel non reprises en v1 (disponibles en v2) : pages séparées Particulier en Suisse, Particulier en France, Entreprise (leur contenu est regroupé dans « Fiduciaire & conseil »), Forfaits fiduciaire / marketing / tout inclus (regroupés dans « Forfaits »), Notre vision et L'équipe (regroupées dans « À propos »), Politique de confidentialité (à fournir).
+Pages du site actuel regroupées : Particulier en Suisse et Particulier en France (dans « Particuliers & frontaliers »), Entreprise (dans « Entreprises & conseil »), Forfaits fiduciaire / marketing / tout inclus (dans « Forfaits »), Notre vision et L'équipe (dans « À propos »). Politique de confidentialité : à fournir.
 
 ## Fiche client : informations à fournir (à compléter)
 
@@ -45,9 +46,16 @@ Pages du site actuel non reprises en v1 (disponibles en v2) : pages séparées P
 
 Autres incohérences du site actuel à signaler au client : la carte de la page Contact pointe vers Rue des Noirettes 32, Carouge (adresse affichée : Avenue de Frontenex 8) ; textes copiés d'un forfait à l'autre (Domiciliation, Campagne) ; liens Forfaits de la page Forfaits qui mènent à l'accueil ; deux portraits portent la marque ✦ d'une retouche par IA (recadrée ici).
 
+## En attente du client (v2)
+
+- **Réservation en ligne** : le bouton « Rendez-vous » mène au formulaire simulé ; l'adresse de l'outil de réservation réel est à fournir.
+- **Photos du bureau et de l'équipe au travail** : les illustrations générées les remplacent en attendant.
+- **Prix à confirmer** : voir le tableau ci-dessus (Indépendant, Branding & Web, Création, TVA).
+- **Questions fréquentes** : les réponses reprennent uniquement les informations du site actuel (prix, langues, délai de réponse, entretien gratuit) ; à relire par le client.
+
 ## À la mise en ligne définitive
 
-À retirer : `noindex` (balise robots dans `source/gabarits/commun.mjs` et en-tête X-Robots-Tag dans `vercel.json`), formulaire de rendez-vous simulé (à brancher sur un vrai envoi ou sur l'outil de réservation), trouveur de forfait marqué « indicatif » (à garder ou retirer selon le client), mentions « à compléter » du pied de page, plan illustratif (à remplacer par une vraie carte si souhaité).
+À retirer : `noindex` (balise robots dans `source/gabarits/commun.mjs` et en-tête X-Robots-Tag dans `vercel.json`), formulaire de rendez-vous simulé (à brancher sur un vrai envoi ou sur l'outil de réservation), trouveur de forfait marqué « indicatif » et curseur de pièces du comparateur (à garder ou retirer selon le client), mentions « à compléter » du pied de page, plan illustratif (à remplacer par une vraie carte si souhaité).
 À garder : la mention « Illustration générée » sur les images créées par IA.
 
 ## Travailler sur la maquette
